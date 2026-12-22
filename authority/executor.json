@@ -1,0 +1,32 @@
+{
+  "authority_url": "http://127.0.0.1:8775",
+  "client_id": "acceptance-ca793ca4-executor",
+  "key_file": "/mnt/data-drive/engain_acceptance/authority/transport/acceptance-ca793ca4-executor.key",
+  "approver_client_id": "acceptance-ca793ca4-approver",
+  "approver_key_file": "/mnt/data-drive/engain_acceptance/authority/transport/acceptance-ca793ca4-approver.key",
+  "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+  "project_id": "godot_semantic_acceptance",
+  "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+  "hermes_profile": "foundry",
+  "network_allow": [
+    "chatgpt.com:443",
+    "auth.openai.com:443"
+  ],
+  "development_roots": {
+    "engain": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn",
+    "trixel3.2d": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d"
+  },
+  "sandbox_mask_paths": [
+    "/home/mytruelove/.hermes"
+  ],
+  "sandbox_ro_paths": [
+    "/home/mytruelove/.hermes/hermes-agent",
+    "/home/mytruelove/.local/bin",
+    "/home/mytruelove/.local/share/uv/python"
+  ],
+  "sandbox_rw_paths": [
+    "/home/mytruelove/.hermes/profiles/foundry"
+  ],
+  "workspace_root": "/mnt/data-drive/engain_acceptance/workspaces",
+  "observation_display": "auto"
+}

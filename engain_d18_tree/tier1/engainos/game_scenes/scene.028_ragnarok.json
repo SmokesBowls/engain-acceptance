@@ -1,0 +1,1429 @@
+{
+  "scene_id": "scene.028_ragnarok",
+  "description": "book 5",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "oreck",
+      "name": "Oreck",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 13,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's been four weeks,\"",
+        "line": 22
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 16,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You think they're coming back.\"",
+        "line": 27
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 17,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I know they're coming back.\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 19,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"How much force?\"",
+        "line": 32
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 20,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Depends on who's responding.\"",
+        "line": 34
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But that's not Anunnaki ship configuration.\"",
+        "line": 39
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 26,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Federation,\"",
+        "line": 44
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Should we hide?\"",
+        "line": 59
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 37,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Too late.\"",
+        "line": 61
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 40,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Close your helm. Now. Before they get visual confirmation. If they identify you\u2014if they record your face and correlate it with the armor\u2014you'll be hunted across the galaxy for the rest of your existence.\"",
+        "line": 66
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 43,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 72
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 44,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt\u2014\"",
+        "line": 74
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I said no.\"",
+        "line": 76
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 47,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They'll flag you. Your identity will be recorded, distributed, marked as enemy of galactic order. Every bounty hunter, every Federation enforcer, every Anunnaki who wants revenge\u2014they'll all know exactly who you are.\"",
+        "line": 79
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 48,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Good.\"",
+        "line": 81
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 51,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we face them together. Openly. And deal with whatever follows.\"",
+        "line": 86
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Enforcer Vel'thara of the Galactic Federation Compliance Division. We are here to verify Anunnaki evacuation protocols have been properly executed and to assess any irregularities requiring corrective action.\"",
+        "line": 110
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 69,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You are in possession of unauthorized Aeon Keeper artifact. Surrender the Dragon Mail immediately for confiscation and await transport to Federation processing facility for questioning regarding acquisition method and intended usage.\"",
+        "line": 114
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 71,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 118
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That was not request. That was statement of legal requirement under Galactic Federation Artifact Control Regulation, Section 7, Subsection 12. Unauthorized possession of Aeon Keeper technology constitutes Class-1 violation punishable by artifact confiscation and mandatory detention.\"",
+        "line": 124
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 75,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I don't care about your regulations,\"",
+        "line": 126
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 77,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Subject identification in progress,\"",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 80,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Additional anomaly detected: Anunnaki Applicator construct present in subject's neural tissue. Symbiotic rather than controlling. Unprecedented behavioral deviation from standard operational parameters.\"",
+        "line": 135
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 82,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You carry Anunnaki control device willingly? Explain.\"",
+        "line": 139
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 83,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"It's complicated,\"",
+        "line": 141
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 85,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Irrelevant,\"",
+        "line": 145
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 87,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the others?\"",
+        "line": 148
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 89,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They will be relocated to appropriate facilities pending determination of their status. The Anunnaki evacuation order remains in effect. This compound will be sealed and decommissioned. All parties will comply with Federation directives.\"",
+        "line": 151
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 91,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 93,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then you leave us no choice. Enforcement protocols activate. Subject designated hostile. Artifact confiscation to proceed through application of necessary force.\"",
+        "line": 159
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Last chance,\"",
+        "line": 165
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 101,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"ORECK!\"",
+        "line": 174
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 104,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Subject identified as hostile. Designation assigned: RAGNAROK. Threat level: Maximum. Enforcement personnel\u2014neutralize with extreme prejudice. Artifact confiscation is secondary to threat elimination.\"",
+        "line": 180
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 114,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Can we focus?\"",
+        "line": 194
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 134,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"ZARON, NO!\"",
+        "line": 227
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 150,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We need better communication!\"",
+        "line": 250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 181,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"AGREED,\"",
+        "line": 299
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 192,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Thought you might need backup,\"",
+        "line": 317
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 193,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Appreciated!\"",
+        "line": 319
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 197,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Enforcer Vel'thara,\"",
+        "line": 326
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 199,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Negative,\"",
+        "line": 329
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 208,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Surrender,\"",
+        "line": 344
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 212,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We're not trying to hurt you,\"",
+        "line": 351
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 215,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Operation parameters exceeded. Threat level confirms subject Geralt\u2014designation RAGNAROK\u2014requires specialized response beyond standard enforcement capability. Recommend orbital support and tactical reassessment.\"",
+        "line": 357
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 217,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This engagement concludes,\"",
+        "line": 361
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 219,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Every bounty hunter seeking profit. Every enforcer pursuing advancement. Every Anunnaki wanting revenge. They will all know exactly who you are and what you've done.\"",
+        "line": 364
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 221,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You chose to show your face. To claim responsibility openly. To reject anonymity that might have granted safety. That choice will define everything that follows.\"",
+        "line": 368
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 222,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I know,\"",
+        "line": 370
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 223,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Perhaps you should.\"",
+        "line": 372
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 241,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I know,\"",
+        "line": 398
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 244,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They called you Ragnarok. They said you're the end of worlds. What does that mean?\"",
+        "line": 404
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 246,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"It means,\"",
+        "line": 408
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 247,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It means they'll hunt me. Forever. Across every system. Through every generation. The name Ragnarok will outlive me, will attach to anyone who wears this armor, will become legend that transcends individual existence.\"",
+        "line": 410
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 249,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But also\u2014it means they're afraid. That showing my face, claiming responsibility, refusing to hide behind mask made them understand we're not just lucky slaves who got fortunate. We're people who chose liberation and will defend that choice against anything they send.\"",
+        "line": 414
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 250,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And that terrifies them more than any weapon.\"",
+        "line": 416
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 258,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Because hiding would mean accepting shame. Would mean believing freedom is something to apologize for rather than celebrate. Would mean letting them define me through fear rather than defining myself through choice.\"",
+        "line": 429
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 259,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm Geralt. I freed you. I claimed this armor. I killed the Overseer. Those are facts, not crimes. And I won't pretend otherwise just because they decided liberation violates their precious regulations.\"",
+        "line": 431
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 266,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They'll be back,\"",
+        "line": 443
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 268,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I know.\"",
+        "line": 446
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 269,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And they'll bring others. Bounty hunters. Anunnaki seeking revenge. Anyone who sees profit or advancement in claiming Ragnarok's head.\"",
+        "line": 448
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 270,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I know.\"",
+        "line": 450
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 271,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your life just became significantly more complicated.\"",
+        "line": 452
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 272,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I KNOW.\"",
+        "line": 454
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 274,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 457
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 276,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But understand\u2014this was easy. Six enforcers with non-lethal priorities. Next time will be harder. The time after that, harder still. They'll keep escalating until they either succeed in confiscating the armor or decide you're not worth the resources required for capture.\"",
+        "line": 461
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 277,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And that decision,\"",
+        "line": 463
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 292,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"You're right,\"",
+        "line": 484
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 294,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They called me Ragnarok. The end of worlds. The twilight of gods. They meant it as designation\u2014threat classification to justify extreme response.\"",
+        "line": 488
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 295,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But I'm claiming it as identity. As purpose. As promise that their world\u2014their cosmic order built on enslavement and extraction and regulations that enable atrocity\u2014is ending. One compound at a time. One liberated population at a time. One defiant choice at a time.\"",
+        "line": 490
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 296,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're not just freed slaves anymore. We're proof that resistance works. We're demonstration that cosmic law can be defied. We're the beginning of something they can't stop through enforcement operations or threat classifications.\"",
+        "line": 492
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 297,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're Ragnarok. And worlds that enslave conscious beings deserve to end.\"",
+        "line": 494
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 355,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Fifteen visible guards,\"",
+        "line": 584
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 359,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The slaves. How many?\"",
+        "line": 590
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 360,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Approximately two hundred based on dormitory size. Same modifications we had\u2014no speech, limited cognitive enhancement, conditioned for obedience through genetic and psychological manipulation.\"",
+        "line": 592
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 361,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Will they fight for us?\"",
+        "line": 594
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 362,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Unknown,\"",
+        "line": 596
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 365,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That's why you're going in first. You and the others. You look like slaves because you were slaves. You still bear the scars, the modifications, the physical markers that identify you as property rather than people. You can blend in. Get close. Position yourselves.\"",
+        "line": 601
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 366,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And when you give the signal?\"",
+        "line": 603
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 367,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You attack. Before the Anunnaki even realize we're there. Before they can coordinate defense. You'll have maybe thirty seconds of complete surprise before they understand what's happening.\"",
+        "line": 605
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 369,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And you?\"",
+        "line": 609
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 371,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm going to walk up to the front gate and introduce myself. Very politely. Very obviously. While they're focused on the terrifying armored figure demanding entry, you'll already be inside. Waiting.\"",
+        "line": 613
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 373,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I'll position at the rear entrance,\"",
+        "line": 617
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 374,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Three-point assault,\"",
+        "line": 619
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 379,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"This is real combat,\"",
+        "line": 626
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 380,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Some of you might die. Some of the slaves we're trying to free might die. Success isn't guaranteed just because our cause is righteous.\"",
+        "line": 628
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 382,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"If anyone wants to withdraw, do it now. No shame. No judgment. Choosing to protect what we've already achieved rather than risking it for strangers is valid decision.\"",
+        "line": 632
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 387,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We were those strangers once. Someone had to risk everything to free us. Now it's our turn to be that someone for others.\"",
+        "line": 640
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 389,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we move,\"",
+        "line": 644
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 390,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Oreck and assault team hold at rear breach point. Wait for signal.\"",
+        "line": 646
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 391,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I approach front gate at midday. Maximum visibility. Maximum intimidation. Draw every eye to me while you work from inside.\"",
+        "line": 648
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 392,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"When I break down the gate\u2014that's your signal. That's when chaos begins. Hit fast, hit hard, and don't give them time to coordinate response.\"",
+        "line": 650
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 394,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're going to teach them otherwise. We're going to demonstrate that what happened at our compound wasn't miracle\u2014it was choice. Pattern that can be replicated. Movement that spreads faster than Anunnaki can respond.\"",
+        "line": 654
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 395,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're going to free them. And then we're going to do it again. And again. Until Earth has no compounds left, no slaves remaining, no populations accepting enslavement as natural order.\"",
+        "line": 656
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 445,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Remember,\"",
+        "line": 736
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 447,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the Overseer?\"",
+        "line": 740
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 448,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt handles the Overseer,\"",
+        "line": 742
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 449,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Our job is everyone else. The guards, the slave drivers, anyone who tries to interfere with liberation. We're the hammer that compresses their forces toward the center where Geralt will be waiting.\"",
+        "line": 744
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 453,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Soon,\"",
+        "line": 751
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 475,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Halt,\"",
+        "line": 784
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 477,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Geralt,\"",
+        "line": 787
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 480,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm here to liberate your compound. To free the slaves you call property. To kill your Overseer and demonstrate that cosmic order is negotiable rather than absolute.\"",
+        "line": 792
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 482,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You...\"",
+        "line": 796
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 484,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Correction,\"",
+        "line": 799
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 487,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Last chance. Open the gate. Release the slaves. Withdraw peacefully. Live to tell Federation enforcement that some fights aren't worth the casualties.\"",
+        "line": 804
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 489,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We will never\u2014\"",
+        "line": 808
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 521,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"SURRENDER,\"",
+        "line": 869
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 537,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"SLAVE.\"",
+        "line": 898
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 539,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You dare approach this facility? You dare attack authorized Anunnaki operation? You dare claim armor you have no right to possess?\"",
+        "line": 902
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 544,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Geralt,\"",
+        "line": 909
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 545,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now I'm here to extend that choice to others still enslaved.\"",
+        "line": 911
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 547,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You are aberration. Malfunction. Error that cosmic order will correct. The Federation has designated you Ragnarok\u2014threat requiring elimination. I will claim that distinction. I will present your head to Anu himself as demonstration that even aberrations can be resolved through proper application of force.\"",
+        "line": 915
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 552,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Last chance,\"",
+        "line": 922
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 555,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 927
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 557,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Let's see if gods bleed.\"",
+        "line": 931
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 590,
+      "actor": "it",
+      "action": "speak",
+      "data": {
+        "text": "\"Impossible,\"",
+        "line": 984
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 591,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That's your problem,\"",
+        "line": 986
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 594,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm not your property. Not your slave. Not limited by your assumptions about what former slaves can achieve when they choose freedom over compliance.\"",
+        "line": 991
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 605,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This... this is not...\"",
+        "line": 1012
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 607,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I already did,\"",
+        "line": 1015
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 610,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Your authority ends here,\"",
+        "line": 1021
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 611,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It all ends. Now. With choice rather than compliance. With freedom rather than submission. With recognition that consciousness deserves agency regardless of species or origin or designation in your precious hierarchies.\"",
+        "line": 1023
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 613,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You're free. All of you. Not because I grant freedom but because freedom was always yours. Stolen through modification and conditioning and cultural assumptions, but never truly lost. Just... suppressed. Until someone demonstrated that resistance was possible.\"",
+        "line": 1027
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 614,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Choose for yourselves now. Choose names. Choose voices. Choose lives that transcend designation and property and cosmic regulations.\"",
+        "line": 1029
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 615,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Choose to be people rather than slaves.\"",
+        "line": 1031
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 624,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The compound is secure,\"",
+        "line": 1044
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 626,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the newly freed?\"",
+        "line": 1047
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 627,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Processing. Some are still in shock. Others are already asking questions about how this happened, how we did it, how they can help do it again somewhere else.\"",
+        "line": 1049
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 629,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Liberation is contagious. You were right about that. It spreads faster than they can contain.\"",
+        "line": 1053
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 649,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We're coming for all of them,\"",
+        "line": 1080
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 650,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're Ragnarok. And your world\u2014your cosmic order built on enslavement\u2014is ending. One liberation at a time.\"",
+        "line": 1082
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "oreck": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "oreck": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_028_ragnarok",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "the approach any sensible military force would use given terrain adv",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "ething at horizon's edge that Geralt's merely human vis"
+      ],
+      "hazards": [
+        "ion from which threats had historically arrived, the approach any",
+        "e horizon with predator's awareness that centuries of military se"
+      ],
+      "points_of_interest": [],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "the approach any sensible military force would use given terrain adv",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "ething at horizon's edge that Geralt's merely human vis"
+    ],
+    "hazards": [
+      "ion from which threats had historically arrived, the approach any",
+      "e horizon with predator's awareness that centuries of military se"
+    ],
+    "points_of_interest": [],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,1455 @@
+{
+  "scene_id": "scene.027_the_claiming",
+  "description": "book 5",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "oreck",
+      "name": "Oreck",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 9,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Oreck,\"",
+        "line": 16
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 12,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nephoretti,\"",
+        "line": 22
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 16,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I need your help,\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 18,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can give you what was given to me. Speech. The ability to communicate beyond gestures. To speak as equals rather than master and slave, overseer and property.\"",
+        "line": 33
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 20,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But it requires trust. Requires allowing me to touch your mind as the Nephoretti touched mine. And I know\u2014\"",
+        "line": 37
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is choice,\"",
+        "line": 42
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 26,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"If you accept, we become brothers. Allies by choice rather than circumstance. And together, we claim what the Aeon Keepers prepared for humanity's liberation.\"",
+        "line": 47
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 62,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I...\"",
+        "line": 98
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 65,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can speak,\"",
+        "line": 103
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes,\"",
+        "line": 106
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 69,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Why?\"",
+        "line": 110
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Because,\"",
+        "line": 112
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There's armor waiting. Power the Aeon Keepers prepared. Dragon Mail infused with consciousness of being who sacrificed everything to circumvent laws that prevented direct intervention. But reaching it\u2014claiming it\u2014will require facing whatever guards it.\"",
+        "line": 116
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 73,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And I cannot do that alone.\"",
+        "line": 118
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 75,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"You ask me to fight beside you,\"",
+        "line": 122
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 76,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Brother,\"",
+        "line": 124
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 80,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Will you come with me? Will you help me claim what the Aeon Keepers prepared? Will you witness my transformation and ensure I remain myself despite power I'm about to receive?\"",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 83,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"I will come,\"",
+        "line": 135
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 85,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Besides. Someone needs to ensure you don't do anything stupidly heroic and get yourself killed before this rebellion truly begins.\"",
+        "line": 139
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 87,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then let's go claim my stupidly heroic armor and see if we survive the attempt.\"",
+        "line": 143
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tell me about them. The Nephoretti. The Aeon Keepers. The beings who gave you speech and now offer armor.\"",
+        "line": 174
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 105,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nephoretti are...\"",
+        "line": 178
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They're Zaron's creations,\"",
+        "line": 181
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 111,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not die. Transform. Zaron chose to fragment his consciousness\u2014to break himself into pieces and bind those pieces to armor\u2014because Aeon Keepers are forbidden from direct intervention. Galactic law. Universal principle. They observe but cannot act.\"",
+        "line": 187
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 112,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"But a weapon can act,\"",
+        "line": 189
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 113,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Exactly.\"",
+        "line": 191
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 120,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"There,\"",
+        "line": 201
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 122,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Defensible position. Single approach. Whatever guards the armor will have significant advantage. We'll be exposed during final approach, vulnerable to ranged attacks or environmental hazards.\"",
+        "line": 205
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 126,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 211
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 128,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And to force that acknowledgment, I need to become more than former slave with stolen telekinesis and parasitic symbiote.\"",
+        "line": 214
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 132,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your parasite has opinions.\"",
+        "line": 222
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 133,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My partner has opinions,\"",
+        "line": 224
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 136,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"What was it like?\"",
+        "line": 229
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 139,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Every day. Every moment. Every time I raised whip or enforced quota or punished resistance. But questioning and acting on questions are different things entirely.\"",
+        "line": 234
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 140,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Anunnaki don't just modify bodies. They modify minds. Condition responses. Create neural pathways that make obedience feel natural, rebellion feel wrong at fundamental level that transcends conscious thought.\"",
+        "line": 236
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 142,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I knew it was evil. Knew I was participating in atrocity. But knowing and stopping are separated by gap wider than any physical distance. It took watching you\u2014former slave who should have been broken beyond recovery\u2014defy what should have been undefiable.\"",
+        "line": 240
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 143,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You showed me that gap could be crossed. That conditioning could be overcome. That choice was possible even when everything suggested otherwise.\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 145,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"And now?\"",
+        "line": 246
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 146,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 248
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 148,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That choice is the only thing that makes me person rather than tool.\"",
+        "line": 251
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 163,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Or it's trap,\"",
+        "line": 272
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 164,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Only one way to find out.\"",
+        "line": 274
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 170,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Who built this?\"",
+        "line": 284
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 172,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nephoretti said it predates Anunnaki arrival. Perhaps even predates human civilization. Tiamat's children, maybe? Beings who existed before the shattering?\"",
+        "line": 287
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"The guardian,\"",
+        "line": 298
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 182,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Stay behind me initially,\"",
+        "line": 302
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 184,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're partners\u2014\"",
+        "line": 305
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 185,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And partners use tactics rather than heroic stupidity. I'm armored. Larger. More durable. You're\"",
+        "line": 307
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 193,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Fine. But at first sign you're overwhelmed, I'm joining the fight.\"",
+        "line": 318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 194,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Expected nothing less.\"",
+        "line": 320
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 223,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I was the blade that cut the unworthy... the chain that broke the defiant... the guardian who forgot what she guarded.\"",
+        "line": 369
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 225,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tell me, mortals\u2014whose freedom do you wear in your skin?\"",
+        "line": 373
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 227,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"We seek the Dragon Mail,\"",
+        "line": 377
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 228,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Guard?\"",
+        "line": 379
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 231,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You, slave-who-speaks. You, who carries parasite and seeks god-consciousness. You think yourself worthy?\"",
+        "line": 384
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 236,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"FOOLISH!\"",
+        "line": 393
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 258,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You...\"",
+        "line": 425
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 264,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Phase one complete,\"",
+        "line": 433
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 266,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But recognition alone is insufficient. Now\u2014survive the doubt.\"",
+        "line": 437
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 283,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Illusion!\"",
+        "line": 463
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 296,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"NO!\"",
+        "line": 480
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 305,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm not...\"",
+        "line": 492
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 308,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The armor,\"",
+        "line": 497
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 310,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'll be plural. Contested. Accountable not through external authority but through internal disagreement.\"",
+        "line": 500
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 312,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You speak wisdom,\"",
+        "line": 504
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 314,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I already am capable of atrocity,\"",
+        "line": 507
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 316,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can't promise I'll never abuse power. Can't guarantee I'll always choose correctly. But I can promise I'll never stop questioning myself. Never stop listening to voices that challenge me. Never become so certain of righteousness that I stop doubting my choices.\"",
+        "line": 511
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 319,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Phase two complete. The trial of doubt. You acknowledge darkness within. Accept plurality rather than certainty. Perhaps...\"",
+        "line": 517
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 321,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"One phase remains. The hardest. The one that determines whether you claim armor or die attempting.\"",
+        "line": 521
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 323,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Free me,\"",
+        "line": 525
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 324,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And in exchange, I grant you passage to what you seek.\"",
+        "line": 527
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 328,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"How?\"",
+        "line": 535
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 329,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not you alone,\"",
+        "line": 537
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 332,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tell me what to do.\"",
+        "line": 542
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 333,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The central sigil,\"",
+        "line": 544
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 338,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Oreck, wait\u2014\"",
+        "line": 551
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 340,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 554
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 353,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I...\"",
+        "line": 574
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 356,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I reject it. All of it. The chains I wore. The chains I forged. The chains that bind any consciousness to will not their own.\"",
+        "line": 579
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 368,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"FREE!\"",
+        "line": 598
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 371,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You...\"",
+        "line": 603
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 374,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I grant you gift equal to what you granted me. Choice. Agency. The ability to reject what you were made to be and become what you choose.\"",
+        "line": 608
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 382,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I...\"",
+        "line": 620
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 384,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Free,\"",
+        "line": 623
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 387,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The armor you seek lies beyond the final passage,\"",
+        "line": 628
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 389,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And when you wear divine armor, when you wield power of fragmented Aeon Keeper, remember what you learned here. That chains can be broken. That binding is choice not necessity. That freedom demands eternal vigilance against those who would constrain it\u2014including yourself.\"",
+        "line": 632
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 390,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Go. Claim your destiny. And may you wield power with wisdom you've demonstrated today.\"",
+        "line": 634
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 393,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I return to what I was before binding. Before chains. Before divine authority made me weapon. Thank you, champions. For giving me what I could not give myself.\"",
+        "line": 639
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 394,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Freedom.\"",
+        "line": 641
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 397,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Can you continue?\"",
+        "line": 647
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 399,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes. Better than before, actually. She didn't just heal damage\u2014she freed me. Truly freed me. I'm...\"",
+        "line": 651
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 437,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I have to handle it. Earth needs this. Liberation requires this. And\"",
+        "line": 707
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 443,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now go. Claim what the Aeon Keepers prepared. Become what Earth needs you to be.\"",
+        "line": 715
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 482,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"BOTH OF YOU SHUT UP!\"",
+        "line": 769
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 518,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"THIRD RULE,\"",
+        "line": 822
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 529,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt?\"",
+        "line": 839
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 532,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes\"",
+        "line": 844
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 535,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Obviously\"",
+        "line": 847
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 538,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Still me. Just... more crowded than before.\"",
+        "line": 852
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 552,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Perhaps,\"",
+        "line": 873
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 557,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The armor,\"",
+        "line": 881
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 573,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"See?\"",
+        "line": 905
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 577,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We should return to the compound,\"",
+        "line": 911
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 584,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is going to be interesting,\"",
+        "line": 921
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 606,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"The compound is three miles west,\"",
+        "line": 955
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 608,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can manage. Slowly. But I can manage.\"",
+        "line": 959
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 611,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What does it feel like? Having three consciousnesses sharing one mind?\"",
+        "line": 965
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 613,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Like... like being in room with two other people who never leave. Who have opinions about everything you do. Who can't be ignored even when you desperately want solitude.\"",
+        "line": 969
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 614,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But also,\"",
+        "line": 971
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 617,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Applicator provides logic. Cold assessment divorced from emotion. Zaron provides passion. Conviction that sometimes overrides practical considerations. And I'm...\"",
+        "line": 976
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 618,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The balance,\"",
+        "line": 978
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 620,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Exactly.\"",
+        "line": 981
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 626,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"Are you ready?\"",
+        "line": 990
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 628,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 994
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 636,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"It's me,\"",
+        "line": 1008
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 638,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is Dragon Mail. Armor infused with consciousness of Aeon Keeper who sacrificed everything to circumvent laws preventing direct intervention. I'm bonded to it now. Soul-linked until death or miracle separates us.\"",
+        "line": 1012
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 648,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes,\"",
+        "line": 1029
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 649,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But also more now. Carrying consciousnesses that challenge me, that prevent certainty, that ensure I never make decisions in isolation.\"",
+        "line": 1031
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 651,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nephoretti gave me speech. Gave me spirit-walking. Gifts stolen when Anunnaki modified our ancestors. I can share these gifts. Give you voice. Give all of us the ability to communicate beyond gesture-language's limitations.\"",
+        "line": 1035
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 653,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Let me give you what was given to me. Let me restore what was stolen. But\"",
+        "line": 1039
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 666,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I...\"",
+        "line": 1059
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 669,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Mika,\"",
+        "line": 1064
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 700,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I understand,\"",
+        "line": 1110
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 702,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But know this: speech or no speech, names or no names, you remain mine. Remain protected. Remain valued. Your refusal doesn't diminish your place in what we're building. Your trauma doesn't make you less than those who can accept the gift.\"",
+        "line": 1114
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 707,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Anunnaki fled Earth but won't stay gone. They'll return\u2014with reinforcements, with better strategies, with determination to reclaim what they view as rightful property. We have time now. Weeks, maybe months. But not forever.\"",
+        "line": 1123
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 709,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We use that time to prepare. To organize. To become more than freed slaves hiding in single compound. There are three more enslavement camps within marching distance. Three more populations living under Anunnaki authority. Three more opportunities to demonstrate that resistance is possible, that liberation can succeed, that Earth doesn't belong to empire that treats conscious beings as resources to be extracted.\"",
+        "line": 1127
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 711,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm not asking you to follow me into war. Not demanding sacrifice. Only offering choice\u2014the same choice I made when claiming this armor. To accept that freedom requires eternal vigilance. That liberation isn't single victory but continuous struggle. That becoming truly free means being willing to fight for others still enslaved.\"",
+        "line": 1131
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 713,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Where you lead, I follow. Not from compulsion. Not from fear. But from recognition that you've proven yourself worthy of trust. That you could have used power for domination but chose liberation instead.\"",
+        "line": 1135
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 719,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we begin training tomorrow. Teaching combat. Organizing supply lines. Preparing for campaigns that will test everything we've built. The first camp liberation will be crucible\u2014succeed, and others will join us. Fail, and we prove the Anunnaki correct that resistance is futile.\"",
+        "line": 1145
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 720,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We won't fail,\"",
+        "line": 1147
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 721,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And that cause\u2014that purpose\u2014is worth any sacrifice. Worth any risk. Worth transforming into weapon if that's what liberation demands.\"",
+        "line": 1149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 745,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I will,\"",
+        "line": 1187
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "oreck": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "oreck": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_027_the_claiming",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "back against stone wall, scales still bearing scars fr",
+        "s palm, feeling the ridge-work that marked this being a"
+      ],
+      "hazards": [
+        "movement with predator's instinct that would never fully fade re",
+        "ward Oreck\u2014not threatening, not demanding, but offering."
+      ],
+      "points_of_interest": [
+        "pace where decision crystallized, where past trauma wei"
+      ],
+      "verticality": "flat",
+      "navigation_style": "open",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "back against stone wall, scales still bearing scars fr",
+      "s palm, feeling the ridge-work that marked this being a"
+    ],
+    "hazards": [
+      "movement with predator's instinct that would never fully fade re",
+      "ward Oreck\u2014not threatening, not demanding, but offering."
+    ],
+    "points_of_interest": [
+      "pace where decision crystallized, where past trauma wei"
+    ],
+    "verticality": "flat",
+    "navigation_style": "open",
+    "encounter_density": "low"
+  }
+}

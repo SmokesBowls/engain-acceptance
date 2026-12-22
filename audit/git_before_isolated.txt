@@ -1,0 +1,36 @@
+ M runtime/sessions/5b5fd1f523ce174cb54a847a7ef5040ecbf2b9bcf7280b415a881be17bcdba2e.journal
+ M tier1/engainos/authority/trixel32d_live_authority_state.py
+ M tier1/engainos/bridgeroom/scene_loader.py
+ M tier1/engainos/bridgeroom/scene_server.py
+ M tier1/engainos/bridgeroom/trixel32d_built_drop_intake.py
+ M tier1/engainos/core/continuity_context_builder.py
+ M tier1/engainos/launch_engine.py
+ M tier2/godotsim/bridge_integration.py
+ M tier2/godotsim/http_handlers.py
+ M tier2/godotsim/runtime_core.py
+ M tier2/godotsim/scene_manager.py
+ M tier2/godotsim/sim_runtime.py
+ M tier2/godotsim/test_stageroom_scene_delivery.py
+ M tier3/mettaext/passroom/pass4_zon_bridge.py
+ M tier3/mettaext/passroom/pass5_game_bridge.py
+ M tier3/mettaext/pipeline_runner.py
+?? docs/TRIXEL32D_INTERFACE_CONTRACTS_2026-11-05.md
+?? docs/TRIXEL32D_LIVE_ROUTE_BLOCKERS_2026-11-05.md
+?? tier1/engainos/authority/EDITOR_EDIT_CLIENT_POLICY_V1.json
+?? tier1/engainos/authority/EDITOR_EDIT_POLICY_V1.json
+?? tier1/engainos/authority/TRIXEL32D_LIVE_CLIENT_POLICY_V1.json
+?? tier1/engainos/authority/editor_edit_authority.py
+?? tier1/engainos/authority/local_signed_transport.py
+?? tier1/engainos/authority/trixel32d_application_grant.py
+?? tier1/engainos/bridgeroom/editor_edit_route.py
+?? tier1/engainos/bridgeroom/trixel32d_live_route.py
+?? tier1/engainos/requirements-authority.txt
+?? tier1/engainos/tests/test_editor_edit_authority.py
+?? tier1/engainos/tests/test_editor_edit_mandates.py
+?? tier1/engainos/tests/test_local_signed_transport.py
+?? tier1/engainos/tests/test_trixel32d_live_godot_integration.py
+?? tier1/engainos/tests/test_trixel32d_live_route.py
+?? tier1/engainos/tests/test_trixel32d_semantic_integration.py
+?? tier2/godotsim/presentation_observation.py
+?? tier2/godotsim/test_presentation_observation.py
+?? tier2/godotsim/test_snapshot_peek.py

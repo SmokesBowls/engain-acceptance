@@ -1,0 +1,180 @@
+{
+  "scene_id": "scene.037_the_circle_of_progress",
+  "description": "book 7",
+  "entities": [],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Stable! Remarkably so,\"",
+        "line": 27
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 25,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 30
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 54,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Find Jorik,\"",
+        "line": 63
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 84,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"understand\"",
+        "line": 97
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You returned from the Eddy,\"",
+        "line": 112
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 124
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 152,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 174
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 458,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 499
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {}
+    },
+    "spatial": {
+      "entities": {}
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_037_the_circle_of_progress",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "slowly, his movements unnervingly silent despite his bulk",
+      "primary_path": "",
+      "landmarks": [
+        "\u2013 bathing the chamber",
+        "on the amber chamber",
+        "them with residual spire"
+      ],
+      "boundaries": [
+        "ainment fields, the walls shifting from rough-hewn ston",
+        "to an incandescent edge."
+      ],
+      "hazards": [
+        "stack \u2013 not an attacker, but a familiar silhouette clad in dark,"
+      ],
+      "points_of_interest": [
+        "m lay the Remission Chambers.",
+        "Five crystalline cylinders, each radiati",
+        "Echo Tower\u2019s lowest archives pressed in like damp velve"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "slowly, his movements unnervingly silent despite his bulk",
+    "primary_path": "",
+    "landmarks": [
+      "\u2013 bathing the chamber",
+      "on the amber chamber",
+      "them with residual spire"
+    ],
+    "boundaries": [
+      "ainment fields, the walls shifting from rough-hewn ston",
+      "to an incandescent edge."
+    ],
+    "hazards": [
+      "stack \u2013 not an attacker, but a familiar silhouette clad in dark,"
+    ],
+    "points_of_interest": [
+      "m lay the Remission Chambers.",
+      "Five crystalline cylinders, each radiati",
+      "Echo Tower\u2019s lowest archives pressed in like damp velve"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

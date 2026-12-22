@@ -1,0 +1,318 @@
+{
+  "scene_id": "scene.004_the_convergence",
+  "description": "book 1",
+  "entities": [
+    {
+      "id": "elyraen",
+      "name": "Elyraen",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "senareth",
+      "name": "Senareth",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "vairis",
+      "name": "Vairis",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 12,
+      "actor": "Elyraen",
+      "action": "speak",
+      "data": {
+        "text": "\"Something's coming,\"",
+        "line": 18
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 15,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Can't tell.\"",
+        "line": 23
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 22,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Everyone to the beach,\"",
+        "line": 33
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 65,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They don't know what we are,\"",
+        "line": 91
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Some are afraid,\"",
+        "line": 94
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They're teaching each other,\"",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 141,
+      "actor": "Elyraen",
+      "action": "speak",
+      "data": {
+        "text": "\"They're arguing about us,\"",
+        "line": 190
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 165,
+      "actor": "Senareth",
+      "action": "speak",
+      "data": {
+        "text": "\"We hurt them,\"",
+        "line": 221
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "Vairis",
+      "action": "speak",
+      "data": {
+        "text": "\"We can't undo the past,\"",
+        "line": 240
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 181,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Actions, not words,\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 198,
+      "actor": "Senareth",
+      "action": "speak",
+      "data": {
+        "text": "\"We were wrong,\"",
+        "line": 264
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 235,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They want to stay,\"",
+        "line": 313
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 237,
+      "actor": "Senareth",
+      "action": "speak",
+      "data": {
+        "text": "\"And the jade-greens?\"",
+        "line": 316
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 238,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Uncertain. Torhh wants to trust. Some of the others... they need more time. More proof that we're not what they remember.\"",
+        "line": 318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 250,
+      "actor": "Senareth",
+      "action": "speak",
+      "data": {
+        "text": "\"Tomorrow,\"",
+        "line": 334
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "elyraen": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "senareth": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "vairis": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "elyraen": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "senareth": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "vairis": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_004_the_convergence",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "from the forest\u2014the burnt-red one, the copper-toned sculptor, several",
+      "primary_path": "",
+      "landmarks": [
+        "center toward the mountain",
+        "The mountain",
+        "deliberate patience of mountain",
+        "descended from the mountain"
+      ],
+      "boundaries": [
+        "tood at the water's edge where Kyreth and Torhh had bee",
+        "center, toward the mountain that rose like a sleeping",
+        "clusters along the shoreline. Their bioluminescence cr",
+        "bore the texture of cliff faces weathered by ten thousa"
+      ],
+      "hazards": [
+        "Not threat, but... announcement?"
+      ],
+      "points_of_interest": [
+        "of what looked like crystallized snow, patterns of whit"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "medium"
+    }
+  },
+  "region": "Unknown",
+  "environment": "coastal",
+  "terrain_family": "coastal",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "from the forest\u2014the burnt-red one, the copper-toned sculptor, several",
+    "primary_path": "",
+    "landmarks": [
+      "center toward the mountain",
+      "The mountain",
+      "deliberate patience of mountain",
+      "descended from the mountain"
+    ],
+    "boundaries": [
+      "tood at the water's edge where Kyreth and Torhh had bee",
+      "center, toward the mountain that rose like a sleeping",
+      "clusters along the shoreline. Their bioluminescence cr",
+      "bore the texture of cliff faces weathered by ten thousa"
+    ],
+    "hazards": [
+      "Not threat, but... announcement?"
+    ],
+    "points_of_interest": [
+      "of what looked like crystallized snow, patterns of whit"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "medium"
+  }
+}

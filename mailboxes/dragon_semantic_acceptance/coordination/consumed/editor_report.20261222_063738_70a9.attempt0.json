@@ -1,0 +1,136 @@
+{
+  "body": "Created 0 file(s), modified 0 file(s), deleted 0 file(s). (3 error(s) found during validation)",
+  "created_at": 1797950258.87779,
+  "destination": "dragon_semantic_acceptance",
+  "edit_id": "",
+  "edit_receipt_state": "",
+  "errors": [
+    {
+      "code": "VALIDATION_FAILED",
+      "message": "SCRIPT ERROR: Cannot call method 'get_node_or_null' on a null value.",
+      "path": "(run)"
+    },
+    {
+      "code": "VALIDATION_FAILED",
+      "message": "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json",
+      "path": "(run)"
+    },
+    {
+      "code": "VALIDATION_FAILED",
+      "message": "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json",
+      "path": "(run)"
+    }
+  ],
+  "execution_summary": "Created 0 file(s), modified 0 file(s), deleted 0 file(s).",
+  "files_created": [],
+  "files_deleted": [],
+  "files_modified": [],
+  "kind": "edit_report",
+  "message_id": "20261222_063738_70a9",
+  "parent_message_id": "dragonreq_20261222_130629_1ffc93ca",
+  "result_text": "foundry egress refused: 'CONNECT github.com:443 HTTP/1.1'\n  ⚠ tirith security scanner enabled but not available — command scanning will use pattern matching only\r\nfoundry egress refused: 'CONNECT github.com:443 HTTP/1.0'\n↻ Resumed session 20261201_232021_8af38b (7 user messages, 83 total messages)\nfoundry egress refused: 'CONNECT models.dev:443 HTTP/1.0'\n\r\n┌─ Reasoning ──────────────────────────────────────────────────────────────────┐\r\n**Planning exact file writing with hash verification****Planning exact file writing with hash verification**\r\n**Creating directory before file write****Creating directory before file write****Diagnosing write access failure due to read-only parent directory**\r\n**Verifying folder creation failure and write constraints****Diagnosing write access failure due to read-only parent directory**\r\n\nUnable to create the requested file because `acceptance_game/construction_proposals/` does not exist and the filesystem rejected creating that authorized directory as read-only:\n\n`mkdir: cannot create directory ‘acceptance_game/construction_proposals’: Read-only file system`\n\nThe initial file write also failed before writing any bytes. No files were created or modified.\n\n⚠️ File-mutation verifier: 1 file(s) were NOT modified this turn despite any wording above that may suggest otherwise. Run `git status` or `read_file` to confirm.\n  • `/mnt/data-drive/engain_acceptance/semantic_copy/acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md` — [write_file] Failed to write file: /usr/bin/bash: line 3: `/mnt/data-drive/engain_acceptance/semantic_copy/acceptance_game/construction_proposals/.hermes-tmp.67`: No such file or directory",
+  "runtime_result": {
+    "observation": {
+      "edit_id": "",
+      "errors": [
+        "SCRIPT ERROR: Cannot call method 'get_node_or_null' on a null value.",
+        "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json",
+        "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json"
+      ],
+      "frames": 30.0,
+      "lines": [
+        "Main (Node3D) at (0.00, 0.00, 0.00) script=res://Main.gd",
+        "World (Node3D) at (0.00, 0.00, 0.00)",
+        "World/Node3D2 (Node3D) at (0.00, 0.00, 0.00) script=res://scripts/BlenderTerrainMount.gd",
+        "World/Node3D2/engain_biome_terrain (Node3D) at (0.00, 0.00, 0.00)",
+        "World/Node3D2/engain_biome_terrain/WF_Terrain (MeshInstance3D) at (0.00, 0.00, 0.00)",
+        "World/WorldEnvironment (WorldEnvironment)",
+        "World/DirectionalLight3D (DirectionalLight3D) at (3.91, 6.62, 17.41)",
+        "World/MeshInstance3D (MeshInstance3D) at (0.00, 0.00, 0.00)",
+        "World/CameraRig (Node3D) at (0.00, 8.00, 18.00)",
+        "World/CameraRig/Camera3D (Camera3D) at (0.00, 20.00, -6.00)",
+        "World/SemanticRenderer (Node3D) at (0.00, 0.00, 0.00) script=res://scripts/SemanticRenderer.gd",
+        "World/SemanticRenderer/RuntimeEntities (Node3D) at (0.00, 0.00, 0.00)",
+        "World/Actors (Node3D) at (0.00, 0.00, 0.00)",
+        "World/Capsule (MeshInstance3D) at (0.00, 0.00, 0.00)",
+        "World/Capsule/Name (Label3D) at (0.00, 0.00, 0.00)",
+        "World/Node3D (Node3D) at (0.00, 0.00, 0.00) script=res://scripts/SemanticActor.gd",
+        "World/Node3D/Body (MeshInstance3D) at (0.00, 0.00, 0.00)",
+        "World/Node3D/Label3D (Label3D) at (0.00, 0.00, 0.00)",
+        "World/DragonAvatar3D (Node3D) at (3.28, 16.59, -12.50) script=res://dragon/scripts/DragonAvatar3D.gd",
+        "World/DragonAvatar3D/AnimatedSprite3D (AnimatedSprite3D) at (3.28, 16.59, -12.50)",
+        "World/DragonAvatar3D/EngAInBridge (Node) script=res://dragon/scripts/EngAInBridge3D.gd",
+        "UI (Control) rect (0, 0, 40 x 40)",
+        "UI/ChapterOutput (RichTextLabel) rect (145, 138, 118 x 139) script=res://scripts/Boot.gd",
+        "ControlHUD (CanvasLayer) script=res://dragon/scripts/ControlHUD.gd",
+        "ControlHUD/ColorRect (ColorRect) rect (0, 0, 64 x 64)",
+        "ControlHUD/Output (RichTextLabel) rect (20, -58, 24 x 0) text=\"ControlHUD terminal initialized...\\n[color=gray]Awaiting draconic connection in 3\"",
+        "ControlHUD/TranscriptToggleButton (Button) rect (-86, 20, 130 x 32) text=\"HIDE CHAT\"",
+        "ControlHUD/LifecycleStatus (Label) rect (32, -91, 1 x 30)",
+        "ControlHUD/CollaborationInput (LineEdit) rect (-2, -56, 68 x 40)",
+        "ControlHUD/SendLoreButton (Button) rect (-48, 4, 159 x 40) text=\"UPLIFT CHAPTER 22\"",
+        "@Node@16 (Node) script=res://scripts/SceneTransitionBouncer.gd",
+        "SceneChooserUI (CanvasLayer)",
+        "SceneChooserUI/@Panel@17 (Panel) rect (40, 80, 420 x 520)",
+        "SceneChooserUI/@Panel@17/@ScrollContainer@20 (ScrollContainer) rect (10, 10, 400 x 500)",
+        "SceneChooserUI/@Panel@17/@ScrollContainer@20/@VBoxContainer@21 (VBoxContainer) rect (0, 0, 400 x 23)",
+        "SceneChooserUI/@Panel@17/@ScrollContainer@20/@VBoxContainer@21/@Label@22 (Label) rect (0, 0, 400 x 23) text=\"EngAIn: Select a Scene\""
+      ],
+      "node_count": 36.0,
+      "observation_id": "obs_1797950258854_74e00449",
+      "observed_at": 1797950258.85413,
+      "phase": "post_edit",
+      "report_id": "20261222_063738_70a9",
+      "root": "/mnt/data-drive/engain_acceptance/semantic_copy",
+      "scene": "res://Mainline.tscn",
+      "screenshot": {
+        "display": "xvfb",
+        "height": 648,
+        "media_type": "image/png",
+        "observation_id": "obs_1797950258854_74e00449",
+        "path": "/mnt/data-drive/engain_acceptance/mailboxes/dragon_semantic_acceptance/coordination/observations/obs_1797950258854_74e00449.png",
+        "renderer": "llvmpipe (LLVM 23.1.5, 256 bits) (opengl3)",
+        "sha256": "e8fc1489fa5f676849484cca36451eee8d994c78cd0bffa96c9068ce7edcbb7e",
+        "width": 1152
+      },
+      "screenshot_note": "rendered in the sandbox (xvfb, software GL)",
+      "status": "observed",
+      "summary": "res://Mainline.tscn ran 30 frames: 36 nodes",
+      "world_sha256": "20b48ef748bfe7fe74136d163200508a7695eb497c90cc13b41a7c3ebca5127e"
+    },
+    "status": "observed"
+  },
+  "schema": "engain.editor_report.v1",
+  "source": "editor",
+  "status": "applied",
+  "validation_result": {
+    "checks": [
+      {
+        "check": "scene_runs_headless",
+        "error": "",
+        "path": "res://Mainline.tscn",
+        "status": "passed"
+      },
+      {
+        "check": "engine_error",
+        "error": "SCRIPT ERROR: Cannot call method 'get_node_or_null' on a null value.",
+        "path": "(run)",
+        "status": "failed"
+      },
+      {
+        "check": "engine_error",
+        "error": "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json",
+        "path": "(run)",
+        "status": "failed"
+      },
+      {
+        "check": "engine_error",
+        "error": "ERROR: [world_rules] missing file: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier1/engainos/assets/world_rules.json",
+        "path": "(run)",
+        "status": "failed"
+      }
+    ],
+    "status": "failed"
+  },
+  "warnings": []
+}

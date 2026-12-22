@@ -1,0 +1,27 @@
+{
+  "contract": "engain.scene_provider_packet.v1",
+  "authority_state": "SCENE_BOUNDARY_AUTHORED",
+  "chapter_id": "chapter.book001.003_first_contact",
+  "scene_count": 7,
+  "boundary_method": "authored_scene_marker",
+  "authored_scene_boundaries_proven": true,
+  "packets": [
+    {
+      "scene_id": "scene.book001.003_first_contact.scene001",
+      "chapter_id": "chapter.book001.003_first_contact",
+      "scene_index": 1,
+      "packet_path": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier3/mettaext/stageroom/output/chapterroom/scene_packets/chapter.book001.003_first_contact/scene.book001.003_first_contact.scene001.txt",
+      "boundary_method": "authored_scene_marker",
+      "authority_state": "SCENE_BOUNDARY_AUTHORED",
+      "authored_scene_boundaries_proven": true,
+      "scene_meta": {
+        "location": "Earth coastline landing beach",
+        "time": "day 1, first night",
+        "participants": "Senareth, Vairis, Elyraen, Olythae, Nephoretti assembly, Torhh, transformed Pelagor (Giants)",
+        "focus": "The Nephoretti endure their first night in physical form, debate shelter and territorial risk, recognize their bioluminescence as a vulnerability, and decide to attempt smaller contact approaches the next day.",
+        "continuity": "Begins after sunset following the day 0 landing in chapter 002"
+      }
+    }
+  ],
+  "scratch_note": "one-scene copy of production index for the Full Scene acceptance regeneration"
+}

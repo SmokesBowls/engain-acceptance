@@ -1,0 +1,10 @@
+{
+  "hermes_profile": "default",
+  "hermes_version": "0.19.0",
+  "model": "gpt-5.6-terra",
+  "provider": "openai-codex",
+  "schema": "engain.dragon_inference.v1",
+  "seat": "dragon",
+  "selected_at": "2026-12-02T07:22:41Z",
+  "selected_via": "hermes_inventory_flags"
+}

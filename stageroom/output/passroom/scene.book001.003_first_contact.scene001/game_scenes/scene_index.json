@@ -1,0 +1,13 @@
+{
+  "active_scenes": [
+    {
+      "scene_id": "scene.book001.003_first_contact.scene001",
+      "display_title": "scene.book001.003 first contact.scene001",
+      "cache_file": "/mnt/data-drive/engain_acceptance/stageroom/output/passroom/scene.book001.003_first_contact.scene001/game_scenes/scene.book001.003_first_contact.scene001.json",
+      "source_file": "",
+      "where": "Realm/Physical/Earth coastline landing beach",
+      "when": "day 1, first night",
+      "terrain_family": "coastal"
+    }
+  ]
+}

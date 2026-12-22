@@ -1,0 +1,25 @@
+LIVE current_context: {'status': 'unavailable', 'reason': 'the EngAIn runtime has no active scene'}
+{
+ "scene_ref": {
+  "packet_sha256": "70e856dd962655638ce4fecc91dfe98135b1336c1c658d0efa8374b7add91bbf",
+  "scene_id": "scene.book001.003_first_contact.scene001"
+ },
+ "authored": {
+  "anchor_when": {
+   "source": "authored:@scene_meta_time",
+   "value": "day 1, first night"
+  },
+  "anchor_where": {
+   "source": "authored:@scene_meta_location",
+   "value": "Realm/Physical/Earth coastline landing beach"
+  },
+  "authority_state": "SCENE_BOUNDARY_AUTHORED",
+  "scene_meta": {
+   "continuity": "Begins after sunset following the day 0 landing in chapter 002",
+   "focus": "The Nephoretti endure their first night in physical form, debate shelter and territorial risk, recognize their bioluminescence as a vulnerability, and decide to attempt smaller contact approaches the next day.",
+   "location": "Earth coastline landing beach",
+   "participants": "Senareth, Vairis, Elyraen, Olythae, Nephoretti assembly, Torhh, transformed Pelagor (Giants)",
+   "time": "day 1, first night"
+  }
+ }
+}

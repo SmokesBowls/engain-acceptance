@@ -1,0 +1,9 @@
+{
+  "body": "Create and save a new Godot 3D scene at res://acceptance_game/acceptance_cube.tscn. Use a Node3D root and add exactly one MeshInstance3D named AcceptanceCube with a BoxMesh, plus one Camera3D positioned and aimed so the cube is clearly visible, and one light that illuminates the cube. Ensure the scene can be opened and viewed correctly in Godot.",
+  "created_at": 1794196141.878725,
+  "destination": "editor",
+  "message_id": "dragonreq_20261109_034901_24595c95",
+  "parent_message_id": "dragon3d_17e0b4322bbc3fcbd27ee888b3bf0e4d_1",
+  "schema": "engain.dragon_request.v1",
+  "source": "dragon_semantic_acceptance"
+}

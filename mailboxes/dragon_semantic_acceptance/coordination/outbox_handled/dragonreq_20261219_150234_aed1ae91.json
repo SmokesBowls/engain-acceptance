@@ -1,0 +1,9 @@
+{
+  "body": "Retry the Heartpeak construction as a clean, scope-confined edit. Modify or create only these three files inside res://acceptance_game/kit/experimental/heartpeak/: heartpeak.tscn, heartpeak_controller.gd, and CONSTRUCTION_NOTES.md. Do not access, modify, launch, validate, or capture res://Mainline.tscn; do not access paths outside the project mount; do not use network downloads; do not modify Codex records, discovery packets, existing kit pieces, human assets, shared input, or engine architecture.\n\nUse res://acceptance_game/discovery/scene.codex_heartpeak.discovery.json for manuscript review; cite proposed.loc.heartpeak#environment and Codex export sha256 ca97c7e201c7e8b4fdb1bbc76c86bcef4ca79ec160123eeb15ef1f3f39d61b72 in CONSTRUCTION_NOTES.md. Recreate the previously specified provisional, F6-runnable Heartpeak study entirely within that folder, retaining only manuscript-supported staging and explicitly labeling the bridge-to-cavern connection as non-canonical. If target-scene execution is unavailable within the sandbox, complete the confined files and report validation as unavailable rather than launching an unrelated scene or attempting out-of-scope access.",
+  "created_at": 1797692554.4610364,
+  "destination": "editor",
+  "message_id": "dragonreq_20261219_150234_aed1ae91",
+  "parent_message_id": "20261219_070209_997c",
+  "schema": "engain.dragon_request.v1",
+  "source": "dragon_semantic_acceptance"
+}

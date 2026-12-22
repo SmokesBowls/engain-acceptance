@@ -1,0 +1,638 @@
+{
+  "scene_id": "scene.044_the_mountains_shadow",
+  "description": "book 8",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "zaron",
+      "name": "Zaron",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 37,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFeel what?\u201d",
+        "line": 49
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 38,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe change. In her.\u201d",
+        "line": 51
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 42,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI\u2019ve been monitoring the resonance through our link,\u201d",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 44,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWhat are you saying?\u201d",
+        "line": 60
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "Zaron",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI\u2019m saying her \u2018fragmentation\u2019 isn\u2019t a symptom,\u201d",
+        "line": 62
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 48,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWe have misunderstood her fundamental nature,\u201d",
+        "line": 67
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "Zaron",
+      "action": "speak",
+      "data": {
+        "text": "\u201cPrecisely,\u201d",
+        "line": 94
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 71,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cShe is expending the last of her Light to secure the Hub\u2014the central power source for this corrupted network. She is dispersing her specialized Sound into the local needles, turning them into external storage drives. But her Anchor\u2026\u201d",
+        "line": 96
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 77,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cShe becomes a dormant seed,\u201d",
+        "line": 104
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 78,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cA symbiotic terrarium,\u201d",
+        "line": 106
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 80,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFor what?\u201d",
+        "line": 109
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cCoherence at forty percent of baseline,\u201d",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou\u2019re not dying,\u201d",
+        "line": 133
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 99,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIncorrect. I am redistributing my components to ensure persistent function. My current integrated form is unsustainable in this environment. The expenditure required for the Hub reconfiguration will deplete my manifest capacity\u2014my Light. My knowledge protocols\u2014my Sound\u2014are best stored in stable external matrices. My core resonance\u2014my Anchor\u2014requires a persistent biological substrate. You are that substrate.\u201d",
+        "line": 135
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIllogical. Hub Needle controls network architecture. Without its reconfiguration, all prior efforts are temporary. Your one hundred and forty-one casualties become statistically meaningless.\u201d",
+        "line": 141
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cA lifeboat is an emotional metaphor,\u201d",
+        "line": 147
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 116,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAfter this\u2026 you\u2019ll be gone. Just a voice in my head. A manual,\u201d",
+        "line": 158
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 117,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI will be minimally manifest,\u201d",
+        "line": 160
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 119,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cDo you care?\u201d",
+        "line": 163
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 139,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWe persist,\u201d",
+        "line": 187
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 147,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cHeard you talking with the scholar. About\u2026 partitions. And anchors.\u201d",
+        "line": 199
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 151,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAnything that fights to live when the den\u2019s burning and the pack\u2019s scattered is an animal I understand,\u201d",
+        "line": 205
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 157,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIn a way,\u201d",
+        "line": 213
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 158,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAnd the part that stays\u2026 the Anchor. It\u2019s with you. It makes you live a long time.\u201d",
+        "line": 215
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 164,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s a waiting,\u201d",
+        "line": 223
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 178,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s hope,\u201d",
+        "line": 241
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "Zaron",
+      "action": "speak",
+      "data": {
+        "text": "\u201cHope is an imprecise variable,\u201d",
+        "line": 244
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 231,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSecond Fragment extraction: Plains Needle Sound Matrix,\u201d",
+        "line": 310
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 240,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThis one contains environmental recovery algorithms and hostile ecosystem neutralization protocols specific to the grassland biomes,\u201d",
+        "line": 322
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 245,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI am seeding a network,\u201d",
+        "line": 329
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 247,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cA beacon for who?\u201d",
+        "line": 332
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 248,
+      "actor": "She",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFor the Anchor. For you, and for whatever comes after. And, theoretically, for a Void Spire\u2019s long-range sensors, should one ever come online.\u201d",
+        "line": 334
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 251,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAnd the Anchor?\u201d",
+        "line": 339
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 268,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWhat is the right word?\u201d",
+        "line": 360
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 272,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAcknowledged. Continue observation.\u201d",
+        "line": 366
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 299,
+      "actor": "Zaron",
+      "action": "speak",
+      "data": {
+        "text": "\u201cHe is maintaining the calibration,\u201d",
+        "line": 400
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 300,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWhat\u2019s it doing to him?\u201d",
+        "line": 402
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 301,
+      "actor": "Zaron",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt is making him permanent,\u201d",
+        "line": 404
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 343,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe fragments placed in the Forest and Plains Needles are specialized tools. The fragment to be placed in the Hub Needle is an automated lockbox, containing my core operational protocols for network oversight. They are external. You are integral.\u201d",
+        "line": 460
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 346,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThis is the Anchor Tether. It is not a piece of me placed within you. It is the bonding of my fundamental resonance point to your ontological signature. I will cease to have a separable \u2018location.\u2019 My continuity will be contingent upon your continuity.\u201d",
+        "line": 465
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 351,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSymbiotic loop established,\u201d",
+        "line": 472
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 356,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWhy?\u201d",
+        "line": 479
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 358,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cMy analysis of your species indicates that isolated consciousness experiences rapid degeneracy. A vessel that degrades is not a stable vessel. The companionship protocol is a preventative maintenance subroutine.\u201d",
+        "line": 483
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 364,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSo you\u2019ll be there. Not just a manual. A\u2026 witness.\u201d",
+        "line": 491
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 365,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI will be a persistent observer anchored within the observed. A novel experimental condition. Duration: indefinite.\u201d",
+        "line": 493
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 397,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAll non-essential processes are terminated,\u201d",
+        "line": 533
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 400,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYour objectives following the Hub reconfiguration are as follows,\u201d",
+        "line": 538
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 403,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe reconfiguration of the Hub will purge the Aeon drain protocols. It will not be gentle. The released energy may trigger seismic events, temporal eddies, or reality fractures in the immediate vicinity. You must be at minimum safe distance at the valley rim when I begin.\u201d",
+        "line": 543
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 435,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s time,\u201d",
+        "line": 583
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kael": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "zaron": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "kael": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "zaron": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_044_the_mountains_shadow",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "near a powered spire"
+      ],
+      "boundaries": [
+        "chapter 044-the mountains shadow"
+      ],
+      "hazards": [],
+      "points_of_interest": [],
+      "verticality": "flat",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "near a powered spire"
+    ],
+    "boundaries": [
+      "chapter 044-the mountains shadow"
+    ],
+    "hazards": [],
+    "points_of_interest": [],
+    "verticality": "flat",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,2646 @@
+{
+ "contract": "engainos.editor_edit_ledger.v1",
+ "draft_requests": {
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_15f467e4dcacf3a1abd469a591d7e52d8280470b": {
+   "at": 1797931012.137877,
+   "payload_sha256": "3505db535a5a508fbd5fb5fc6d3ace93fb8ddb87ac7d729204b280ba5151a6d9",
+   "result": {
+    "check": {
+     "at": 1797931012.9222624,
+     "checks": {
+      "validate_spatial": {
+       "errors": [
+        "construction_gaps[0]: needs consumer in ['assets', 'cartographer', 'codex', 'godotsim', 'topologist', 'trixel', 'worldfield'] and missing"
+       ],
+       "ok": false
+      }
+     },
+     "content_sha256": "caeb3a62ff92395979469c52221d974b5cf05c02b7f5f3f013859c0e2ceab957",
+     "errors": [
+      "construction_gaps[0]: needs consumer in ['assets', 'cartographer', 'codex', 'godotsim', 'topologist', 'trixel', 'worldfield'] and missing"
+     ],
+     "level": "full",
+     "n": 1,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "58d01f49ba02c49bdea34da0d503b0038db34f488f28ed67de288be2e3a9ae88",
+     "status": "failed",
+     "validation_id": "check_ddb3f136ee4be558",
+     "validator": "7f32c3c09d72d5c7a0af91269aee121b209bf5c70a4d0c05c23722ee0bbac6de"
+    },
+    "content_sha256": "caeb3a62ff92395979469c52221d974b5cf05c02b7f5f3f013859c0e2ceab957",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [
+      {
+       "after": "design",
+       "at": "basis",
+       "before": "<absent>"
+      }
+     ],
+     "evidence_rebound": [],
+     "evidence_refs_added": [
+      "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22",
+      "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24",
+      "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4",
+      "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6"
+     ],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": null,
+    "receipt": {
+     "changed_count": 9,
+     "changed_paths": [],
+     "ops": [
+      {
+       "op": "create",
+       "pointer": "",
+       "result": "created",
+       "target": "(record)"
+      }
+     ],
+     "summary": [
+      "Created from a full record (9 fields, 4 citations)."
+     ]
+    },
+    "record_id": "proposed.loc.echo_tower_remission_chambers#environment",
+    "rendered_yaml_sha256": "58d01f49ba02c49bdea34da0d503b0038db34f488f28ed67de288be2e3a9ae88",
+    "request_id": "auto_15f467e4dcacf3a1abd469a591d7e52d8280470b",
+    "revision": 1
+   },
+   "route": "draft_create"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_1faadb779a72b42440ee6f455140f862dc6c080d": {
+   "at": 1797944397.9467459,
+   "payload_sha256": "9d346c682a54d2f5ea2a64493dd4cc6a603b25b06e823402c378ce36dc1375bd",
+   "result": {
+    "check": {
+     "at": 1797944398.6714306,
+     "checks": {
+      "validate_spatial": {
+       "errors": [
+        "location: unresolved link [[Echo Tower \u2014 Remission Chambers]]: no such note; use plain text or an existing record"
+       ],
+       "ok": false
+      }
+     },
+     "content_sha256": "7aeff39b18e5c77f539811aabd9624849e011ceb2ac4d606e3bf81bb7fb7d7b7",
+     "errors": [
+      "location: unresolved link [[Echo Tower \u2014 Remission Chambers]]: no such note; use plain text or an existing record"
+     ],
+     "level": "full",
+     "n": 3,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "5480f5bcd3d89bf93abdd0cb72858a6b636b6626f765582091f88a14b6be19f5",
+     "status": "failed",
+     "validation_id": "check_706ac84ac03fcc04",
+     "validator": "88a0fe98b2c546ed72b45a9bf278521fa8cb70371afafc5807564bde79403328"
+    },
+    "content_sha256": "7aeff39b18e5c77f539811aabd9624849e011ceb2ac4d606e3bf81bb7fb7d7b7",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 2,
+    "receipt": {
+     "changed_count": 6,
+     "changed_paths": [
+      "spatial.objects[id=crimson_remission_cylinder].collision.shape",
+      "spatial.objects[id=crimson_remission_cylinder].kit_structure",
+      "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg",
+      "spatial.objects[id=crimson_remission_cylinder].position_xz",
+      "spatial.objects[id=crimson_remission_cylinder].presentation.type",
+      "structures"
+     ],
+     "ops": [
+      {
+       "after": [
+        {
+         "asset": "temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite",
+         "at": [
+          -9,
+          4
+         ],
+         "id": "crimson_remission_cylinder_visual",
+         "kind": "prop",
+         "region": [
+          0,
+          0,
+          16,
+          16
+         ],
+         "size": [
+          2.6,
+          6.2
+         ]
+        }
+       ],
+       "op": "add",
+       "pointer": "/structures",
+       "result": "added",
+       "target": "structures"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/0/collision/shape",
+       "result": "passed",
+       "target": "spatial.objects[id=crimson_remission_cylinder].collision.shape"
+      },
+      {
+       "after": "cylinder",
+       "before": "box",
+       "op": "replace",
+       "pointer": "/spatial/objects/0/collision/shape",
+       "result": "replaced",
+       "target": "spatial.objects[id=crimson_remission_cylinder].collision.shape"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/0/kit_structure",
+       "result": "passed",
+       "target": "spatial.objects[id=crimson_remission_cylinder].kit_structure"
+      },
+      {
+       "after": "crimson_remission_cylinder_visual",
+       "before": null,
+       "op": "replace",
+       "pointer": "/spatial/objects/0/kit_structure",
+       "result": "replaced",
+       "target": "spatial.objects[id=crimson_remission_cylinder].kit_structure"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/0/presentation/type",
+       "result": "passed",
+       "target": "spatial.objects[id=crimson_remission_cylinder].presentation.type"
+      },
+      {
+       "after": "billboard",
+       "before": "mesh",
+       "op": "replace",
+       "pointer": "/spatial/objects/0/presentation/type",
+       "result": "replaced",
+       "target": "spatial.objects[id=crimson_remission_cylinder].presentation.type"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/0/position_xz",
+       "result": "passed",
+       "target": "spatial.objects[id=crimson_remission_cylinder].position_xz"
+      },
+      {
+       "after": [
+        -9,
+        4
+       ],
+       "before": [
+        -9,
+        -2
+       ],
+       "op": "replace",
+       "pointer": "/spatial/objects/0/position_xz",
+       "result": "replaced",
+       "target": "spatial.objects[id=crimson_remission_cylinder].position_xz"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/0/placement/rotation_y_deg",
+       "result": "passed",
+       "target": "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg"
+      },
+      {
+       "after": 135,
+       "before": 0,
+       "op": "replace",
+       "pointer": "/spatial/objects/0/placement/rotation_y_deg",
+       "result": "replaced",
+       "target": "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg"
+      }
+     ],
+     "summary": [
+      "spatial.objects[id=crimson_remission_cylinder].collision.shape: box \u2192 cylinder",
+      "spatial.objects[id=crimson_remission_cylinder].kit_structure: null \u2192 crimson_remission_cylinder_visual",
+      "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg: 0 \u2192 135",
+      "spatial.objects[id=crimson_remission_cylinder].position_xz: [-9, -2] \u2192 [-9, 4]",
+      "spatial.objects[id=crimson_remission_cylinder].presentation.type: mesh \u2192 billboard",
+      "structures: <absent> \u2192 [{\"asset\": \"temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\", \"\u2026",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "5480f5bcd3d89bf93abdd0cb72858a6b636b6626f765582091f88a14b6be19f5",
+    "request_id": "auto_1faadb779a72b42440ee6f455140f862dc6c080d",
+    "result": "REVISED",
+    "revision": 3
+   },
+   "route": "draft_patch"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_242a391ec752313989593f8f93bcef4334fec566": {
+   "at": 1797953017.5266387,
+   "payload_sha256": "61e4cdbf678c9c073df19def2bef22f48c5513f854d628632b7c563c7e5a8a70",
+   "result": {
+    "check": {
+     "at": 1797953019.2474582,
+     "checks": {
+      "construct_dry_run": {
+       "construction": "enclosed",
+       "errors": [],
+       "ok": true,
+       "pending": {},
+       "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+       "violations": []
+      },
+      "validate_spatial": {
+       "errors": [],
+       "ok": true
+      }
+     },
+     "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+     "errors": [],
+     "level": "full",
+     "n": 7,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "d9a1b78d1f9efb4482769dc23607b2095bee0d75d42e5dcabc67e2941aac6a9c",
+     "status": "ok",
+     "validation_id": "check_38e66daabc87b375",
+     "validator": "e93ca2c1b3a8c3502c84ee6fce85d573d5362ea6b6a101260504f850f94dcb25"
+    },
+    "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 6,
+    "receipt": {
+     "changed_count": 2,
+     "changed_paths": [
+      "spatial.objects[id=amber_remission_cylinder].kit_structure",
+      "structures[id=amber_remission_cylinder_visual]"
+     ],
+     "ops": [
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/kit_structure",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/position_xz",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].position_xz"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/dimensions_m",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].dimensions_m"
+      },
+      {
+       "after": "amber_remission_cylinder_visual",
+       "before": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+       "op": "replace",
+       "pointer": "/spatial/objects/4/kit_structure",
+       "result": "replaced",
+       "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+      },
+      {
+       "after": {
+        "asset": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+        "at": [
+         9,
+         -2
+        ],
+        "id": "amber_remission_cylinder_visual",
+        "kind": "prop",
+        "size": [
+         2.6,
+         6.2
+        ]
+       },
+       "op": "add",
+       "pointer": "/structures/-",
+       "result": "added",
+       "target": "structures[+]"
+      }
+     ],
+     "summary": [
+      "spatial.objects[id=amber_remission_cylinder].kit_structure: trixel:pixel_geometry/courtyard_parts/pillar.obj \u2192 amber_remission_cylinder_visual",
+      "structures[id=amber_remission_cylinder_visual]: <absent> \u2192 {\"asset\": \"trixel:pixel_geometry/courtyard_parts/pillar.obj\", \"at\": [9, -2], \"id\": \"amber\u2026",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "d9a1b78d1f9efb4482769dc23607b2095bee0d75d42e5dcabc67e2941aac6a9c",
+    "request_id": "auto_242a391ec752313989593f8f93bcef4334fec566",
+    "result": "REVISED",
+    "revision": 7
+   },
+   "route": "draft_patch"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_35adbe52ba88b1ed8ce98d78d1e74bdc5274c4b0": {
+   "at": 1797931030.8865962,
+   "payload_sha256": "c9ca139dc56be0804d0b396f71bd1d90c6f3f97b6eeb8630b803d6d63561c196",
+   "result": {
+    "check": {
+     "at": 1797931032.5414388,
+     "checks": {
+      "construct_dry_run": {
+       "construction": "enclosed",
+       "errors": [],
+       "ok": true,
+       "pending": {},
+       "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+       "violations": []
+      },
+      "validate_spatial": {
+       "errors": [],
+       "ok": true
+      }
+     },
+     "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+     "errors": [],
+     "level": "full",
+     "n": 2,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "e2feee28770294404d3ec99ad59d155ae88223c5bb613162a38dc06c9db67f0a",
+     "status": "ok",
+     "validation_id": "check_ae60f5c2a39f64f6",
+     "validator": "7f32c3c09d72d5c7a0af91269aee121b209bf5c70a4d0c05c23722ee0bbac6de"
+    },
+    "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 1,
+    "receipt": {
+     "changed_count": 1,
+     "changed_paths": [
+      "spatial.construction_gaps[0].consumer"
+     ],
+     "ops": [
+      {
+       "op": "test",
+       "pointer": "/spatial/construction_gaps/0/consumer",
+       "result": "passed",
+       "target": "spatial.construction_gaps[consumer=presentation].consumer"
+      },
+      {
+       "after": "trixel",
+       "before": "presentation",
+       "op": "replace",
+       "pointer": "/spatial/construction_gaps/0/consumer",
+       "result": "replaced",
+       "target": "spatial.construction_gaps[consumer=presentation].consumer"
+      }
+     ],
+     "summary": [
+      "spatial.construction_gaps[0].consumer: presentation \u2192 trixel",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "e2feee28770294404d3ec99ad59d155ae88223c5bb613162a38dc06c9db67f0a",
+    "request_id": "auto_35adbe52ba88b1ed8ce98d78d1e74bdc5274c4b0",
+    "result": "REVISED",
+    "revision": 2
+   },
+   "route": "draft_patch"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_9c9c4f686846152460408d7e1bb228e49e0bf248": {
+   "at": 1797952990.2697449,
+   "payload_sha256": "f3911e24b1928199bbf8ee7a497e79144f566a4b550742c5e8cb465ef5b25d03",
+   "result": {
+    "check": {
+     "at": 1797952991.1178803,
+     "checks": {
+      "validate_spatial": {
+       "errors": [
+        "objects.amber_remission_cylinder: kit_structure 'trixel:pixel_geometry/courtyard_parts/pillar.obj' is not in this record's structures"
+       ],
+       "ok": false
+      }
+     },
+     "content_sha256": "1d7e8d3a6fcb4476894cf936c25443521572961d10629ddc97cf0c56c848e0fd",
+     "errors": [
+      "objects.amber_remission_cylinder: kit_structure 'trixel:pixel_geometry/courtyard_parts/pillar.obj' is not in this record's structures"
+     ],
+     "level": "full",
+     "n": 6,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "af9058f17a60349946faeaa0ab2c861d07e5e5a804008be94379d4315e38240e",
+     "status": "failed",
+     "validation_id": "check_a2f092eb863e3cef",
+     "validator": "e93ca2c1b3a8c3502c84ee6fce85d573d5362ea6b6a101260504f850f94dcb25"
+    },
+    "content_sha256": "1d7e8d3a6fcb4476894cf936c25443521572961d10629ddc97cf0c56c848e0fd",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 5,
+    "receipt": {
+     "changed_count": 1,
+     "changed_paths": [
+      "spatial.objects[id=amber_remission_cylinder].kit_structure"
+     ],
+     "ops": [
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/kit_structure",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/position_xz",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].position_xz"
+      },
+      {
+       "op": "test",
+       "pointer": "/spatial/objects/4/dimensions_m",
+       "result": "passed",
+       "target": "spatial.objects[id=amber_remission_cylinder].dimensions_m"
+      },
+      {
+       "after": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+       "before": null,
+       "op": "replace",
+       "pointer": "/spatial/objects/4/kit_structure",
+       "result": "replaced",
+       "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+      }
+     ],
+     "summary": [
+      "spatial.objects[id=amber_remission_cylinder].kit_structure: null \u2192 trixel:pixel_geometry/courtyard_parts/pillar.obj",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "af9058f17a60349946faeaa0ab2c861d07e5e5a804008be94379d4315e38240e",
+    "request_id": "auto_9c9c4f686846152460408d7e1bb228e49e0bf248",
+    "result": "REVISED",
+    "revision": 6
+   },
+   "route": "draft_patch"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_d5a5f06e7cc88646c6e9900c90487f74cd34c36a": {
+   "at": 1797944768.7406106,
+   "payload_sha256": "7b6217afe9482da2137ab8e83016266b1fb99177e1fedf3db45a561ab31f363a",
+   "result": {
+    "check": {
+     "at": 1797944770.1320121,
+     "checks": {
+      "construct_dry_run": {
+       "construction": "enclosed",
+       "errors": [],
+       "ok": true,
+       "pending": {},
+       "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+       "violations": []
+      },
+      "validate_spatial": {
+       "errors": [],
+       "ok": true
+      }
+     },
+     "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+     "errors": [],
+     "level": "full",
+     "n": 5,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4",
+     "status": "ok",
+     "validation_id": "check_3bba91811605e5fc",
+     "validator": "f0c74d058fdc7534dabd8c9180858aa09a87dca692ae745a1302f2147dfe5559"
+    },
+    "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 4,
+    "receipt": {
+     "changed_count": 1,
+     "changed_paths": [
+      "structures[id=crimson_remission_cylinder_visual].region"
+     ],
+     "ops": [
+      {
+       "op": "test",
+       "pointer": "/structures/0/asset",
+       "result": "passed",
+       "target": "structures[id=crimson_remission_cylinder_visual].asset"
+      },
+      {
+       "op": "test",
+       "pointer": "/structures/0/region",
+       "result": "passed",
+       "target": "structures[id=crimson_remission_cylinder_visual].region"
+      },
+      {
+       "after": [
+        0,
+        0,
+        84,
+        84
+       ],
+       "before": [
+        0,
+        0,
+        16,
+        16
+       ],
+       "op": "replace",
+       "pointer": "/structures/0/region",
+       "result": "replaced",
+       "target": "structures[id=crimson_remission_cylinder_visual].region"
+      }
+     ],
+     "summary": [
+      "structures[id=crimson_remission_cylinder_visual].region: [0, 0, 16, 16] \u2192 [0, 0, 84, 84]",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4",
+    "request_id": "auto_d5a5f06e7cc88646c6e9900c90487f74cd34c36a",
+    "result": "REVISED",
+    "revision": 5
+   },
+   "route": "draft_patch"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_d93c33d486ef8c929ed3f1e1095b8208719ea5ee": {
+   "at": 1797951300.9970064,
+   "payload_sha256": "a7018045cd298951685702eb9ba0a542825686074cc98194418d78a8fdd51849",
+   "result": {
+    "check": {
+     "at": 1797951300.9842331,
+     "checks": {
+      "construct_dry_run": {
+       "construction": "enclosed",
+       "errors": [],
+       "ok": true,
+       "pending": {},
+       "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+       "violations": []
+      },
+      "validate_spatial": {
+       "errors": [],
+       "ok": true
+      }
+     },
+     "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+     "errors": [],
+     "level": "full",
+     "n": 5,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4",
+     "status": "ok",
+     "validation_id": "check_4e804f778c7b67be",
+     "validator": "ec710e1b02e889208ad79dc1ce355b61682f13dd44b10be711ce2c3dc3c32688"
+    },
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "idempotent_replay": false,
+    "request_id": "auto_d93c33d486ef8c929ed3f1e1095b8208719ea5ee"
+   },
+   "route": "draft_check"
+  },
+  "ca793ca4-aaf5-5570-bd94-024f5b732438:auto_e92afc5817966f8f1d4ea5abb7c78ec015bb95ef": {
+   "at": 1797944418.3071427,
+   "payload_sha256": "ed2b316a27d36ecbd272f9e838b54426a1328c6f7d62eb3014b90c3e70237ca6",
+   "result": {
+    "check": {
+     "at": 1797944419.897239,
+     "checks": {
+      "construct_dry_run": {
+       "construction": "enclosed",
+       "errors": [],
+       "ok": true,
+       "pending": {},
+       "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+       "violations": []
+      },
+      "validate_spatial": {
+       "errors": [],
+       "ok": true
+      }
+     },
+     "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+     "errors": [],
+     "level": "full",
+     "n": 4,
+     "provenance": {
+      "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+      "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+      "python": "3.14.10",
+      "render": "yaml-render-v1",
+      "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+     },
+     "rendered_yaml_sha256": "f65fada2ebb7ab30add964436ac986b6243c2bb6ee574028a957b19e315d4d98",
+     "status": "ok",
+     "validation_id": "check_17f408a396f46b3e",
+     "validator": "88a0fe98b2c546ed72b45a9bf278521fa8cb70371afafc5807564bde79403328"
+    },
+    "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "evidence": {
+     "basis_changed": [],
+     "evidence_rebound": [],
+     "evidence_refs_added": [],
+     "evidence_refs_removed": [],
+     "evidence_review_required": false,
+     "says_changed": []
+    },
+    "evidence_removed": null,
+    "idempotent_replay": false,
+    "parent": 3,
+    "receipt": {
+     "changed_count": 1,
+     "changed_paths": [
+      "location"
+     ],
+     "ops": [
+      {
+       "op": "test",
+       "pointer": "/location",
+       "result": "passed",
+       "target": "location"
+      },
+      {
+       "after": "Echo Tower \u2014 Remission Chambers",
+       "before": "[[Echo Tower \u2014 Remission Chambers]]",
+       "op": "replace",
+       "pointer": "/location",
+       "result": "replaced",
+       "target": "location"
+      }
+     ],
+     "summary": [
+      "location: [[Echo Tower \u2014 Remission Chambers]] \u2192 Echo Tower \u2014 Remission Chambers",
+      "No other fields changed."
+     ]
+    },
+    "rendered_yaml_sha256": "f65fada2ebb7ab30add964436ac986b6243c2bb6ee574028a957b19e315d4d98",
+    "request_id": "auto_e92afc5817966f8f1d4ea5abb7c78ec015bb95ef",
+    "result": "REVISED",
+    "revision": 4
+   },
+   "route": "draft_patch"
+  }
+ },
+ "draft_revisions": {
+  "draft_20261222_091652_dc8f5d5f:1": {
+   "bytes": 8166,
+   "cause": "create",
+   "content_sha256": "caeb3a62ff92395979469c52221d974b5cf05c02b7f5f3f013859c0e2ceab957",
+   "created_at": 1797931012.1377823,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [
+     {
+      "after": "design",
+      "at": "basis",
+      "before": "<absent>"
+     }
+    ],
+    "evidence_rebound": [],
+    "evidence_refs_added": [
+     "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22",
+     "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24",
+     "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4",
+     "book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6"
+    ],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 1,
+   "parent": null,
+   "receipt": {
+    "changed_count": 9,
+    "changed_paths": [],
+    "ops": [
+     {
+      "op": "create",
+      "pointer": "",
+      "result": "created",
+      "target": "(record)"
+     }
+    ],
+    "summary": [
+     "Created from a full record (9 fields, 4 citations)."
+    ]
+   },
+   "rendered_yaml_sha256": "58d01f49ba02c49bdea34da0d503b0038db34f488f28ed67de288be2e3a9ae88"
+  },
+  "draft_20261222_091652_dc8f5d5f:2": {
+   "bytes": 8160,
+   "cause": "patch",
+   "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+   "created_at": 1797931030.8864644,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 2,
+   "parent": 1,
+   "receipt": {
+    "changed_count": 1,
+    "changed_paths": [
+     "spatial.construction_gaps[0].consumer"
+    ],
+    "ops": [
+     {
+      "op": "test",
+      "pointer": "/spatial/construction_gaps/0/consumer",
+      "result": "passed",
+      "target": "spatial.construction_gaps[consumer=presentation].consumer"
+     },
+     {
+      "after": "trixel",
+      "before": "presentation",
+      "op": "replace",
+      "pointer": "/spatial/construction_gaps/0/consumer",
+      "result": "replaced",
+      "target": "spatial.construction_gaps[consumer=presentation].consumer"
+     }
+    ],
+    "summary": [
+     "spatial.construction_gaps[0].consumer: presentation \u2192 trixel",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "e2feee28770294404d3ec99ad59d155ae88223c5bb613162a38dc06c9db67f0a"
+  },
+  "draft_20261222_091652_dc8f5d5f:3": {
+   "bytes": 8408,
+   "cause": "patch",
+   "content_sha256": "7aeff39b18e5c77f539811aabd9624849e011ceb2ac4d606e3bf81bb7fb7d7b7",
+   "created_at": 1797944397.9466481,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 3,
+   "parent": 2,
+   "receipt": {
+    "changed_count": 6,
+    "changed_paths": [
+     "spatial.objects[id=crimson_remission_cylinder].collision.shape",
+     "spatial.objects[id=crimson_remission_cylinder].kit_structure",
+     "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg",
+     "spatial.objects[id=crimson_remission_cylinder].position_xz",
+     "spatial.objects[id=crimson_remission_cylinder].presentation.type",
+     "structures"
+    ],
+    "ops": [
+     {
+      "after": [
+       {
+        "asset": "temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite",
+        "at": [
+         -9,
+         4
+        ],
+        "id": "crimson_remission_cylinder_visual",
+        "kind": "prop",
+        "region": [
+         0,
+         0,
+         16,
+         16
+        ],
+        "size": [
+         2.6,
+         6.2
+        ]
+       }
+      ],
+      "op": "add",
+      "pointer": "/structures",
+      "result": "added",
+      "target": "structures"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/0/collision/shape",
+      "result": "passed",
+      "target": "spatial.objects[id=crimson_remission_cylinder].collision.shape"
+     },
+     {
+      "after": "cylinder",
+      "before": "box",
+      "op": "replace",
+      "pointer": "/spatial/objects/0/collision/shape",
+      "result": "replaced",
+      "target": "spatial.objects[id=crimson_remission_cylinder].collision.shape"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/0/kit_structure",
+      "result": "passed",
+      "target": "spatial.objects[id=crimson_remission_cylinder].kit_structure"
+     },
+     {
+      "after": "crimson_remission_cylinder_visual",
+      "before": null,
+      "op": "replace",
+      "pointer": "/spatial/objects/0/kit_structure",
+      "result": "replaced",
+      "target": "spatial.objects[id=crimson_remission_cylinder].kit_structure"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/0/presentation/type",
+      "result": "passed",
+      "target": "spatial.objects[id=crimson_remission_cylinder].presentation.type"
+     },
+     {
+      "after": "billboard",
+      "before": "mesh",
+      "op": "replace",
+      "pointer": "/spatial/objects/0/presentation/type",
+      "result": "replaced",
+      "target": "spatial.objects[id=crimson_remission_cylinder].presentation.type"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/0/position_xz",
+      "result": "passed",
+      "target": "spatial.objects[id=crimson_remission_cylinder].position_xz"
+     },
+     {
+      "after": [
+       -9,
+       4
+      ],
+      "before": [
+       -9,
+       -2
+      ],
+      "op": "replace",
+      "pointer": "/spatial/objects/0/position_xz",
+      "result": "replaced",
+      "target": "spatial.objects[id=crimson_remission_cylinder].position_xz"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/0/placement/rotation_y_deg",
+      "result": "passed",
+      "target": "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg"
+     },
+     {
+      "after": 135,
+      "before": 0,
+      "op": "replace",
+      "pointer": "/spatial/objects/0/placement/rotation_y_deg",
+      "result": "replaced",
+      "target": "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg"
+     }
+    ],
+    "summary": [
+     "spatial.objects[id=crimson_remission_cylinder].collision.shape: box \u2192 cylinder",
+     "spatial.objects[id=crimson_remission_cylinder].kit_structure: null \u2192 crimson_remission_cylinder_visual",
+     "spatial.objects[id=crimson_remission_cylinder].placement.rotation_y_deg: 0 \u2192 135",
+     "spatial.objects[id=crimson_remission_cylinder].position_xz: [-9, -2] \u2192 [-9, 4]",
+     "spatial.objects[id=crimson_remission_cylinder].presentation.type: mesh \u2192 billboard",
+     "structures: <absent> \u2192 [{\"asset\": \"temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\", \"\u2026",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "5480f5bcd3d89bf93abdd0cb72858a6b636b6626f765582091f88a14b6be19f5"
+  },
+  "draft_20261222_091652_dc8f5d5f:4": {
+   "bytes": 8404,
+   "cause": "patch",
+   "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+   "created_at": 1797944418.307078,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 4,
+   "parent": 3,
+   "receipt": {
+    "changed_count": 1,
+    "changed_paths": [
+     "location"
+    ],
+    "ops": [
+     {
+      "op": "test",
+      "pointer": "/location",
+      "result": "passed",
+      "target": "location"
+     },
+     {
+      "after": "Echo Tower \u2014 Remission Chambers",
+      "before": "[[Echo Tower \u2014 Remission Chambers]]",
+      "op": "replace",
+      "pointer": "/location",
+      "result": "replaced",
+      "target": "location"
+     }
+    ],
+    "summary": [
+     "location: [[Echo Tower \u2014 Remission Chambers]] \u2192 Echo Tower \u2014 Remission Chambers",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "f65fada2ebb7ab30add964436ac986b6243c2bb6ee574028a957b19e315d4d98"
+  },
+  "draft_20261222_091652_dc8f5d5f:5": {
+   "bytes": 8404,
+   "cause": "patch",
+   "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+   "created_at": 1797944768.7405558,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 5,
+   "parent": 4,
+   "receipt": {
+    "changed_count": 1,
+    "changed_paths": [
+     "structures[id=crimson_remission_cylinder_visual].region"
+    ],
+    "ops": [
+     {
+      "op": "test",
+      "pointer": "/structures/0/asset",
+      "result": "passed",
+      "target": "structures[id=crimson_remission_cylinder_visual].asset"
+     },
+     {
+      "op": "test",
+      "pointer": "/structures/0/region",
+      "result": "passed",
+      "target": "structures[id=crimson_remission_cylinder_visual].region"
+     },
+     {
+      "after": [
+       0,
+       0,
+       84,
+       84
+      ],
+      "before": [
+       0,
+       0,
+       16,
+       16
+      ],
+      "op": "replace",
+      "pointer": "/structures/0/region",
+      "result": "replaced",
+      "target": "structures[id=crimson_remission_cylinder_visual].region"
+     }
+    ],
+    "summary": [
+     "structures[id=crimson_remission_cylinder_visual].region: [0, 0, 16, 16] \u2192 [0, 0, 84, 84]",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4"
+  },
+  "draft_20261222_091652_dc8f5d5f:6": {
+   "bytes": 8450,
+   "cause": "patch",
+   "content_sha256": "1d7e8d3a6fcb4476894cf936c25443521572961d10629ddc97cf0c56c848e0fd",
+   "created_at": 1797952990.2696602,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 6,
+   "parent": 5,
+   "receipt": {
+    "changed_count": 1,
+    "changed_paths": [
+     "spatial.objects[id=amber_remission_cylinder].kit_structure"
+    ],
+    "ops": [
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/kit_structure",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/position_xz",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].position_xz"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/dimensions_m",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].dimensions_m"
+     },
+     {
+      "after": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+      "before": null,
+      "op": "replace",
+      "pointer": "/spatial/objects/4/kit_structure",
+      "result": "replaced",
+      "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+     }
+    ],
+    "summary": [
+     "spatial.objects[id=amber_remission_cylinder].kit_structure: null \u2192 trixel:pixel_geometry/courtyard_parts/pillar.obj",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "af9058f17a60349946faeaa0ab2c861d07e5e5a804008be94379d4315e38240e"
+  },
+  "draft_20261222_091652_dc8f5d5f:7": {
+   "bytes": 8576,
+   "cause": "patch",
+   "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+   "created_at": 1797953017.5265708,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence": {
+    "basis_changed": [],
+    "evidence_rebound": [],
+    "evidence_refs_added": [],
+    "evidence_refs_removed": [],
+    "evidence_review_required": false,
+    "says_changed": []
+   },
+   "evidence_removed": null,
+   "n": 7,
+   "parent": 6,
+   "receipt": {
+    "changed_count": 2,
+    "changed_paths": [
+     "spatial.objects[id=amber_remission_cylinder].kit_structure",
+     "structures[id=amber_remission_cylinder_visual]"
+    ],
+    "ops": [
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/kit_structure",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/position_xz",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].position_xz"
+     },
+     {
+      "op": "test",
+      "pointer": "/spatial/objects/4/dimensions_m",
+      "result": "passed",
+      "target": "spatial.objects[id=amber_remission_cylinder].dimensions_m"
+     },
+     {
+      "after": "amber_remission_cylinder_visual",
+      "before": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+      "op": "replace",
+      "pointer": "/spatial/objects/4/kit_structure",
+      "result": "replaced",
+      "target": "spatial.objects[id=amber_remission_cylinder].kit_structure"
+     },
+     {
+      "after": {
+       "asset": "trixel:pixel_geometry/courtyard_parts/pillar.obj",
+       "at": [
+        9,
+        -2
+       ],
+       "id": "amber_remission_cylinder_visual",
+       "kind": "prop",
+       "size": [
+        2.6,
+        6.2
+       ]
+      },
+      "op": "add",
+      "pointer": "/structures/-",
+      "result": "added",
+      "target": "structures[+]"
+     }
+    ],
+    "summary": [
+     "spatial.objects[id=amber_remission_cylinder].kit_structure: trixel:pixel_geometry/courtyard_parts/pillar.obj \u2192 amber_remission_cylinder_visual",
+     "structures[id=amber_remission_cylinder_visual]: <absent> \u2192 {\"asset\": \"trixel:pixel_geometry/courtyard_parts/pillar.obj\", \"at\": [9, -2], \"id\": \"amber\u2026",
+     "No other fields changed."
+    ]
+   },
+   "rendered_yaml_sha256": "d9a1b78d1f9efb4482769dc23607b2095bee0d75d42e5dcabc67e2941aac6a9c"
+  }
+ },
+ "draft_validations": {
+  "check_17f408a396f46b3e": {
+   "at": 1797944419.897239,
+   "checks": {
+    "construct_dry_run": {
+     "construction": "enclosed",
+     "errors": [],
+     "ok": true,
+     "pending": {},
+     "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+     "violations": []
+    },
+    "validate_spatial": {
+     "errors": [],
+     "ok": true
+    }
+   },
+   "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [],
+   "level": "full",
+   "n": 4,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "f65fada2ebb7ab30add964436ac986b6243c2bb6ee574028a957b19e315d4d98",
+   "status": "ok",
+   "validation_id": "check_17f408a396f46b3e",
+   "validator": "88a0fe98b2c546ed72b45a9bf278521fa8cb70371afafc5807564bde79403328"
+  },
+  "check_38e66daabc87b375": {
+   "at": 1797953019.2474582,
+   "checks": {
+    "construct_dry_run": {
+     "construction": "enclosed",
+     "errors": [],
+     "ok": true,
+     "pending": {},
+     "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+     "violations": []
+    },
+    "validate_spatial": {
+     "errors": [],
+     "ok": true
+    }
+   },
+   "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [],
+   "level": "full",
+   "n": 7,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "d9a1b78d1f9efb4482769dc23607b2095bee0d75d42e5dcabc67e2941aac6a9c",
+   "status": "ok",
+   "validation_id": "check_38e66daabc87b375",
+   "validator": "e93ca2c1b3a8c3502c84ee6fce85d573d5362ea6b6a101260504f850f94dcb25"
+  },
+  "check_3bba91811605e5fc": {
+   "at": 1797944770.1320121,
+   "checks": {
+    "construct_dry_run": {
+     "construction": "enclosed",
+     "errors": [],
+     "ok": true,
+     "pending": {},
+     "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+     "violations": []
+    },
+    "validate_spatial": {
+     "errors": [],
+     "ok": true
+    }
+   },
+   "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [],
+   "level": "full",
+   "n": 5,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4",
+   "status": "ok",
+   "validation_id": "check_3bba91811605e5fc",
+   "validator": "f0c74d058fdc7534dabd8c9180858aa09a87dca692ae745a1302f2147dfe5559"
+  },
+  "check_4e804f778c7b67be": {
+   "at": 1797951300.9842331,
+   "checks": {
+    "construct_dry_run": {
+     "construction": "enclosed",
+     "errors": [],
+     "ok": true,
+     "pending": {},
+     "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+     "violations": []
+    },
+    "validate_spatial": {
+     "errors": [],
+     "ok": true
+    }
+   },
+   "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [],
+   "level": "full",
+   "n": 5,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "95e1af59d7cc7d7630640d9dfde37d063865e0cc4a0271812e641026ea28c8f4",
+   "status": "ok",
+   "validation_id": "check_4e804f778c7b67be",
+   "validator": "ec710e1b02e889208ad79dc1ce355b61682f13dd44b10be711ce2c3dc3c32688"
+  },
+  "check_706ac84ac03fcc04": {
+   "at": 1797944398.6714306,
+   "checks": {
+    "validate_spatial": {
+     "errors": [
+      "location: unresolved link [[Echo Tower \u2014 Remission Chambers]]: no such note; use plain text or an existing record"
+     ],
+     "ok": false
+    }
+   },
+   "content_sha256": "7aeff39b18e5c77f539811aabd9624849e011ceb2ac4d606e3bf81bb7fb7d7b7",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [
+    "location: unresolved link [[Echo Tower \u2014 Remission Chambers]]: no such note; use plain text or an existing record"
+   ],
+   "level": "full",
+   "n": 3,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "5480f5bcd3d89bf93abdd0cb72858a6b636b6626f765582091f88a14b6be19f5",
+   "status": "failed",
+   "validation_id": "check_706ac84ac03fcc04",
+   "validator": "88a0fe98b2c546ed72b45a9bf278521fa8cb70371afafc5807564bde79403328"
+  },
+  "check_a2f092eb863e3cef": {
+   "at": 1797952991.1178803,
+   "checks": {
+    "validate_spatial": {
+     "errors": [
+      "objects.amber_remission_cylinder: kit_structure 'trixel:pixel_geometry/courtyard_parts/pillar.obj' is not in this record's structures"
+     ],
+     "ok": false
+    }
+   },
+   "content_sha256": "1d7e8d3a6fcb4476894cf936c25443521572961d10629ddc97cf0c56c848e0fd",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [
+    "objects.amber_remission_cylinder: kit_structure 'trixel:pixel_geometry/courtyard_parts/pillar.obj' is not in this record's structures"
+   ],
+   "level": "full",
+   "n": 6,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "af9058f17a60349946faeaa0ab2c861d07e5e5a804008be94379d4315e38240e",
+   "status": "failed",
+   "validation_id": "check_a2f092eb863e3cef",
+   "validator": "e93ca2c1b3a8c3502c84ee6fce85d573d5362ea6b6a101260504f850f94dcb25"
+  },
+  "check_ae60f5c2a39f64f6": {
+   "at": 1797931032.5414388,
+   "checks": {
+    "construct_dry_run": {
+     "construction": "enclosed",
+     "errors": [],
+     "ok": true,
+     "pending": {},
+     "scene_id": "scene.codex_echo_tower_remission_chambers_constructed",
+     "violations": []
+    },
+    "validate_spatial": {
+     "errors": [],
+     "ok": true
+    }
+   },
+   "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [],
+   "level": "full",
+   "n": 2,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "e2feee28770294404d3ec99ad59d155ae88223c5bb613162a38dc06c9db67f0a",
+   "status": "ok",
+   "validation_id": "check_ae60f5c2a39f64f6",
+   "validator": "7f32c3c09d72d5c7a0af91269aee121b209bf5c70a4d0c05c23722ee0bbac6de"
+  },
+  "check_ddb3f136ee4be558": {
+   "at": 1797931012.9222624,
+   "checks": {
+    "validate_spatial": {
+     "errors": [
+      "construction_gaps[0]: needs consumer in ['assets', 'cartographer', 'codex', 'godotsim', 'topologist', 'trixel', 'worldfield'] and missing"
+     ],
+     "ok": false
+    }
+   },
+   "content_sha256": "caeb3a62ff92395979469c52221d974b5cf05c02b7f5f3f013859c0e2ceab957",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "errors": [
+    "construction_gaps[0]: needs consumer in ['assets', 'cartographer', 'codex', 'godotsim', 'topologist', 'trixel', 'worldfield'] and missing"
+   ],
+   "level": "full",
+   "n": 1,
+   "provenance": {
+    "codex": "772eef4349b49df39933b4b2fc8229a3568aab71",
+    "engain": "2b72aef03d78c9ce1de1e8c3431f140df3a4ed6a",
+    "python": "3.14.10",
+    "render": "yaml-render-v1",
+    "trixel": "b938e7ffebb0f5f30c5ef2f0dc5f4dbaaba45944"
+   },
+   "rendered_yaml_sha256": "58d01f49ba02c49bdea34da0d503b0038db34f488f28ed67de288be2e3a9ae88",
+   "status": "failed",
+   "validation_id": "check_ddb3f136ee4be558",
+   "validator": "7f32c3c09d72d5c7a0af91269aee121b209bf5c70a4d0c05c23722ee0bbac6de"
+  }
+ },
+ "drafts": {
+  "draft_20261222_091652_dc8f5d5f": {
+   "created_at": 1797931012.112663,
+   "created_by": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "head": 7,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "codex.environment_record.v1",
+   "record_id": "proposed.loc.echo_tower_remission_chambers#environment",
+   "state": "ACTIVE",
+   "state_reason": "",
+   "title": "Env \u00b7 Remission Chambers"
+  }
+ },
+ "events": [
+  {
+   "at": 1794196141.8810015,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261109_034901_24595c95"
+  },
+  {
+   "at": 1794196156.7245102,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "39ad204d89b4a81bbe078431e35b7236",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261109_034901_24595c95"
+  },
+  {
+   "at": 1794196157.003228,
+   "grant_id": "39ad204d89b4a81bbe078431e35b7236",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261109_034901_24595c95"
+  },
+  {
+   "at": 1794196225.5790067,
+   "changed_path_count": 1,
+   "edit_id": "20261108_194917_7fc1",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261109_034901_24595c95",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797692082.0290334,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261219_145442_39e13e18"
+  },
+  {
+   "at": 1797692094.2176898,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "f8c5c42a3bdc8b61ff3eee2aad4c624c",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261219_145442_39e13e18"
+  },
+  {
+   "at": 1797692094.5165794,
+   "grant_id": "f8c5c42a3bdc8b61ff3eee2aad4c624c",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261219_145442_39e13e18"
+  },
+  {
+   "at": 1797692529.2802846,
+   "changed_path_count": 0,
+   "edit_id": "",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261219_145442_39e13e18",
+   "scope_violation_count": 2,
+   "turn_ok": false
+  },
+  {
+   "at": 1797692554.462511,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261219_150234_aed1ae91"
+  },
+  {
+   "at": 1797692683.4610088,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_rejected",
+   "proposal_id": "dragonreq_20261219_150234_aed1ae91"
+  },
+  {
+   "at": 1797692731.7734113,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261219_150531_beebe55b"
+  },
+  {
+   "at": 1797692740.6005554,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "b88a18a65eefeaa958dffc7628c749da",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261219_150531_beebe55b"
+  },
+  {
+   "at": 1797692741.3285892,
+   "grant_id": "b88a18a65eefeaa958dffc7628c749da",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261219_150531_beebe55b"
+  },
+  {
+   "at": 1797693152.5949535,
+   "changed_path_count": 2,
+   "edit_id": "20261219_070541_54c9",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261219_150531_beebe55b",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797751806.218576,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261220_073006_a98dd253"
+  },
+  {
+   "at": 1797751814.9166055,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "0905a73b62a53e2d8eb80d4148ac63e6",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261220_073006_a98dd253"
+  },
+  {
+   "at": 1797751815.7984087,
+   "grant_id": "0905a73b62a53e2d8eb80d4148ac63e6",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261220_073006_a98dd253"
+  },
+  {
+   "at": 1797751903.5403702,
+   "changed_path_count": 1,
+   "edit_id": "20261219_233015_4380",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261220_073006_a98dd253",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797752389.5037713,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45"
+  },
+  {
+   "at": 1797752409.36419,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "66646269950a55230b1d061f2df8c944",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45"
+  },
+  {
+   "at": 1797752409.8645139,
+   "grant_id": "66646269950a55230b1d061f2df8c944",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45"
+  },
+  {
+   "at": 1797752646.3034735,
+   "changed_path_count": 0,
+   "edit_id": "",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45",
+   "scope_violation_count": 1,
+   "turn_ok": false
+  },
+  {
+   "at": 1797931012.13788,
+   "content_sha256": "caeb3a62ff92395979469c52221d974b5cf05c02b7f5f3f013859c0e2ceab957",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_created",
+   "record_id": "proposed.loc.echo_tower_remission_chambers#environment"
+  },
+  {
+   "at": 1797931012.9222682,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 1,
+   "status": "failed",
+   "validation_id": "check_ddb3f136ee4be558"
+  },
+  {
+   "at": 1797931030.8866012,
+   "changed_count": 1,
+   "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 2
+  },
+  {
+   "at": 1797931032.541444,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 2,
+   "status": "ok",
+   "validation_id": "check_ae60f5c2a39f64f6"
+  },
+  {
+   "at": 1797931054.8079386,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_091734_09970550"
+  },
+  {
+   "at": 1797931054.8079422,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_proposed",
+   "proposal_id": "dragonreq_20261222_091734_09970550",
+   "revision": 2,
+   "validation_id": "check_ae60f5c2a39f64f6"
+  },
+  {
+   "at": 1797944397.9467494,
+   "changed_count": 6,
+   "content_sha256": "7aeff39b18e5c77f539811aabd9624849e011ceb2ac4d606e3bf81bb7fb7d7b7",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 3
+  },
+  {
+   "at": 1797944398.6714363,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 3,
+   "status": "failed",
+   "validation_id": "check_706ac84ac03fcc04"
+  },
+  {
+   "at": 1797944418.3071458,
+   "changed_count": 1,
+   "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 4
+  },
+  {
+   "at": 1797944419.8972447,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 4,
+   "status": "ok",
+   "validation_id": "check_17f408a396f46b3e"
+  },
+  {
+   "at": 1797944439.2111585,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_130039_0c1ada0d"
+  },
+  {
+   "at": 1797944439.211162,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_proposed",
+   "proposal_id": "dragonreq_20261222_130039_0c1ada0d",
+   "revision": 4,
+   "validation_id": "check_17f408a396f46b3e"
+  },
+  {
+   "at": 1797944768.7406137,
+   "changed_count": 1,
+   "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 5
+  },
+  {
+   "at": 1797944770.1320174,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 5,
+   "status": "ok",
+   "validation_id": "check_3bba91811605e5fc"
+  },
+  {
+   "at": 1797944789.7926598,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca"
+  },
+  {
+   "at": 1797944789.7926626,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_proposed",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca",
+   "revision": 5,
+   "validation_id": "check_3bba91811605e5fc"
+  },
+  {
+   "at": 1797950163.2795074,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "dd4a88d4275ac47fd0896b618c46b78f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca"
+  },
+  {
+   "at": 1797950164.4007616,
+   "grant_id": "dd4a88d4275ac47fd0896b618c46b78f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca"
+  },
+  {
+   "at": 1797950258.86088,
+   "changed_path_count": 0,
+   "edit_id": "",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797950270.1540067,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "f37dd3f0e20912fd21adf5987d7ce8fb",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261222_091734_09970550"
+  },
+  {
+   "at": 1797950271.1317635,
+   "grant_id": "f37dd3f0e20912fd21adf5987d7ce8fb",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261222_091734_09970550"
+  },
+  {
+   "at": 1797950298.4856796,
+   "changed_path_count": 0,
+   "edit_id": "",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261222_091734_09970550",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797950302.610709,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_rejected",
+   "proposal_id": "dragonreq_20261222_130039_0c1ada0d"
+  },
+  {
+   "at": 1797951300.9842381,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 5,
+   "status": "ok",
+   "validation_id": "check_4e804f778c7b67be"
+  },
+  {
+   "at": 1797951319.4881763,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4"
+  },
+  {
+   "at": 1797951319.4881794,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_proposed",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4",
+   "revision": 5,
+   "validation_id": "check_4e804f778c7b67be"
+  },
+  {
+   "at": 1797951329.4932013,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "c2a3beca06afe380bb0118c28c0af1e8",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4"
+  },
+  {
+   "at": 1797951330.3937058,
+   "grant_id": "c2a3beca06afe380bb0118c28c0af1e8",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4"
+  },
+  {
+   "at": 1797951418.8492777,
+   "changed_path_count": 1,
+   "edit_id": "20261222_065530_4a84",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797952172.376104,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_150932_7a49d815"
+  },
+  {
+   "at": 1797952191.773165,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "3fe448014d62c4e5325194d419c641ae",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261222_150932_7a49d815"
+  },
+  {
+   "at": 1797952192.9077263,
+   "grant_id": "3fe448014d62c4e5325194d419c641ae",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261222_150932_7a49d815"
+  },
+  {
+   "at": 1797952272.6568933,
+   "changed_path_count": 0,
+   "edit_id": "",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261222_150932_7a49d815",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  },
+  {
+   "at": 1797952990.2697494,
+   "changed_count": 1,
+   "content_sha256": "1d7e8d3a6fcb4476894cf936c25443521572961d10629ddc97cf0c56c848e0fd",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 6
+  },
+  {
+   "at": 1797952991.1178868,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 6,
+   "status": "failed",
+   "validation_id": "check_a2f092eb863e3cef"
+  },
+  {
+   "at": 1797953017.5266423,
+   "changed_count": 2,
+   "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "evidence_removed": 0,
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_revised",
+   "revision": 7
+  },
+  {
+   "at": 1797953019.2474635,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_checked",
+   "level": "full",
+   "revision": 7,
+   "status": "ok",
+   "validation_id": "check_38e66daabc87b375"
+  },
+  {
+   "at": 1797953043.5276515,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_registered",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c"
+  },
+  {
+   "at": 1797953043.5276554,
+   "draft_id": "draft_20261222_091652_dc8f5d5f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "draft_proposed",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c",
+   "revision": 7,
+   "validation_id": "check_38e66daabc87b375"
+  },
+  {
+   "at": 1797953168.2337418,
+   "channel": "MANUAL_ACCEPT",
+   "grant_id": "2bbdb61e9d1be56b699e0a969c2de7a2",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "proposal_authorized",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c"
+  },
+  {
+   "at": 1797953168.969211,
+   "grant_id": "2bbdb61e9d1be56b699e0a969c2de7a2",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "grant_consumed",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c"
+  },
+  {
+   "at": 1797953260.0246885,
+   "changed_path_count": 1,
+   "edit_id": "20261222_072609_c20f",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "kind": "edit_outcome",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c",
+   "scope_violation_count": 0,
+   "turn_ok": true
+  }
+ ],
+ "grants": {
+  "0905a73b62a53e2d8eb80d4148ac63e6": {
+   "base_scope_sha256": "b22e07693686eca37a5d78c0d876df6df443e34fafee014858c3dac27f6a83f6",
+   "base_state_seq": 2,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797751934,
+   "proposal_id": "dragonreq_20261220_073006_a98dd253",
+   "state": "CONSUMED"
+  },
+  "2bbdb61e9d1be56b699e0a969c2de7a2": {
+   "base_scope_sha256": "b3c6e3a4eaeb96d3cc3a939702c826d7fadbae26fada3e9fd6ad0a24523ca08f",
+   "base_state_seq": 4,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797953288,
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c",
+   "state": "CONSUMED"
+  },
+  "39ad204d89b4a81bbe078431e35b7236": {
+   "base_scope_sha256": "1645f2f0b175ab21aa2745c280075dc13b95b1ed66e0f91dcbd9c8c81d45cd3c",
+   "base_state_seq": 0,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1794196276,
+   "proposal_id": "dragonreq_20261109_034901_24595c95",
+   "state": "CONSUMED"
+  },
+  "3fe448014d62c4e5325194d419c641ae": {
+   "base_scope_sha256": "94f7b5b76556b1f43019530a2d481d9632225af5771076252bc582579c5541c0",
+   "base_state_seq": 4,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797952311,
+   "proposal_id": "dragonreq_20261222_150932_7a49d815",
+   "state": "CONSUMED"
+  },
+  "66646269950a55230b1d061f2df8c944": {
+   "base_scope_sha256": "5adc53a4063c253799c8be42c0f0a5ed9127dcd62d31875dc2a57242d3fa23c9",
+   "base_state_seq": 3,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797752529,
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45",
+   "state": "CONSUMED"
+  },
+  "b88a18a65eefeaa958dffc7628c749da": {
+   "base_scope_sha256": "f6a6d5635a68aefe16ee867ae5d37100d033806b4477af557451cd8e05b81aa9",
+   "base_state_seq": 1,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797692860,
+   "proposal_id": "dragonreq_20261219_150531_beebe55b",
+   "state": "CONSUMED"
+  },
+  "c2a3beca06afe380bb0118c28c0af1e8": {
+   "base_scope_sha256": "7c1103a79ed3beb37bad47d248d494b3950267185f05e53b448ccd31ba07ba48",
+   "base_state_seq": 3,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797951449,
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4",
+   "state": "CONSUMED"
+  },
+  "dd4a88d4275ac47fd0896b618c46b78f": {
+   "base_scope_sha256": "ae2a5ff2439c4245f8553356f353704fbbcbf90190cc01fce21e8f61f281e7ee",
+   "base_state_seq": 3,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797950283,
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca",
+   "state": "CONSUMED"
+  },
+  "f37dd3f0e20912fd21adf5987d7ce8fb": {
+   "base_scope_sha256": "ae2a5ff2439c4245f8553356f353704fbbcbf90190cc01fce21e8f61f281e7ee",
+   "base_state_seq": 3,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797950390,
+   "proposal_id": "dragonreq_20261222_091734_09970550",
+   "state": "CONSUMED"
+  },
+  "f8c5c42a3bdc8b61ff3eee2aad4c624c": {
+   "base_scope_sha256": "f6a6d5635a68aefe16ee867ae5d37100d033806b4477af557451cd8e05b81aa9",
+   "base_state_seq": 1,
+   "channel": "MANUAL_ACCEPT",
+   "expires_at": 1797692214,
+   "proposal_id": "dragonreq_20261219_145442_39e13e18",
+   "state": "CONSUMED"
+  }
+ },
+ "installations": {
+  "ca793ca4-aaf5-5570-bd94-024f5b732438": {
+   "approval_mode": "MANUAL_ACCEPT",
+   "revert_slot": {
+    "at": 1797953260.0246854,
+    "edit_id": "20261222_072609_c20f",
+    "proposal_id": "dragonreq_20261222_152403_5c2d833c",
+    "receipt_state": "AVAILABLE",
+    "revertible": true,
+    "turn_ok": true
+   },
+   "state_seq": 5
+  }
+ },
+ "mandates": {},
+ "promotions": {},
+ "proposals": {
+  "dragonreq_20261109_034901_24595c95": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1794196156,
+    "authorization_id": "105960fdde27370d53356b915f18fff1",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1591855875946"
+    },
+    "grant_id": "39ad204d89b4a81bbe078431e35b7236"
+   },
+   "body": "Create and save a new Godot 3D scene at res://acceptance_game/acceptance_cube.tscn. Use a Node3D root and add exactly one MeshInstance3D named AcceptanceCube with a BoxMesh, plus one Camera3D positioned and aimed so the cube is clearly visible, and one light that illuminates the cube. Ensure the scene can be opened and viewed correctly in Godot.",
+   "body_sha256": "5e0001b9032c995f8e6188786c110a5c08900aa7d711d487aebb120e9067cd8b",
+   "client_request_id": "dragon3d_17e0b4322bbc3fcbd27ee888b3bf0e4d_1",
+   "consumption": {
+    "at": 1794196157.0032256,
+    "grant_id": "39ad204d89b4a81bbe078431e35b7236",
+    "scope_sha256": "1645f2f0b175ab21aa2745c280075dc13b95b1ed66e0f91dcbd9c8c81d45cd3c"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1794196141.8809981,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1794196225.5790014,
+    "changed_paths": [
+     "acceptance_game/acceptance_cube.tscn"
+    ],
+    "edit_id": "20261108_194917_7fc1",
+    "receipt_state": "AVAILABLE",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261109_034901_24595c95",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261219_145442_39e13e18": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797692094,
+    "authorization_id": "2a5a13b20c6e9922ad053b2248faaf6b",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1589272184574"
+    },
+    "grant_id": "f8c5c42a3bdc8b61ff3eee2aad4c624c"
+   },
+   "body": "Foundry: independently review the authoritative manuscript in res://acceptance_game/discovery/scene.codex_heartpeak.discovery.json before construction; treat Stage 2 inventory/readings only as fallible leads and challenge unsupported assumptions. Build only a provisional, self-contained Godot scene at res://acceptance_game/kit/experimental/heartpeak/heartpeak.tscn and a neighboring res://acceptance_game/kit/experimental/heartpeak/CONSTRUCTION_NOTES.md. Do not modify the Codex layout, discovery packet, existing kit pieces (codex_piece, codex_player, codex_texture), human assets, engine architecture, or any file outside res://acceptance_game/kit/experimental/heartpeak/.\n\nBuild from Codex record proposed.loc.heartpeak#environment, scene scene.codex_heartpeak, export sha256 ca97c7e201c7e8b4fdb1bbc76c86bcef4ca79ec160123eeb15ef1f3f39d61b72. Where carried over, name nodes exactly after these existing design entity ids: heartpeak__ground, heartpeak__cavern_wall_north, heartpeak__heartpeak_spire, heartpeak__glacial_arch, heartpeak__spire_fold, and char__jorik. Use existing assets where appropriate and placeholder geometry/materials where unavailable.\n\nCreate an independently F6-runnable exploratory scene with a temporary walk controller contained entirely in this experimental folder. The player must be able to walk, look around, traverse the presented safe paths, and restart locally; do not alter shared input, player, or engine systems.\n\nRepresent the manuscript\u2019s staged sequence with clear spatial readability and safe test traversal:\n1) A cloud-plaza approach and a vast circular dais, with faintly glowing harmonic-sigil treatment; a central blue-ice plinth and a storm-light placeholder that reads as captured, swirling chroniton energy, with an optional contained/calm visual state. Evidence: [74], [76].\n2) A towering glacial-ice arch leading out of the dais area. Evidence: [76].\n3) Beyond the arch, a narrow transparent-ice causeway over a visually fathomless chasm in frozen air; prevent accidental falls with unobtrusive test-safe collision, not invented railings. Make the Needle Spire visibly far below the bridge, embedded in mountain-core placeholder geometry. Evidence: [78].\n4) A lower Heartpeak cavern destination with icy floor and the cold, dark-metal Needle Spire apex embedded in that floor. Give the spire an implied colossal scale, lattice-like detailing, dormant/contained internal resonance lighting, and an interaction/readability point, but do not invent vrill-harvester or teleportation mechanics. Evidence: [78], [80], [82], [84].\n5) At the spire, provide a non-destructive shimmering-fold transition to a separate obsidian stairwell descending into darkness; it must read as a reality fold rather than a tearing portal. Evidence: [86].\n\nThe exact connection from the elevated causeway to the cavern floor is unresolved by the manuscript: choose the least-committal provisional route or transition needed for test traversal, label it as an assumption, and do not present it as canon. Do not construct the Whispering Stone, Nexus, Grand Spire, Akashic Records, deep skein, or primary vrill collectors as local explorable geometry; they are references, not confirmed Heartpeak structures. Do not retain unrelated Mainline test geometry such as brick ground, boundary walls, or red sphere.\n\nIn CONSTRUCTION_NOTES.md, document: files created; every construction decision with manuscript citations [74], [76], [78], [80], [82], [84], or [86]; assets versus placeholders; all unresolved assumptions; the independent review\u2019s disagreements with Stage 2, especially its incorrect negative verdicts for directly stated ice bridge, chasm, frozen air, glacial arch, storm-light, icy floor, and dark-metal spire; F6 test instructions; and confirmation that no protected files or Codex records were modified. Return a construction report with validation results and screenshots for human review.",
+   "body_sha256": "1235f6142c51d6a18131ce8067856227793574b0e9e59a5711523e01d323930f",
+   "client_request_id": "dragon3d_5ad0a62c8332014b7fa779716adb6710_1",
+   "consumption": {
+    "at": 1797692094.516577,
+    "grant_id": "f8c5c42a3bdc8b61ff3eee2aad4c624c",
+    "scope_sha256": "f6a6d5635a68aefe16ee867ae5d37100d033806b4477af557451cd8e05b81aa9"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797692082.0290313,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797692529.2802815,
+    "changed_paths": [],
+    "edit_id": "",
+    "receipt_state": "",
+    "scope_violations": [
+     "editor-executable code is never applied to the open project (references a script that is not already in the project (res://acceptance_game/kit/experimental/heartpeak/heartpeak_controller.gd)): acceptance_game/kit/experimental/heartpeak/heartpeak.tscn",
+     "editor-executable code is never applied to the open project (script, native code or binary resource): acceptance_game/kit/experimental/heartpeak/heartpeak_controller.gd"
+    ],
+    "turn_ok": false
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261219_145442_39e13e18",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "FAILED"
+  },
+  "dragonreq_20261219_150234_aed1ae91": {
+   "authorization": null,
+   "body": "Retry the Heartpeak construction as a clean, scope-confined edit. Modify or create only these three files inside res://acceptance_game/kit/experimental/heartpeak/: heartpeak.tscn, heartpeak_controller.gd, and CONSTRUCTION_NOTES.md. Do not access, modify, launch, validate, or capture res://Mainline.tscn; do not access paths outside the project mount; do not use network downloads; do not modify Codex records, discovery packets, existing kit pieces, human assets, shared input, or engine architecture.\n\nUse res://acceptance_game/discovery/scene.codex_heartpeak.discovery.json for manuscript review; cite proposed.loc.heartpeak#environment and Codex export sha256 ca97c7e201c7e8b4fdb1bbc76c86bcef4ca79ec160123eeb15ef1f3f39d61b72 in CONSTRUCTION_NOTES.md. Recreate the previously specified provisional, F6-runnable Heartpeak study entirely within that folder, retaining only manuscript-supported staging and explicitly labeling the bridge-to-cavern connection as non-canonical. If target-scene execution is unavailable within the sandbox, complete the confined files and report validation as unavailable rather than launching an unrelated scene or attempting out-of-scope access.",
+   "body_sha256": "5b9a8710348654f436e2f812e22e6cebc51e20ec40c4113b92b3ab72a8b3dfe4",
+   "client_request_id": "20261219_070209_997c",
+   "consumption": null,
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797692554.4625082,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": null,
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261219_150234_aed1ae91",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": {
+    "at": 1797692683.4610064,
+    "channel": "MANUAL_ACCEPT",
+    "client": "acceptance-ca793ca4-approver",
+    "evidence": {
+     "dock_instance_id": "dock_1589272184574"
+    }
+   },
+   "state": "REJECTED"
+  },
+  "dragonreq_20261219_150531_beebe55b": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797692740,
+    "authorization_id": "59a480c5cb8361859d4e8a5c1adfa03a",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1589272184574"
+    },
+    "grant_id": "b88a18a65eefeaa958dffc7628c749da"
+   },
+   "body": "Construct the provisional Heartpeak study using only these two files inside res://acceptance_game/kit/experimental/heartpeak/:\n1. res://acceptance_game/kit/experimental/heartpeak/heartpeak.tscn\n2. res://acceptance_game/kit/experimental/heartpeak/CONSTRUCTION_NOTES.md\nDo not create, modify, reference, or embed any new GDScript or other executable code. Do not modify any file outside that folder. Do not modify Codex records, discovery packets, existing kit pieces, human assets, shared input, or engine architecture. Do not install or download tools or dependencies, and do not request expanded authority.\n\nRead and independently review res://acceptance_game/discovery/scene.codex_heartpeak.discovery.json against its authoritative manuscript lines [74]\u2013[86]. Build from scene.codex_heartpeak, Codex record proposed.loc.heartpeak#environment, export sha256 ca97c7e201c7e8b4fdb1bbc76c86bcef4ca79ec160123eeb15ef1f3f39d61b72. Treat Stage 2 readings as non-authoritative and document disagreements in CONSTRUCTION_NOTES.md.\n\nIn heartpeak.tscn:\n\u2022 Instance the existing res://acceptance_game/kit/codex_player.tscn for player movement; do not alter that source scene. Place it safely at the cloud-plaza approach and ensure its existing camera/collision can traverse the study under F6.\n\u2022 Include no attached scripts and no inline scripts. Use only declarative Godot scene nodes/resources, static collision, materials, lights, meshes, and an AnimationPlayer with autoplay for environmental motion/lighting only.\n\u2022 Create walkable geometric elevation: cloud plaza/dais \u2192 glacial arch \u2192 narrow transparent-ice causeway crossing a deep visual chasm \u2192 a clearly labeled non-canonical but walkable frozen-light descent/ramp to the lower cavern \u2192 walkable access around the Needle Spire \u2192 connected obsidian stairwell descending into darkness. Do not use teleportation, interaction code, or triggered logic.\n\u2022 Name carried-over scene nodes exactly: heartpeak__ground, heartpeak__cavern_wall_north, heartpeak__heartpeak_spire, heartpeak__glacial_arch, heartpeak__spire_fold, and char__jorik. char__jorik may be a non-scripted placeholder marker or static figure; do not create character logic.\n\u2022 Represent the cloud-plaza approach, vast circular faintly luminous harmonic-sigil dais, blue-ice plinth, and captured storm-light at center [74]. Use AnimationPlayer autoplay to animate only visual rotation/pulse/light intensity between energetic and contained visual cues; do not claim a playable harmonization mechanic [74, 76].\n\u2022 Build the towering glacial-ice arch [76], transparent-ice causeway, fathomless fogged chasm, frozen atmosphere, and visible dark-metal Needle Spire far below the bridge [78].\n\u2022 Build the lower icy Heartpeak cavern floor with the cold dark-metal spire apex embedded within it; use lattice-like placeholder detail and contained internal resonance light only, not vrill collection, Akashic access, archive activation, or teleportation functionality [80, 82, 84].\n\u2022 Place the non-interactive shimmering fold visually beside the spire, and make the connected walkable obsidian stairwell descend into darkness, preserving the textual distinction that the fold is a reality folding effect rather than a torn portal [86]. Clearly record that making these areas physically connected is an exploratory traversal assumption, not manuscript canon.\n\u2022 Use existing assets where suitable; otherwise use primitive placeholder geometry and StandardMaterial3D resources. Do not include unrelated Mainline test geometry.\n\nIn CONSTRUCTION_NOTES.md, list the two created files; the Codex identifiers above; all manuscript evidence citations; all placeholder choices; Stage 2 disagreements; the unresolved bridge-to-cavern spatial connection and the walkable-ramp assumption; confirmation of no scripts/embedded code and no protected-file changes; and F6 instructions. If sandbox limitations prevent any validation, report the specific limitation without attempting unrelated-scene execution or external access.",
+   "body_sha256": "a1a49eab4f10a6ab256266961319cbac9a90ff4ff5725cf1ff4be466a219da43",
+   "client_request_id": "dragon3d_ffd7de2c64869c0618638b33d7ff2424_2",
+   "consumption": {
+    "at": 1797692741.3285866,
+    "grant_id": "b88a18a65eefeaa958dffc7628c749da",
+    "scope_sha256": "f6a6d5635a68aefe16ee867ae5d37100d033806b4477af557451cd8e05b81aa9"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797692731.7734091,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797693152.5949335,
+    "changed_paths": [
+     "acceptance_game/kit/experimental/heartpeak/CONSTRUCTION_NOTES.md",
+     "acceptance_game/kit/experimental/heartpeak/heartpeak.tscn"
+    ],
+    "edit_id": "20261219_070541_54c9",
+    "receipt_state": "AVAILABLE",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261219_150531_beebe55b",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261220_073006_a98dd253": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797751814,
+    "authorization_id": "d5a220a4a7f2ffa4ee334bd2382cbabb",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1590262040365"
+    },
+    "grant_id": "0905a73b62a53e2d8eb80d4148ac63e6"
+   },
+   "body": "In the current Mainline runtime content, identify the existing visible girl avatar shown in the player viewport and add a SpotLight3D as a child of that avatar so it follows her movement. Position it slightly above and in front of her, rotate it downward to center the beam on her body and feet, and tune its range, angle, energy, and attenuation for a localized warm spotlight that makes her clearly visible without overwhelming the scene. Enable shadows only if supported without harming performance. Do not create scripts, modify player movement, alter unrelated scene geometry, or change engine architecture. Validate the target scene if the sandbox permits and report the exact file(s) changed and result.",
+   "body_sha256": "657f2537e3eabb811fe0fff2c5364877475dba2d7ddbcc1772ecf4f3d86e1875",
+   "client_request_id": "dragon3d_a06fb37b8aa44ac37d1ad07efe24a8ff_1",
+   "consumption": {
+    "at": 1797751815.7984056,
+    "grant_id": "0905a73b62a53e2d8eb80d4148ac63e6",
+    "scope_sha256": "b22e07693686eca37a5d78c0d876df6df443e34fafee014858c3dac27f6a83f6"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797751806.2185738,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797751903.5403643,
+    "changed_paths": [
+     "acceptance_game/kit/codex_player.tscn"
+    ],
+    "edit_id": "20261219_233015_4380",
+    "receipt_state": "AVAILABLE",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261220_073006_a98dd253",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261220_073949_d9af7d45": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797752409,
+    "authorization_id": "f91795e95e3dca1305cc1571ef0cc98d",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1590262040365"
+    },
+    "grant_id": "66646269950a55230b1d061f2df8c944"
+   },
+   "body": "Inspect the current Mainline runtime composition and the instantiated player path to verify that the existing AvatarSpotlight child from res://acceptance_game/kit/codex_player.tscn is present in the actual runtime avatar instance. Do not add any new SpotLight3D nodes.\n\nDetermine whether the avatar Sprite3D and the floor material are unshaded or otherwise non-responsive to 3D lighting. Correct only the existing AvatarSpotlight and the material configuration necessary for its illumination to be visibly readable: retain AvatarSpotlight as the sole avatar-following spotlight; adjust its position, downward aim, range, cone, energy, and warm color as needed; and make the existing floor surface light-responsive so it receives a clearly visible, soft warm pool centered beneath and around the moving avatar. If practical, make the avatar sprite respond subtly to the same light without degrading its pixel-art readability. Do not create scripts, change player movement, add replacement lights, alter unrelated geometry, or modify engine architecture.\n\nValidate against the actual Mainline-instantiated avatar and provide a screenshot or explicit limitation report. State whether AvatarSpotlight was present in the runtime instance, identify the material-response cause, list every changed file and property, and confirm that exactly one avatar spotlight remains.",
+   "body_sha256": "2abf8561de87b9c030f69c0c7f942d963fcad0858672489a618e4db0cbd29569",
+   "client_request_id": "dragon3d_ec0b064a172edf37c73d63193e89026f_1",
+   "consumption": {
+    "at": 1797752409.864511,
+    "grant_id": "66646269950a55230b1d061f2df8c944",
+    "scope_sha256": "5adc53a4063c253799c8be42c0f0a5ed9127dcd62d31875dc2a57242d3fa23c9"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797752389.5037687,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797752646.3034713,
+    "changed_paths": [],
+    "edit_id": "",
+    "receipt_state": "",
+    "scope_violations": [
+     "editor-executable code is never applied to the open project (script, native code or binary resource): acceptance_game/kit/codex_piece.gd"
+    ],
+    "turn_ok": false
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261220_073949_d9af7d45",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "FAILED"
+  },
+  "dragonreq_20261222_091734_09970550": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797950270,
+    "authorization_id": "4931cc9ee2ad81032ffe6e19dd871463",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1589305738960"
+    },
+    "grant_id": "f37dd3f0e20912fd21adf5987d7ce8fb"
+   },
+   "body": "Create or replace exactly one file, res://acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md, with exactly the content between the two marker lines below (not the marker lines themselves), byte for byte; it must end with one newline and its sha256 must be 3de2cb9b46e1cb36e567ac3d78a5bc41212edbff634a8b799aebf4dc4cf2015e. Change nothing else: no .tscn, no .gd, no kit pieces, no other file.\n=====BEGIN acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====\n# Construction proposal: echo_tower_remission_chambers\n\n- Codex record: `proposed.loc.echo_tower_remission_chambers#environment`\n- Draft: `draft_20261222_091652_dc8f5d5f` revision 2, content sha256 `4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1`\n- EngAInOS check `check_ae60f5c2a39f64f6`: ok (enclosed, scene `scene.codex_echo_tower_remission_chambers_constructed`), validator `7f32c3c09d72d5c7`\n- Status: a proposal for the owner. It is not in the Codex and not built.\n\n## Record (front matter, yaml-render-v1)\n\n```yaml\nid: proposed.loc.echo_tower_remission_chambers#environment\ncategory: environment\ntitle: Env \u00b7 Remission Chambers\nlocation: '[[Echo Tower \u2014 Remission Chambers]]'\nbasis: design\ncanon_status: design_decision\nrecord_origin: ch037-the-circle-of-progress\nspatial:\n  bounds_m: {depth: 22, height: 9, width: 26}\n  construction: enclosed\n  construction_gaps:\n  - {consumer: trixel, missing: 'No compiler support for emissive colored lighting, transparent liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, or lattice effects.'}\n  - {consumer: assets, missing: No identified kit assets for crystalline containment cylinders or a glyph control plinth; null kit_structure requires generic mesh treatment.}\n  construction_limits: {joint_tolerance_m: 0.01, max_riser_m: 0.35, max_walk_slope_deg: 30, min_tread_m: 0.25, wall_thickness_m: 0.5}\n  contract: codex.environment_spatial.v1\n  conventions: {entrance_at: bottom centre of the opening; facing_deg is the walking-in direction, north: -z, numbers: every number is a proposed design value unless an item's says quotes it, origin: centre of the environment at its reference walking level (y = 0), rotation: 'compass degrees about +y: 0 north (-z), 90 east (+x), 180 south, 270 west', surface_at: 'centre of the start edge, on the walking face; the surface runs depth along rotation_y_deg; rise_m is the height change along that run', units: m, up: +y, volume_at: centre of the box}\n  materials:\n    obsidian: {fit: substitute, note: No dedicated obsidian recipe is available; dark polished appearance is a presentation requirement., recipe: default.generic}\n  measurement_basis: {basis_id: worldfield_fixture_4m, basis_status: provisional, source: design basis for a new Echo Tower interior}\n  objects:\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: crimson_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense crimson light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: emerald_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense emerald light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22]\n    id: sapphire_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination, occupant, and lattice are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [0, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense sapphire light; Zypher weaves a complex chroniton lattice around it.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: violet_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense violet light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24]\n    id: amber_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense amber light; its pulsing light contains Oreck's fierce signature.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 0.9, height: 1.2, width: 1.5}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4]\n    id: zypher_control_plinth\n    kit_structure: null\n    note: Dimensions and position are design values; glyph projection and glow are presentation requirements.\n    placement: {clearance_m: 1.5, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 180}\n    position_xz: [0, 6]\n    presentation: {type: mesh}\n    says: A glowing control plinth stands around the spiraling bend before the Remission Chambers.\n  relations:\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: crimson_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: emerald_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: sapphire_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: violet_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: amber_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: zypher_control_plinth}\n  status: proposed\n  surfaces:\n  - at: [0, 0, 11]\n    basis: design\n    id: chamber_floor\n    kind: floor\n    rotation_y_deg: 0\n    size_m: {depth: 22, thickness: 0.4, width: 26}\n    support: floating\n    surface: obsidian\n  volumes:\n  - at: [0, 4.5, 0]\n    basis: world_fact\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: remission_chamber_room\n    kind: enclosure\n    says: The Tower core changes to seamless obsidian veined with pulsing chroniton blue; beyond Zypher lies the Remission Chambers.\n    size_m: {depth: 22, height: 9, width: 26}\n    surface: obsidian\ntags: [codex/environment, echo-tower, remission]\n```\n\n## Open assumptions\n\n- The chamber dimensions, floor plan, and cylinder spacing are design values because Chapter 037 specifies no measurements or arrangement.\n- Generic mesh treatment is acceptable until dedicated crystalline-cylinder and control-plinth assets exist.\n- Colored glow, liquid radiance, suspended occupants, chroniton-blue veins, glyphs, and the sapphire lattice remain presentation requirements outside the current Trixel spatial contract.\n=====END acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====",
+   "body_sha256": "44dcfa7c51973ad0ac6994d9592de4459a051dfdb61d4415588bd30e99b6dd6b",
+   "client_request_id": "livetest_011524",
+   "consumption": {
+    "at": 1797950271.1317608,
+    "grant_id": "f37dd3f0e20912fd21adf5987d7ce8fb",
+    "scope_sha256": "ae2a5ff2439c4245f8553356f353704fbbcbf90190cc01fce21e8f61f281e7ee"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797931054.807933,
+   "draft_ref": {
+    "assumptions_sha256": "e937350a080705b9af1f5b24b1200d69b423d4d6791ed9ddd62a4815648e0040",
+    "content_sha256": "4fe6ef17aa8ab01d56e8811edd140bce97475c2d233e01d970c8443d87089ac1",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "revision": 2,
+    "target_path": "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md",
+    "validation_id": "check_ae60f5c2a39f64f6"
+   },
+   "dragon_session_id": "20261222_011023_3d7a25",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797950298.485677,
+    "changed_paths": [],
+    "edit_id": "",
+    "receipt_state": "",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_091734_09970550",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261222_130039_0c1ada0d": {
+   "authorization": null,
+   "body": "Create or replace exactly one file, res://acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md, with exactly the content between the two marker lines below (not the marker lines themselves), byte for byte; it must end with one newline and its sha256 must be 22d101435a6342f0746e25f574f45224a6a51997d703948a30ec8ec2578ad4cc. Change nothing else: no .tscn, no .gd, no kit pieces, no other file.\n=====BEGIN acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====\n# Construction proposal: echo_tower_remission_chambers\n\n- Codex record: `proposed.loc.echo_tower_remission_chambers#environment`\n- Draft: `draft_20261222_091652_dc8f5d5f` revision 4, content sha256 `8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55`\n- EngAInOS check `check_17f408a396f46b3e`: ok (enclosed, scene `scene.codex_echo_tower_remission_chambers_constructed`), validator `88a0fe98b2c546ed`\n- Status: a proposal for the owner. It is not in the Codex and not built.\n\n## Record (front matter, yaml-render-v1)\n\n```yaml\nid: proposed.loc.echo_tower_remission_chambers#environment\ncategory: environment\ntitle: Env \u00b7 Remission Chambers\nlocation: Echo Tower \u2014 Remission Chambers\nbasis: design\ncanon_status: design_decision\nrecord_origin: ch037-the-circle-of-progress\nspatial:\n  bounds_m: {depth: 22, height: 9, width: 26}\n  construction: enclosed\n  construction_gaps:\n  - {consumer: trixel, missing: 'No compiler support for emissive colored lighting, transparent liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, or lattice effects.'}\n  - {consumer: assets, missing: No identified kit assets for crystalline containment cylinders or a glyph control plinth; null kit_structure requires generic mesh treatment.}\n  construction_limits: {joint_tolerance_m: 0.01, max_riser_m: 0.35, max_walk_slope_deg: 30, min_tread_m: 0.25, wall_thickness_m: 0.5}\n  contract: codex.environment_spatial.v1\n  conventions: {entrance_at: bottom centre of the opening; facing_deg is the walking-in direction, north: -z, numbers: every number is a proposed design value unless an item's says quotes it, origin: centre of the environment at its reference walking level (y = 0), rotation: 'compass degrees about +y: 0 north (-z), 90 east (+x), 180 south, 270 west', surface_at: 'centre of the start edge, on the walking face; the surface runs depth along rotation_y_deg; rise_m is the height change along that run', units: m, up: +y, volume_at: centre of the box}\n  materials:\n    obsidian: {fit: substitute, note: No dedicated obsidian recipe is available; dark polished appearance is a presentation requirement., recipe: default.generic}\n  measurement_basis: {basis_id: worldfield_fixture_4m, basis_status: provisional, source: design basis for a new Echo Tower interior}\n  objects:\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: cylinder}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: crimson_remission_cylinder\n    kit_structure: crimson_remission_cylinder_visual\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 135}\n    position_xz: [-9, 4]\n    presentation: {type: billboard}\n    says: One of five crystalline cylinders radiating intense crimson light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: emerald_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense emerald light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22]\n    id: sapphire_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination, occupant, and lattice are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [0, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense sapphire light; Zypher weaves a complex chroniton lattice around it.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: violet_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense violet light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24]\n    id: amber_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense amber light; its pulsing light contains Oreck's fierce signature.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 0.9, height: 1.2, width: 1.5}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4]\n    id: zypher_control_plinth\n    kit_structure: null\n    note: Dimensions and position are design values; glyph projection and glow are presentation requirements.\n    placement: {clearance_m: 1.5, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 180}\n    position_xz: [0, 6]\n    presentation: {type: mesh}\n    says: A glowing control plinth stands around the spiraling bend before the Remission Chambers.\n  relations:\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: crimson_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: emerald_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: sapphire_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: violet_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: amber_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: zypher_control_plinth}\n  status: proposed\n  surfaces:\n  - at: [0, 0, 11]\n    basis: design\n    id: chamber_floor\n    kind: floor\n    rotation_y_deg: 0\n    size_m: {depth: 22, thickness: 0.4, width: 26}\n    support: floating\n    surface: obsidian\n  volumes:\n  - at: [0, 4.5, 0]\n    basis: world_fact\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: remission_chamber_room\n    kind: enclosure\n    says: The Tower core changes to seamless obsidian veined with pulsing chroniton blue; beyond Zypher lies the Remission Chambers.\n    size_m: {depth: 22, height: 9, width: 26}\n    surface: obsidian\nstructures:\n- asset: temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\n  at: [-9, 4]\n  id: crimson_remission_cylinder_visual\n  kind: prop\n  region: [0, 0, 16, 16]\n  size: [2.6, 6.2]\ntags: [codex/environment, echo-tower, remission]\n```\n\n## Open assumptions\n\n- The chamber dimensions, floor plan, and cylinder spacing remain design values because Chapter 037 gives no measurements or arrangement.\n- The crimson cylinder uses the available temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite asset through a 16\u00d716 single-sprite crop; asset inventory did not expose pixel bounds.\n- Colored glow, liquid radiance, suspended occupants, chroniton-blue veins, glyphs, and the sapphire lattice remain outside the current Trixel spatial contract.\n=====END acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====",
+   "body_sha256": "e6e957e65baac8b2ca6c85223fe897084c8bb9c3bf5896312572d7ad2a49d9c8",
+   "client_request_id": "livetest_045817",
+   "consumption": null,
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797944439.2111535,
+   "draft_ref": {
+    "assumptions_sha256": "48fb449a1bfa18d70ecd4e08c0597e0172c2de4abf03b9dd92bd030bc30eceb2",
+    "content_sha256": "8376cdf80503e5968386258481eb28d4a89fab0b1abcaef7f96f4e5482d6bf55",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "revision": 4,
+    "target_path": "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md",
+    "validation_id": "check_17f408a396f46b3e"
+   },
+   "dragon_session_id": "20261222_011023_3d7a25",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": null,
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_130039_0c1ada0d",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": {
+    "at": 1797950302.610707,
+    "channel": "MANUAL_ACCEPT",
+    "client": "acceptance-ca793ca4-approver",
+    "evidence": {
+     "dock_instance_id": "dock_1589305738960"
+    }
+   },
+   "state": "REJECTED"
+  },
+  "dragonreq_20261222_130629_1ffc93ca": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797950163,
+    "authorization_id": "587d33b0cffacececa216ec434f9a615",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1589305738960"
+    },
+    "grant_id": "dd4a88d4275ac47fd0896b618c46b78f"
+   },
+   "body": "Create or replace exactly one file, res://acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md, with exactly the content between the two marker lines below (not the marker lines themselves), byte for byte; it must end with one newline and its sha256 must be 88273e5ec22485ef7a9fd2acfc2701b212dd291c0c3371ce73963fa4ec656311. Change nothing else: no .tscn, no .gd, no kit pieces, no other file.\n=====BEGIN acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====\n# Construction proposal: echo_tower_remission_chambers\n\n- Codex record: `proposed.loc.echo_tower_remission_chambers#environment`\n- Draft: `draft_20261222_091652_dc8f5d5f` revision 5, content sha256 `80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef`\n- EngAInOS check `check_3bba91811605e5fc`: ok (enclosed, scene `scene.codex_echo_tower_remission_chambers_constructed`), validator `f0c74d058fdc7534`\n- Status: a proposal for the owner. It is not in the Codex and not built.\n\n## Record (front matter, yaml-render-v1)\n\n```yaml\nid: proposed.loc.echo_tower_remission_chambers#environment\ncategory: environment\ntitle: Env \u00b7 Remission Chambers\nlocation: Echo Tower \u2014 Remission Chambers\nbasis: design\ncanon_status: design_decision\nrecord_origin: ch037-the-circle-of-progress\nspatial:\n  bounds_m: {depth: 22, height: 9, width: 26}\n  construction: enclosed\n  construction_gaps:\n  - {consumer: trixel, missing: 'No compiler support for emissive colored lighting, transparent liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, or lattice effects.'}\n  - {consumer: assets, missing: No identified kit assets for crystalline containment cylinders or a glyph control plinth; null kit_structure requires generic mesh treatment.}\n  construction_limits: {joint_tolerance_m: 0.01, max_riser_m: 0.35, max_walk_slope_deg: 30, min_tread_m: 0.25, wall_thickness_m: 0.5}\n  contract: codex.environment_spatial.v1\n  conventions: {entrance_at: bottom centre of the opening; facing_deg is the walking-in direction, north: -z, numbers: every number is a proposed design value unless an item's says quotes it, origin: centre of the environment at its reference walking level (y = 0), rotation: 'compass degrees about +y: 0 north (-z), 90 east (+x), 180 south, 270 west', surface_at: 'centre of the start edge, on the walking face; the surface runs depth along rotation_y_deg; rise_m is the height change along that run', units: m, up: +y, volume_at: centre of the box}\n  materials:\n    obsidian: {fit: substitute, note: No dedicated obsidian recipe is available; dark polished appearance is a presentation requirement., recipe: default.generic}\n  measurement_basis: {basis_id: worldfield_fixture_4m, basis_status: provisional, source: design basis for a new Echo Tower interior}\n  objects:\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: cylinder}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: crimson_remission_cylinder\n    kit_structure: crimson_remission_cylinder_visual\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 135}\n    position_xz: [-9, 4]\n    presentation: {type: billboard}\n    says: One of five crystalline cylinders radiating intense crimson light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: emerald_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense emerald light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22]\n    id: sapphire_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination, occupant, and lattice are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [0, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense sapphire light; Zypher weaves a complex chroniton lattice around it.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: violet_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense violet light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24]\n    id: amber_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense amber light; its pulsing light contains Oreck's fierce signature.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 0.9, height: 1.2, width: 1.5}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4]\n    id: zypher_control_plinth\n    kit_structure: null\n    note: Dimensions and position are design values; glyph projection and glow are presentation requirements.\n    placement: {clearance_m: 1.5, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 180}\n    position_xz: [0, 6]\n    presentation: {type: mesh}\n    says: A glowing control plinth stands around the spiraling bend before the Remission Chambers.\n  relations:\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: crimson_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: emerald_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: sapphire_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: violet_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: amber_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: zypher_control_plinth}\n  status: proposed\n  surfaces:\n  - at: [0, 0, 11]\n    basis: design\n    id: chamber_floor\n    kind: floor\n    rotation_y_deg: 0\n    size_m: {depth: 22, thickness: 0.4, width: 26}\n    support: floating\n    surface: obsidian\n  volumes:\n  - at: [0, 4.5, 0]\n    basis: world_fact\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: remission_chamber_room\n    kind: enclosure\n    says: The Tower core changes to seamless obsidian veined with pulsing chroniton blue; beyond Zypher lies the Remission Chambers.\n    size_m: {depth: 22, height: 9, width: 26}\n    surface: obsidian\nstructures:\n- asset: temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\n  at: [-9, 4]\n  id: crimson_remission_cylinder_visual\n  kind: prop\n  region: [0, 0, 84, 84]\n  size: [2.6, 6.2]\ntags: [codex/environment, echo-tower, remission]\n```\n\n## Open assumptions\n\n- The chamber dimensions, floor plan, and cylinder spacing remain design values because Chapter 037 gives no measurements or arrangement.\n- The crimson cylinder uses the verified 84\u00d784 px full-frame asset temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite, displayed at the cylinder\u2019s declared 2.6 m width and 6.2 m height.\n- Colored glow, liquid radiance, suspended occupants, chroniton-blue veins, glyphs, and the sapphire lattice remain outside the current Trixel spatial contract.\n=====END acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====",
+   "body_sha256": "49ccf90f81885fc175876b9b9816d51b5db13a3551c07bdec78e175bbe6ea4bb",
+   "client_request_id": "livetest_050526",
+   "consumption": {
+    "at": 1797950164.400759,
+    "grant_id": "dd4a88d4275ac47fd0896b618c46b78f",
+    "scope_sha256": "ae2a5ff2439c4245f8553356f353704fbbcbf90190cc01fce21e8f61f281e7ee"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797944789.7926548,
+   "draft_ref": {
+    "assumptions_sha256": "7f0d634ef2b1f7d8987906d9b8fccb4408cd458fb85f336123e8e09adf466df2",
+    "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "revision": 5,
+    "target_path": "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md",
+    "validation_id": "check_3bba91811605e5fc"
+   },
+   "dragon_session_id": "20261222_011023_3d7a25",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797950258.860875,
+    "changed_paths": [],
+    "edit_id": "",
+    "receipt_state": "",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_130629_1ffc93ca",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261222_145519_3cc622d4": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797951329,
+    "authorization_id": "24330e4afe300215dad5d183573fb6ff",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1590832465585"
+    },
+    "grant_id": "c2a3beca06afe380bb0118c28c0af1e8"
+   },
+   "body": "Create or replace exactly one file, res://acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md, with exactly the content between the two marker lines below (not the marker lines themselves), byte for byte; it must end with one newline and its sha256 must be c5671f3c262291ae82624ef2328e54c83d0a3e2f6017ffcb73d550f0ad9d871f. Change nothing else: no .tscn, no .gd, no kit pieces, no other file.\n=====BEGIN acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====\n# Construction proposal: echo_tower_remission_chambers\n\n- Codex record: `proposed.loc.echo_tower_remission_chambers#environment`\n- Draft: `draft_20261222_091652_dc8f5d5f` revision 5, content sha256 `80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef`\n- EngAInOS check `check_4e804f778c7b67be`: ok (enclosed, scene `scene.codex_echo_tower_remission_chambers_constructed`), validator `ec710e1b02e88920`\n- Status: a proposal for the owner. It is not in the Codex and not built.\n\n## Record (front matter, yaml-render-v1)\n\n```yaml\nid: proposed.loc.echo_tower_remission_chambers#environment\ncategory: environment\ntitle: Env \u00b7 Remission Chambers\nlocation: Echo Tower \u2014 Remission Chambers\nbasis: design\ncanon_status: design_decision\nrecord_origin: ch037-the-circle-of-progress\nspatial:\n  bounds_m: {depth: 22, height: 9, width: 26}\n  construction: enclosed\n  construction_gaps:\n  - {consumer: trixel, missing: 'No compiler support for emissive colored lighting, transparent liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, or lattice effects.'}\n  - {consumer: assets, missing: No identified kit assets for crystalline containment cylinders or a glyph control plinth; null kit_structure requires generic mesh treatment.}\n  construction_limits: {joint_tolerance_m: 0.01, max_riser_m: 0.35, max_walk_slope_deg: 30, min_tread_m: 0.25, wall_thickness_m: 0.5}\n  contract: codex.environment_spatial.v1\n  conventions: {entrance_at: bottom centre of the opening; facing_deg is the walking-in direction, north: -z, numbers: every number is a proposed design value unless an item's says quotes it, origin: centre of the environment at its reference walking level (y = 0), rotation: 'compass degrees about +y: 0 north (-z), 90 east (+x), 180 south, 270 west', surface_at: 'centre of the start edge, on the walking face; the surface runs depth along rotation_y_deg; rise_m is the height change along that run', units: m, up: +y, volume_at: centre of the box}\n  materials:\n    obsidian: {fit: substitute, note: No dedicated obsidian recipe is available; dark polished appearance is a presentation requirement., recipe: default.generic}\n  measurement_basis: {basis_id: worldfield_fixture_4m, basis_status: provisional, source: design basis for a new Echo Tower interior}\n  objects:\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: cylinder}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: crimson_remission_cylinder\n    kit_structure: crimson_remission_cylinder_visual\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 135}\n    position_xz: [-9, 4]\n    presentation: {type: billboard}\n    says: One of five crystalline cylinders radiating intense crimson light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: emerald_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense emerald light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22]\n    id: sapphire_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination, occupant, and lattice are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [0, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense sapphire light; Zypher weaves a complex chroniton lattice around it.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: violet_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense violet light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24]\n    id: amber_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense amber light; its pulsing light contains Oreck's fierce signature.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 0.9, height: 1.2, width: 1.5}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4]\n    id: zypher_control_plinth\n    kit_structure: null\n    note: Dimensions and position are design values; glyph projection and glow are presentation requirements.\n    placement: {clearance_m: 1.5, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 180}\n    position_xz: [0, 6]\n    presentation: {type: mesh}\n    says: A glowing control plinth stands around the spiraling bend before the Remission Chambers.\n  relations:\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: crimson_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: emerald_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: sapphire_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: violet_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: amber_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: zypher_control_plinth}\n  status: proposed\n  surfaces:\n  - at: [0, 0, 11]\n    basis: design\n    id: chamber_floor\n    kind: floor\n    rotation_y_deg: 0\n    size_m: {depth: 22, thickness: 0.4, width: 26}\n    support: floating\n    surface: obsidian\n  volumes:\n  - at: [0, 4.5, 0]\n    basis: world_fact\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: remission_chamber_room\n    kind: enclosure\n    says: The Tower core changes to seamless obsidian veined with pulsing chroniton blue; beyond Zypher lies the Remission Chambers.\n    size_m: {depth: 22, height: 9, width: 26}\n    surface: obsidian\nstructures:\n- asset: temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\n  at: [-9, 4]\n  id: crimson_remission_cylinder_visual\n  kind: prop\n  region: [0, 0, 84, 84]\n  size: [2.6, 6.2]\ntags: [codex/environment, echo-tower, remission]\n```\n\n## Open assumptions\n\n- The chamber dimensions, floor placement, cylinder positions, and plinth position are design values rather than measurements stated by the manuscript.\n- default.generic is a substitute for the stated seamless obsidian because no dedicated obsidian recipe is available.\n- The construction omits emissive colored lighting, liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, and lattice effects because the current compiler cannot build them.\n- Only the crimson cylinder has an identified temporary visual asset; the remaining cylinders and plinth use generic mesh treatment until assets are supplied.\n=====END acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====",
+   "body_sha256": "3c0ac970667824c9c95cf425eb4697c4f9b6819b335332830bad0f79bda257f0",
+   "client_request_id": "dragon3d_b0c38ae4724e9b09bb8af9f775f87f38_1",
+   "consumption": {
+    "at": 1797951330.3937035,
+    "grant_id": "c2a3beca06afe380bb0118c28c0af1e8",
+    "scope_sha256": "7c1103a79ed3beb37bad47d248d494b3950267185f05e53b448ccd31ba07ba48"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797951319.4881704,
+   "draft_ref": {
+    "assumptions_sha256": "5db610cbc1e87d8aa58efbb9896448c070bb3820b22ff33dc3fadbaa2af83afb",
+    "content_sha256": "80b046e38b0ed927f8eaf91ddc6392815d24cf6119572350436bd4c77cf395ef",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "revision": 5,
+    "target_path": "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md",
+    "validation_id": "check_4e804f778c7b67be"
+   },
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797951418.8492563,
+    "changed_paths": [
+     "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md"
+    ],
+    "edit_id": "20261222_065530_4a84",
+    "receipt_state": "AVAILABLE",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_145519_3cc622d4",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261222_150932_7a49d815": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797952191,
+    "authorization_id": "eb3a0b9829d30b6414dc7c7ed30a4d20",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1590832465585"
+    },
+    "grant_id": "3fe448014d62c4e5325194d419c641ae"
+   },
+   "body": "Add one controllable Oreck character to the current Godot project using the available asset temp:characters/oreck/oreck.png. First inspect the image dimensions and determine the correct sprite-sheet frame layout; do not guess or crop destructively. Integrate Oreck through the project\u2019s existing controllable-character/player-control pathway where feasible, reusing existing movement, collision, camera, input, and spawning conventions rather than introducing a parallel architecture. Preserve the existing controllable character and current controls unless a clearly documented, minimal selection or handoff mechanism is required; if control-switching is not already supported, stop and report the smallest viable implementation options rather than inventing a new input architecture. Keep the asset\u2019s pixel-art filtering appropriate, ensure Oreck is visibly rendered and collision-safe in the current runtime, and validate in the actual Mainline scene if possible. Do not modify Codex records, construction proposals, manuscript data, unrelated scenes, or the existing environment layout. Report changed files, the sprite-frame configuration used, how Oreck becomes controllable, and validation evidence.",
+   "body_sha256": "91a10aedb980ba31f70bd6c42c3ca490ca879391dcffe64603c9cc190e008527",
+   "client_request_id": "dragon3d_d10b06f9e185de8ce0310b289342a6c2_2",
+   "consumption": {
+    "at": 1797952192.9077234,
+    "grant_id": "3fe448014d62c4e5325194d419c641ae",
+    "scope_sha256": "94f7b5b76556b1f43019530a2d481d9632225af5771076252bc582579c5541c0"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797952172.3761005,
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797952272.6568909,
+    "changed_paths": [],
+    "edit_id": "",
+    "receipt_state": "",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_150932_7a49d815",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  },
+  "dragonreq_20261222_152403_5c2d833c": {
+   "authorization": {
+    "accepted_by_client": "acceptance-ca793ca4-approver",
+    "at": 1797953168,
+    "authorization_id": "c212100f6ab01c4586f8f10074f68e47",
+    "channel": "MANUAL_ACCEPT",
+    "evidence": {
+     "dock_instance_id": "dock_1590647916305"
+    },
+    "grant_id": "2bbdb61e9d1be56b699e0a969c2de7a2"
+   },
+   "body": "Create or replace exactly one file, res://acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md, with exactly the content between the two marker lines below (not the marker lines themselves), byte for byte; it must end with one newline and its sha256 must be 148c93f26ca95c37fa033e81233c19554497fa0457104d02bc029c3c3678b094. Change nothing else: no .tscn, no .gd, no kit pieces, no other file.\n=====BEGIN acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====\n# Construction proposal: echo_tower_remission_chambers\n\n- Codex record: `proposed.loc.echo_tower_remission_chambers#environment`\n- Draft: `draft_20261222_091652_dc8f5d5f` revision 7, content sha256 `561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58`\n- EngAInOS check `check_38e66daabc87b375`: ok (enclosed, scene `scene.codex_echo_tower_remission_chambers_constructed`), validator `e93ca2c1b3a8c350`\n- Status: a proposal for the owner. It is not in the Codex and not built.\n\n## Record (front matter, yaml-render-v1)\n\n```yaml\nid: proposed.loc.echo_tower_remission_chambers#environment\ncategory: environment\ntitle: Env \u00b7 Remission Chambers\nlocation: Echo Tower \u2014 Remission Chambers\nbasis: design\ncanon_status: design_decision\nrecord_origin: ch037-the-circle-of-progress\nspatial:\n  bounds_m: {depth: 22, height: 9, width: 26}\n  construction: enclosed\n  construction_gaps:\n  - {consumer: trixel, missing: 'No compiler support for emissive colored lighting, transparent liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, or lattice effects.'}\n  - {consumer: assets, missing: No identified kit assets for crystalline containment cylinders or a glyph control plinth; null kit_structure requires generic mesh treatment.}\n  construction_limits: {joint_tolerance_m: 0.01, max_riser_m: 0.35, max_walk_slope_deg: 30, min_tread_m: 0.25, wall_thickness_m: 0.5}\n  contract: codex.environment_spatial.v1\n  conventions: {entrance_at: bottom centre of the opening; facing_deg is the walking-in direction, north: -z, numbers: every number is a proposed design value unless an item's says quotes it, origin: centre of the environment at its reference walking level (y = 0), rotation: 'compass degrees about +y: 0 north (-z), 90 east (+x), 180 south, 270 west', surface_at: 'centre of the start edge, on the walking face; the surface runs depth along rotation_y_deg; rise_m is the height change along that run', units: m, up: +y, volume_at: centre of the box}\n  materials:\n    obsidian: {fit: substitute, note: No dedicated obsidian recipe is available; dark polished appearance is a presentation requirement., recipe: default.generic}\n  measurement_basis: {basis_id: worldfield_fixture_4m, basis_status: provisional, source: design basis for a new Echo Tower interior}\n  objects:\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: cylinder}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: crimson_remission_cylinder\n    kit_structure: crimson_remission_cylinder_visual\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 135}\n    position_xz: [-9, 4]\n    presentation: {type: billboard}\n    says: One of five crystalline cylinders radiating intense crimson light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: emerald_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [-4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense emerald light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L22]\n    id: sapphire_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination, occupant, and lattice are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [0, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense sapphire light; Zypher weaves a complex chroniton lattice around it.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: violet_remission_cylinder\n    kit_structure: null\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [4.5, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense violet light, containing a blurred shifting form in liquid radiance.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 2.6, height: 6.2, width: 2.6}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L24]\n    id: amber_remission_cylinder\n    kit_structure: amber_remission_cylinder_visual\n    note: Dimensions and position are design values; illumination and occupant are presentation requirements.\n    placement: {clearance_m: 1.2, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 0}\n    position_xz: [9, -2]\n    presentation: {type: mesh}\n    says: One of five crystalline cylinders radiating intense amber light; its pulsing light contains Oreck's fierce signature.\n  - anchor: bottom_center\n    basis: world_fact\n    collision: {shape: box}\n    dimensions_m: {depth: 0.9, height: 1.2, width: 1.5}\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4]\n    id: zypher_control_plinth\n    kit_structure: null\n    note: Dimensions and position are design values; glyph projection and glow are presentation requirements.\n    placement: {clearance_m: 1.5, ground_snap: true, max_slope_deg: 2, mode: upright, 'on': chamber_floor, rotation_y_deg: 180}\n    position_xz: [0, 6]\n    presentation: {type: mesh}\n    says: A glowing control plinth stands around the spiraling bend before the Remission Chambers.\n  relations:\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: crimson_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: emerald_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: sapphire_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: violet_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: amber_remission_cylinder}\n  - {basis: design, object: remission_chamber_room, relation: NTPP, subject: zypher_control_plinth}\n  status: proposed\n  surfaces:\n  - at: [0, 0, 11]\n    basis: design\n    id: chamber_floor\n    kind: floor\n    rotation_y_deg: 0\n    size_m: {depth: 22, thickness: 0.4, width: 26}\n    support: floating\n    surface: obsidian\n  volumes:\n  - at: [0, 4.5, 0]\n    basis: world_fact\n    evidence: [book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L4, book_07_light_resonance_and_the_function/037_the_circle_of_progress.md@e5882f991f2ecd7c71019bd633564d74eb6e9b0d686ae004a1d0919aceedf61b#L6]\n    id: remission_chamber_room\n    kind: enclosure\n    says: The Tower core changes to seamless obsidian veined with pulsing chroniton blue; beyond Zypher lies the Remission Chambers.\n    size_m: {depth: 22, height: 9, width: 26}\n    surface: obsidian\nstructures:\n- asset: temp:characters/tran-zaron/New Folder/crimson_remission_cylinder.aseprite\n  at: [-9, 4]\n  id: crimson_remission_cylinder_visual\n  kind: prop\n  region: [0, 0, 84, 84]\n  size: [2.6, 6.2]\n- asset: trixel:pixel_geometry/courtyard_parts/pillar.obj\n  at: [9, -2]\n  id: amber_remission_cylinder_visual\n  kind: prop\n  size: [2.6, 6.2]\ntags: [codex/environment, echo-tower, remission]\n```\n\n## Open assumptions\n\n- The chamber dimensions, floor placement, cylinder positions, and plinth position are design values rather than measurements stated by the manuscript.\n- default.generic is a substitute for the stated seamless obsidian because no dedicated obsidian recipe is available.\n- The construction omits emissive colored lighting, liquid radiance, suspended figures, animated pulsing, chroniton-blue veins, glyph projection, and lattice effects because the current compiler cannot build them.\n- Only the crimson cylinder has an identified temporary visual asset; the remaining cylinders and plinth use generic mesh treatment until assets are supplied.\n- amber_remission_cylinder uses the existing Trixel pillar mesh through amber_remission_cylinder_visual; its position remains [9, -2] and its 2.6 m \u00d7 6.2 m provisional envelope is retained because native mesh dimensions were not supplied through the available inspection interface. Any fit adjustment must preserve the mesh aspect rather than stretch it.\n=====END acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md=====",
+   "body_sha256": "a70c08388686da3b5cca90af08b9fa931e792ecc2a5bdacce9851e885cda1646",
+   "client_request_id": "dragon3d_25e70d005c09a76cc4a04ba9fec05d46_1",
+   "consumption": {
+    "at": 1797953168.9692085,
+    "grant_id": "2bbdb61e9d1be56b699e0a969c2de7a2",
+    "scope_sha256": "b3c6e3a4eaeb96d3cc3a939702c826d7fadbae26fada3e9fd6ad0a24523ca08f"
+   },
+   "contract": "engainos.editor_proposal.v1",
+   "created_at": 1797953043.527646,
+   "draft_ref": {
+    "assumptions_sha256": "5d5accfa1026929e4e968d43137fcdbf104c51c90c0ba26d54b9c8309cc9c70f",
+    "content_sha256": "561b5c703f70819704be8e110ce3fc7a5ad6f099cc0db2abbca3c0206a9bde58",
+    "draft_id": "draft_20261222_091652_dc8f5d5f",
+    "revision": 7,
+    "target_path": "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md",
+    "validation_id": "check_38e66daabc87b375"
+   },
+   "dragon_session_id": "20261108_184443_a34ae0",
+   "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+   "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+   "mandate_id": "",
+   "outcome": {
+    "at": 1797953260.0246837,
+    "changed_paths": [
+     "acceptance_game/construction_proposals/echo_tower_remission_chambers.spatial.md"
+    ],
+    "edit_id": "20261222_072609_c20f",
+    "receipt_state": "AVAILABLE",
+    "scope_violations": [],
+    "turn_ok": true
+   },
+   "project_id": "godot_semantic_acceptance",
+   "proposal_id": "dragonreq_20261222_152403_5c2d833c",
+   "proposer_actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+   "rejection": null,
+   "state": "COMPLETED"
+  }
+ }
+}

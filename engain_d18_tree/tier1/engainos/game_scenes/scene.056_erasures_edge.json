@@ -1,0 +1,162 @@
+{
+  "scene_id": "scene.056_erasures_edge",
+  "description": "book 10",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 26,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Too late.\"",
+        "line": 35
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 213,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Eight minutes,\"",
+        "line": 264
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I don't need hope,\"",
+        "line": 318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 341,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"\u2014cannot be stopped,\"",
+        "line": 431
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 439,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"\u2014the tighter it sings,\"",
+        "line": 550
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_056_erasures_edge",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "Behind him the chamber"
+      ],
+      "boundaries": [
+        "hapter 056-erasures edge"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "ed activity: Kyh's shallow breaths as healers stabilize",
+        "Behind him, the chamber thrummed with exhausted act"
+      ],
+      "verticality": "flat",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "Behind him the chamber"
+    ],
+    "boundaries": [
+      "hapter 056-erasures edge"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "ed activity: Kyh's shallow breaths as healers stabilize",
+      "Behind him, the chamber thrummed with exhausted act"
+    ],
+    "verticality": "flat",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

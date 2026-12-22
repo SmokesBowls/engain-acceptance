@@ -1,0 +1,312 @@
+{
+  "scene_id": "scene.060_echoes_of_the_cradle",
+  "description": "book 11",
+  "entities": [
+    {
+      "id": "garric",
+      "name": "Garric",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "keen",
+      "name": "Keen",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "tran",
+      "name": "Tran",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 7,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Another good harvest,\"",
+        "line": 11
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The earth feels... eager this year,\"",
+        "line": 50
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 92,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Tran,\"",
+        "line": 125
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 99,
+      "actor": "Tran",
+      "action": "speak",
+      "data": {
+        "text": "\"What is that?\"",
+        "line": 136
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 202,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"I don't know,\"",
+        "line": 272
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 243,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Tran! Keen!\"",
+        "line": 328
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 246,
+      "actor": "Keen",
+      "action": "speak",
+      "data": {
+        "text": "\"What about the wounded?\"",
+        "line": 333
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 247,
+      "actor": "Garric",
+      "action": "speak",
+      "data": {
+        "text": "\"We have to try,\"",
+        "line": 335
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 251,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"They can be moved,\"",
+        "line": 341
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "Tran",
+      "action": "speak",
+      "data": {
+        "text": "\"How long do we have?\"",
+        "line": 347
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 259,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Not long,\"",
+        "line": 353
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 315,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I know this day has been beyond anything we ever imagined,\"",
+        "line": 426
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 424,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Gods...\"",
+        "line": 560
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 434,
+      "actor": "Keen",
+      "action": "speak",
+      "data": {
+        "text": "\"It's... blocking the sun,\"",
+        "line": 572
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 438,
+      "actor": "Keen",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you think we'll ever be able to go back?\"",
+        "line": 578
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 442,
+      "actor": "Keen",
+      "action": "speak",
+      "data": {
+        "text": "\"But maybe that's not entirely a bad thing,\"",
+        "line": 584
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "garric": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "keen": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "tran": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "garric": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "keen": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "tran": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_060_echoes_of_the_cradle",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "the mysterious pulsing spire"
+      ],
+      "boundaries": [
+        "e soil and the knowledge passed down through generation"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "into the sky like a crystalline finger pointed at the h"
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_linear",
+      "encounter_density": "medium"
+    }
+  },
+  "region": "Unknown",
+  "environment": "coastal",
+  "terrain_family": "coastal",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "the mysterious pulsing spire"
+    ],
+    "boundaries": [
+      "e soil and the knowledge passed down through generation"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "into the sky like a crystalline finger pointed at the h"
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_linear",
+    "encounter_density": "medium"
+  }
+}

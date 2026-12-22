@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://db6rk5vp0t3vx"]
+
+[ext_resource type="Script" uid="uid://doqcmfko2yrvs" path="res://Main.gd" id="1_rup7m"]
+[ext_resource type="Script" uid="uid://5ewof7i3ptan" path="res://scripts/SemanticRenderer.gd" id="2_qw3jb"]
+[ext_resource type="Script" uid="uid://fvnxw2x272n8" path="res://scripts/SemanticActor.gd" id="3_lbhp0"]
+[ext_resource type="Script" uid="uid://bo80oi2b8tqkn" path="res://scripts/Boot.gd" id="8_21yem"]
+[ext_resource type="Script" uid="uid://dncv62vro8iwm" path="res://scripts/BlenderTerrainMount.gd" id="11_na77y"]
+[ext_resource type="PackedScene" uid="uid://dyw2rrveeb13w" path="res://dragon/scenes/DragonAvatar3D.tscn" id="dragon_avatar_3d"]
+[ext_resource type="PackedScene" uid="uid://b1ytp8j8x7g6k" path="res://dragon/scenes/ControlHUD.tscn" id="dragon_control_hud"]
+
+[node name="Main" type="Node3D" unique_id=1186961068]
+script = ExtResource("1_rup7m")
+
+[node name="World" type="Node3D" parent="." unique_id=263114142]
+
+[node name="Node3D2" type="Node3D" parent="World" unique_id=1511046665]
+transform = Transform3D(0.9997015, 0.024432179, 0, -0.024432179, 0.9997015, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("11_na77y")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World" unique_id=1430740656]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World" unique_id=539536776]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9067605, 6.6226673, 17.414047)
+light_energy = 1.792
+light_angular_distance = 32.07
+light_specular = 0.0
+shadow_enabled = true
+shadow_bias = 0.0
+shadow_normal_bias = 3.105
+shadow_transmittance_bias = 4.802
+shadow_opacity = 0.45
+shadow_blur = 0.0
+directional_shadow_split_1 = 0.07
+directional_shadow_split_2 = 0.15
+directional_shadow_fade_start = 0.671
+directional_shadow_max_distance = 83.7
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="World" unique_id=985528950]
+
+[node name="CameraRig" type="Node3D" parent="World" unique_id=442985231]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 18)
+
+[node name="Camera3D" type="Camera3D" parent="World/CameraRig" unique_id=1332828978]
+transform = Transform3D(1, 0, 0, 0, 0.8660254, 0.5, 0, -0.5, 0.8660254, 0, 12, -24)
+current = true
+fov = 73.0
+near = 0.016
+
+[node name="SemanticRenderer" type="Node3D" parent="World" unique_id=929904057]
+transform = Transform3D(0.99995935, 0.008702186, -0.0023530023, -0.00870555, 0.9999611, -0.0014232373, 0.0023405245, 0.0014436651, 0.9999962, 0, 0, 0)
+script = ExtResource("2_qw3jb")
+
+[node name="RuntimeEntities" type="Node3D" parent="World/SemanticRenderer" unique_id=1788028645]
+
+[node name="Actors" type="Node3D" parent="World" unique_id=1375460878]
+
+[node name="Capsule" type="MeshInstance3D" parent="World" unique_id=1436252094]
+
+[node name="Name" type="Label3D" parent="World/Capsule" unique_id=423680500]
+
+[node name="Node3D" type="Node3D" parent="World" unique_id=581577713]
+script = ExtResource("3_lbhp0")
+
+[node name="Body" type="MeshInstance3D" parent="World/Node3D" unique_id=2068963865]
+
+[node name="Label3D" type="Label3D" parent="World/Node3D" unique_id=679808123]
+
+[node name="UI" type="Control" parent="." unique_id=1833501909]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="ChapterOutput" type="RichTextLabel" parent="UI" unique_id=1064844336]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 5.1000004
+anchor_top = 5.1870003
+anchor_right = 5.1000004
+anchor_bottom = 5.1870003
+offset_left = -59.000015
+offset_top = -69.48001
+offset_right = 58.999985
+offset_bottom = 69.51999
+script = ExtResource("8_21yem")
+
+[node name="DragonAvatar3D" parent="World" instance=ExtResource("dragon_avatar_3d")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 16.5, -12.5)
+
+[node name="ControlHUD" parent="." instance=ExtResource("dragon_control_hud")]
+bridge_path = NodePath("../World/DragonAvatar3D/EngAInBridge")

@@ -1,0 +1,2 @@
+{"at": "2026-12-02T07:11:44Z", "model": "qwen2.5:7b-instruct", "previous": null, "provider": "ollama-local", "selected_via": "hermes_inventory_flags"}
+{"at": "2026-12-02T07:14:40Z", "model": "qwen3.5:9b", "previous": {"model": "qwen2.5:7b-instruct", "provider": "ollama-local"}, "provider": "ollama-local", "selected_via": "hermes_inventory_flags"}

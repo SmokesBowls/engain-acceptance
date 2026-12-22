@@ -1,0 +1,706 @@
+{
+  "scene_id": "scene.045_the_hub_falls",
+  "description": "book 8",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "jorik",
+      "name": "Jorik",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 44,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cLight of the Five.\u201d",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 46,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cStrength of the Legion.\u201d",
+        "line": 59
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 58,
+      "actor": "Jorik",
+      "action": "speak",
+      "data": {
+        "text": "\u201cPositions,\u201d",
+        "line": 73
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 89,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFirst light contact with peak in sixty seconds. All fronts: synchronize.\u201d",
+        "line": 108
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cReady on North,\u201d",
+        "line": 114
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cReady on South,\u201d",
+        "line": 116
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 116,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSHIELDS UP! PRESS FORWARD!\u201d",
+        "line": 142
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 138,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cShield harmonics are detectable,\u201d",
+        "line": 169
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 143,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFragmenting to 25% coherence. Acceptable parameters.\u201d",
+        "line": 174
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 154,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cBREACH! FORWARD!\u201d",
+        "line": 188
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 188,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cFOCUS FIRE!\u201d",
+        "line": 232
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 239,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cLEAVE THEM!\u201d",
+        "line": 294
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 254,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cBarricade this hallway,\u201d",
+        "line": 314
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 277,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cBurn on the left arm, partial. Stable. Guide him to Rally Point Beta.\u201d",
+        "line": 345
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 278,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cLeg shattered below the knee. Tourniquet. Carry. Priority to Gamma.\u201d",
+        "line": 346
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 279,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cChest wound, sucking. Morphia. Comfort.\u201d",
+        "line": 347
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 316,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cStructural weakness ahead. Left junction. Plant charge Alpha.\u201d",
+        "line": 394
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 346,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cPattern Breakers!\u201d",
+        "line": 432
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 390,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWe\u2019ll cover you,\u201d",
+        "line": 486
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 391,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI can fight with you,\u201d",
+        "line": 488
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 459,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWe mattered,\u201d",
+        "line": 574
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 475,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIT\u2019S GOING!\u201d",
+        "line": 595
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 483,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cUpper spire access. Corridor ahead seals in forty seconds due to seismic collapse. You must reach the core door before then.\u201d",
+        "line": 607
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 539,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cTOGETHER! NOW! PERFECT SYNC OR WE DIE HERE!\u201d",
+        "line": 676
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 583,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cNetwork topology confirmed. Corruption source integrity: 96%. Reconfiguration time estimate: 8 minutes.\u201d",
+        "line": 734
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 585,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cMountain structural integrity: Critical. Total collapse in approximately 3 minutes. Temporal constraint: Fatal.\u201d",
+        "line": 736
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 588,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAnalysis: To reconfigure before structural failure requires expenditure of remaining coherent energy at 300% of safe capacity. Probability of successful reconfiguration before dissolution: 87%. Probability of my coherent survival post-reconfiguration: 0%.\u201d",
+        "line": 740
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 593,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cDo it,\u201d",
+        "line": 747
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 594,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAcknowledged. Initiating terminal reconfiguration protocol.\u201d",
+        "line": 749
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 606,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c2 minutes to collapse. Accessing primary broadcast layer. Coherence at 22%. Rewriting base resonance from corrosive to purgative.\u201d",
+        "line": 765
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 612,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cShield your consciousness. I require the vessel intact a little longer.\u201d",
+        "line": 772
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 613,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c90 seconds. Severing Queen\u2019s remote command links. Coherence at 18%. This action is irreversible from her location.\u201d",
+        "line": 774
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 616,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c60 seconds. Syncing Forest, Plains, and tertiary Needle sub-protocols. Coherence at 13%. Establishing permanent purification network.\u201d",
+        "line": 778
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 626,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c30 seconds. Embedding final security protocols. Coherence at 7%. Core fragment auto-extraction initiated.\u201d",
+        "line": 789
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 630,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThis is the Key. Hide it in the debris. Its resonance is unique. Marked. Retrieval is possible in future cycles.\u201d",
+        "line": 794
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 631,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c15 seconds. Network secured. Queen access terminated. Coherence at 3%. Insufficient for further manifestation.\u201d",
+        "line": 796
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 635,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c10 seconds. Physical form dissolution inevitable. Echo fragment will remain in bond for stabilization. Do not mourn. Function is complete.\u201d",
+        "line": 801
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 639,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cLuminaire\u2014\u201d",
+        "line": 806
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 640,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c5 seconds.\u201d",
+        "line": 807
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 645,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAnomaly. I detect an error in my dissolution process.\u201d",
+        "line": 812
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 647,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe expected emotional state is neutral. Mission success. Function concluded. Yet\u2026 I am detecting a resonance analogous to\u2026 reluctance. This is illogical.\u201d",
+        "line": 814
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 649,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI do not wish to cease observation. Of their resilience. Of your\u2026 stubbornness. This anomaly\u2026 I finally recognize its signature.\u201d",
+        "line": 816
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 655,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThis is caring.\u201d",
+        "line": 822
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 656,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c2 seconds.\u201d",
+        "line": 824
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 657,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThank you. For providing the data. For teaching me the\u2026 the meaning of\u2014\u201d",
+        "line": 825
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 658,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201c0.\u201d",
+        "line": 827
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 695,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou made it,\u201d",
+        "line": 878
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 696,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSo did you,\u201d",
+        "line": 879
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 704,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Day 17 - The Hub Falls",
+        "line": 892
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 718,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*TOTAL: 284 KIA. 56% of the Legion.*\"",
+        "line": 909
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 729,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*Average: ~35% saved. 65%... scarred forever.*\"",
+        "line": 923
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 759,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWhere now?\u201d",
+        "line": 963
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 814,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cNetwork secured. The vigil begins.\u201d",
+        "line": 1029
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "jorik": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kael": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "jorik": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "kael": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_045_the_hub_falls",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "The mountain",
+        "as a broken crown",
+        "at its highest peak",
+        "not just a spire",
+        "it was a fortress",
+        "bones of the mountain",
+        "mountain itself a citadel",
+        "up to the fortress"
+      ],
+      "boundaries": [
+        "The mountain did not sleep.",
+        "up to the fortress gates.",
+        "The defensive perimeter was visible even in darkn",
+        "tters hummed on the walls, plasma turrets tracked imagi"
+      ],
+      "hazards": [
+        "the mountain\u2019s collapse before the fortress could crush them."
+      ],
+      "points_of_interest": [
+        "o the mountainside, switchbacking up to the fortress ga"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "coastal",
+  "terrain_family": "coastal",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "coastal",
+    "terrain_family": "coastal",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "The mountain",
+      "as a broken crown",
+      "at its highest peak",
+      "not just a spire",
+      "it was a fortress",
+      "bones of the mountain",
+      "mountain itself a citadel",
+      "up to the fortress"
+    ],
+    "boundaries": [
+      "The mountain did not sleep.",
+      "up to the fortress gates.",
+      "The defensive perimeter was visible even in darkn",
+      "tters hummed on the walls, plasma turrets tracked imagi"
+    ],
+    "hazards": [
+      "the mountain\u2019s collapse before the fortress could crush them."
+    ],
+    "points_of_interest": [
+      "o the mountainside, switchbacking up to the fortress ga"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,564 @@
+{
+  "scene_id": "scene.008_queens_assessment",
+  "description": "book 2",
+  "entities": [
+    {
+      "id": "eduhauana",
+      "name": "Eduhauana",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "ishara",
+      "name": "Ishara",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "marduk",
+      "name": "Marduk",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "pazuzu",
+      "name": "Pazuzu",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "torhh",
+      "name": "Torhh",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 20,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 14,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Status report,\"",
+        "line": 22
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 16,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Construction timeline extended by estimated thirty-seven solar cycles across all seven sites,\"",
+        "line": 25
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 17,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me.\"",
+        "line": 27
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 28,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Bring me one,\"",
+        "line": 43
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 33,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I did not ask for containment. I asked for proximity. Arrange diplomatic contact.\"",
+        "line": 50
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 34,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen, the indigenous biologicals have demonstrated no capacity for abstract communication. Their consciousness-patterns suggest\u2014\"",
+        "line": 52
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 61,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You are Eduhauana,\"",
+        "line": 89
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 63,
+      "actor": "Eduhauana",
+      "action": "speak",
+      "data": {
+        "text": "\"I am the Sovereign of this system,\"",
+        "line": 92
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 64,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This world is ours by five hundred years of building together. By Garden grown from survivors' trauma. By cooperation chosen freely between different kinds.\"",
+        "line": 94
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your construction damages our sacred sites,\"",
+        "line": 103
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 78,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Mathematics of power,\"",
+        "line": 113
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 80,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yet here you are, facing them again.\"",
+        "line": 116
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 81,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes.\"",
+        "line": 118
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 86,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we will learn from their lesson. We will resist better. Longer. We will make your conquest cost more than this world is worth to you.\"",
+        "line": 125
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "Eduhauana",
+      "action": "speak",
+      "data": {
+        "text": "\"I appreciate your honesty,\"",
+        "line": 137
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen?\"",
+        "line": 144
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 99,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"These indigenous biologicals are more sophisticated than our initial assessments suggested,\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 101,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Recommend delayed occupation? Return during Second Coming with purpose-built suppression forces?\"",
+        "line": 149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 102,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No. Recommend psychological warfare.\"",
+        "line": 151
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 104,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"United, they present significant resistance capability. But what if they were... divided?\"",
+        "line": 154
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 108,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely. Observe: the ocean-colored ones require moisture, cool temperatures, access to deep water. The desert-adapted ones thrive in heat and aridity. The forest-dwellers need vegetation and rainfall. These environmental requirements create natural tensions that cooperation currently suppresses.\"",
+        "line": 160
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 116,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Each lie contains just enough truth to take root. We plant them through the Igigi\u2014they interface with Giants during construction, they can deliver misinformation without Giants recognizing the source. Over time, cooperation becomes suspicion. Unity fragments. And when we return for the Second Coming...\"",
+        "line": 170
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 117,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Giants will have suppressed themselves,\"",
+        "line": 172
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 119,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Exactly. And the most beautiful aspect: they won't remember we caused it. After three thousand years, the lies we plant will have become genuine cultural divergence. They'll believe their mistrust is organic, that their factions were always meant to be separate.\"",
+        "line": 175
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 125,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And when we return?\"",
+        "line": 183
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 126,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"When we return, we'll find a world pre-suppressed, its indigenous resistance capabilities degraded by millennia of self-inflicted division. Then we deploy the Nephilim-class forces, complete the network properly, and move this world from contested to controlled status.\"",
+        "line": 185
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 171,
+      "actor": "Ishara",
+      "action": "speak",
+      "data": {
+        "text": "\"Are you well?\"",
+        "line": 251
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 172,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"I... yes,\"",
+        "line": 253
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 173,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Did she give you any insight into her strategic planning?\"",
+        "line": 255
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 176,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I've been thinking about the Giant factions,\"",
+        "line": 260
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Perhaps. Or perhaps the ocean-adapted ones don't realize their rituals are creating environmental conditions that harm their desert cousins. It's subtle. Easy to miss unless you're calculating cross-site atmospheric patterns.\"",
+        "line": 266
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 201,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your people seem troubled lately,\"",
+        "line": 300
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 207,
+      "actor": "Torhh",
+      "action": "speak",
+      "data": {
+        "text": "\"The desert ones complain about moisture levels,\"",
+        "line": 308
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 208,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"Have you considered reducing the ritual intensity?\"",
+        "line": 310
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 209,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We shouldn't have to adjust our sacred practices for their comfort,\"",
+        "line": 312
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 211,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Of course,\"",
+        "line": 315
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "eduhauana": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "ishara": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "marduk": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "pazuzu": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "torhh": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "eduhauana": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "ishara": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "marduk": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        },
+        "pazuzu": {
+          "x": 15,
+          "y": 0,
+          "z": 0
+        },
+        "torhh": {
+          "x": 20,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_008_queens_assessment",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "into Earth's atmosphere for the first time in this cycle",
+      "primary_path": "",
+      "landmarks": [
+        "slow certainty of mountain",
+        "construction site\u2014a crystalline tower",
+        "twenty feet from mountain",
+        "ancient forests and mountain",
+        "site and the mountain"
+      ],
+      "boundaries": [
+        "e slow certainty of mountain settling into bedrock.",
+        "Around the perimeter, Reptilian guards maintai"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "construction site\u2014a crystalline tower rising perhaps a"
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "into Earth's atmosphere for the first time in this cycle",
+    "primary_path": "",
+    "landmarks": [
+      "slow certainty of mountain",
+      "construction site\u2014a crystalline tower",
+      "twenty feet from mountain",
+      "ancient forests and mountain",
+      "site and the mountain"
+    ],
+    "boundaries": [
+      "e slow certainty of mountain settling into bedrock.",
+      "Around the perimeter, Reptilian guards maintai"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "construction site\u2014a crystalline tower rising perhaps a"
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

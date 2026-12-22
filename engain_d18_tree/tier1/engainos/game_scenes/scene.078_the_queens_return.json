@@ -1,0 +1,1288 @@
+{
+  "scene_id": "scene.078_the_queens_return",
+  "description": "book 15",
+  "entities": [
+    {
+      "id": "enheduanna",
+      "name": "Enheduanna",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kesh",
+      "name": "Kesh",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "marduk",
+      "name": "Marduk",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 10,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"After sixteen centuries of wandering the outer reaches,\"",
+        "line": 16
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 14,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen,\"",
+        "line": 22
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 18,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Home, my Queen?\"",
+        "line": 28
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 19,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"This was always home, General,\"",
+        "line": 30
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 25,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tell me of the ground operations,\"",
+        "line": 39
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 27,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Reptilian divisions have achieved 73% of primary containment objectives,\"",
+        "line": 42
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 29,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"As expected,\"",
+        "line": 45
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 32,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"What of the Giant emergence?\"",
+        "line": 50
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 33,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Proceeding within acceptable parameters,\"",
+        "line": 52
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 35,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Request clarification on territorial assignments.\"",
+        "line": 56
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 38,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tell the Ash Giants that their territory is wherever I command them to be. They seem to have forgotten who ended their civil wars and gave them purpose.\"",
+        "line": 61
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 41,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Shall I also remind them of the consequences of... independent thinking?\"",
+        "line": 66
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 42,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"Not yet,\"",
+        "line": 68
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now... show me the Spire network.\"",
+        "line": 73
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 50,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Seven of nine Void Spires have been successfully reactivated,\"",
+        "line": 81
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 54,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"And the Earth Prime Spire?\"",
+        "line": 87
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 55,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Still dormant, my Queen,\"",
+        "line": 89
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 56,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"However?\"",
+        "line": 91
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 58,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We've detected unauthorized activation attempts within the past lunar cycle.\"",
+        "line": 94
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 61,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Unauthorized attempts?\"",
+        "line": 99
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 62,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Preliminary analysis suggests emergency seed-jump protocols were triggered from an off-world location,\"",
+        "line": 101
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 64,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"How... interesting,\"",
+        "line": 104
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 65,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Unknown, my Queen,\"",
+        "line": 106
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 68,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Let me explain something about the Spire network, General\u2014something that even my most trusted lieutenants have never fully understood.\"",
+        "line": 111
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"These are not merely energy collectors or weapons platforms. They are consciousness anchors.\"",
+        "line": 115
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Each Spire contains a Resonance Keeper\u2014a being of immense psychic potential, bound to the structure through quantum entanglement. They do not simply operate the Spires; they ARE the Spires, in every meaningful sense.\"",
+        "line": 119
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"When properly synchronized, the network creates a consciousness web spanning entire star systems. Instantaneous communication. Reality manipulation on a planetary scale. The power to reshape matter and energy through pure thought.\"",
+        "line": 123
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 76,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"A failsafe I installed eons ago,\"",
+        "line": 127
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 79,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The fact that someone has triggered these protocols suggests several possibilities. Either one of my Keepers has awakened spontaneously\u2014which should be impossible\u2014or...\"",
+        "line": 132
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 81,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Or someone has discovered fragments of ancient knowledge. Bloodlines that should have been severed. Powers that should have remained dormant.\"",
+        "line": 136
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 82,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Either way, General, we appear to have stumbled upon something more interesting than a simple reconquest.\"",
+        "line": 138
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 85,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Shall I deploy advanced reconnaissance to investigate these anomalies?\"",
+        "line": 144
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 86,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"Not yet,\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 88,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"First, we complete the primary objectives. The human populations must be properly contained and catalogued. The Giant clans need to be reminded of their proper place in the hierarchy. The planet itself must be prepared for full network activation.\"",
+        "line": 150
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 90,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Besides, if someone has indeed been awakening my Keepers, they've actually done us a favor. Testing dormant systems. Identifying potential weaknesses. Saving us the trouble of manual reactivation.\"",
+        "line": 154
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 92,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You seem... pleased by these developments, my Queen,\"",
+        "line": 158
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 95,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"General, do you know what I missed most during our centuries in the outer darkness?\"",
+        "line": 163
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No, my Queen,\"",
+        "line": 165
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Surprises.\"",
+        "line": 168
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 100,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"For eons, every conquest has been depressingly predictable. Civilizations rise, we arrive, they fall. The script never changes. But this...\"",
+        "line": 172
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 102,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This has the delicious possibility of unpredictability.\"",
+        "line": 176
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 104,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We will proceed with the original plan. Establish full orbital control. Complete the population containment protocols. Reactivate the Spire network one node at a time. But...\"",
+        "line": 180
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We will also watch for these mysterious Keeper-awakeners. And when they reveal themselves\u2014as they inevitably will\u2014we shall see if they can provide the entertainment I have been craving.\"",
+        "line": 184
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 108,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"Your orders regarding the network activation sequence?\"",
+        "line": 188
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 109,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Begin with the outer nodes first. Mars, Luna, and the deep-space anchors. Let the energy flow establish itself gradually, building toward the Earth Prime activation.\"",
+        "line": 190
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 111,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And General...\"",
+        "line": 194
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 112,
+      "actor": "Marduk",
+      "action": "speak",
+      "data": {
+        "text": "\"It shall be as you command, my Queen,\"",
+        "line": 196
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 113,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Ensure that our activation attempts are monitored for any... unusual responses. If someone is indeed playing games with my Keepers, I want to know the moment they make their next move.\"",
+        "line": 198
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 122,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Network status report,\"",
+        "line": 213
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 124,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Mars Spire: Fully operational, Keeper responsive,\"",
+        "line": 216
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 128,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"And the anomalous activations?\"",
+        "line": 222
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 129,
+      "actor": "Kesh",
+      "action": "speak",
+      "data": {
+        "text": "\"Two additional events detected during the past three hours,\"",
+        "line": 224
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 131,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me.\"",
+        "line": 228
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 134,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Fascinating,\"",
+        "line": 233
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 138,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"By the Void...\"",
+        "line": 240
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 139,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"These energy signatures... they're not random. They're not even desperate attempts at connection. They're structured. Purposeful. Someone down there knows exactly what they're doing.\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 141,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Shall I prepare strike teams for immediate deployment?\"",
+        "line": 246
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 142,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 248
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 144,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you understand what you're seeing here? These activation patterns follow protocols that were classified beyond even my highest-ranking servants. Knowledge that was supposed to have died with the Keeper Architects themselves.\"",
+        "line": 252
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 146,
+      "actor": "Kesh",
+      "action": "speak",
+      "data": {
+        "text": "\"Could this be a surviving Architect, my Queen?\"",
+        "line": 256
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 147,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"Impossible,\"",
+        "line": 258
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 149,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Which means... someone has reverse-engineered Keeper protocols from firsthand observation. Someone has been inside a functioning Spire and learned its secrets.\"",
+        "line": 262
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 151,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Unless,\"",
+        "line": 266
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 154,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Run a complete historical analysis of all Spire activity for the past... let's say five hundred years,\"",
+        "line": 271
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 156,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen, that level of analysis will require\u2014\"",
+        "line": 274
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 158,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I don't care what it requires,\"",
+        "line": 277
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 162,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Whoever you are,\"",
+        "line": 283
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 170,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"By right of First Contact,\"",
+        "line": 296
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 173,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Let it be recorded in the Akashic Archives, in the Quantum Record, and in the Living Memory of the Void: Earth and all its territories, all its inhabitants, all its resources, and all its potential futures are hereby restored to their proper ownership under the Crown of First Dominion.\"",
+        "line": 301
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 176,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Interesting,\"",
+        "line": 307
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 179,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Bloodline inheritance,\"",
+        "line": 312
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 183,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Of course. Of course it would be them.\"",
+        "line": 318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 185,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"My dear sons,\"",
+        "line": 322
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 189,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"After all,\"",
+        "line": 329
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 195,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"By the Void,\"",
+        "line": 340
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 200,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Impossible,\"",
+        "line": 348
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 204,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"When?\"",
+        "line": 355
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 208,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not someone,\"",
+        "line": 361
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 213,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"It appears,\"",
+        "line": 369
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 215,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen, what are your orders regarding these... inherited claims?\"",
+        "line": 373
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 217,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We proceed with the original plan,\"",
+        "line": 377
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 219,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My children have been learning to use tools I created before they were born. The question is: have they learned enough to challenge their mother? Or will they simply provide the entertainment I have been craving for so long?\"",
+        "line": 381
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 221,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"After all,\"",
+        "line": 385
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 228,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me the current network topology,\"",
+        "line": 396
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 232,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Ingenious,\"",
+        "line": 402
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 236,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen,\"",
+        "line": 408
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 238,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 411
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 240,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you understand what you're seeing here?\"",
+        "line": 415
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 242,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They're not preparing to resist conquest,\"",
+        "line": 419
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 246,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"But of course,\"",
+        "line": 425
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 249,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"General,\"",
+        "line": 430
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 251,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen?\"",
+        "line": 434
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 252,
+      "actor": "Enheduanna",
+      "action": "speak",
+      "data": {
+        "text": "\"We will be... negotiating inheritance,\"",
+        "line": 436
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Besides,\"",
+        "line": 441
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 262,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Ingenious,\"",
+        "line": 452
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 265,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not rebellion,\"",
+        "line": 457
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 269,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Perfect,\"",
+        "line": 463
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 272,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"But the question remains,\"",
+        "line": 468
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 276,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Entertainment,\"",
+        "line": 474
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 279,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Time grows short,\"",
+        "line": 479
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 284,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Fascinating,\"",
+        "line": 486
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 287,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Ambitious,\"",
+        "line": 491
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 291,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"But ambition alone is insufficient,\"",
+        "line": 497
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 294,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Bold,\"",
+        "line": 502
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 298,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We shall see,\"",
+        "line": 508
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 302,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My Queen,\"",
+        "line": 515
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 306,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me,\"",
+        "line": 521
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 310,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Remarkable,\"",
+        "line": 527
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 313,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They reach too far,\"",
+        "line": 532
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 317,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Or perhaps,\"",
+        "line": 538
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 320,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Fascinating,\"",
+        "line": 543
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 323,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The examination begins,\"",
+        "line": 548
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 326,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"After all,\"",
+        "line": 554
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "enheduanna": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kesh": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "marduk": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "enheduanna": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "kesh": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "marduk": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_078_the_queens_return",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "Anunnaki flagship Nibiru's Crown"
+      ],
+      "boundaries": [
+        "through crystalline walls that existed partially outsid"
+      ],
+      "hazards": [
+        "ity of stellar collapse."
+      ],
+      "points_of_interest": [
+        "Its crystalline spires cut through the",
+        "ndependently in the chamber's ethereal light."
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "medium"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "Anunnaki flagship Nibiru's Crown"
+    ],
+    "boundaries": [
+      "through crystalline walls that existed partially outsid"
+    ],
+    "hazards": [
+      "ity of stellar collapse."
+    ],
+    "points_of_interest": [
+      "Its crystalline spires cut through the",
+      "ndependently in the chamber's ethereal light."
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "medium"
+  }
+}

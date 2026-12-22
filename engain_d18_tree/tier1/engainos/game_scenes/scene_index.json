@@ -1,0 +1,994 @@
+{
+  "active_scenes": [
+    {
+      "scene_id": "scene.mechanical_lore",
+      "display_title": "scene.mechanical lore",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.mechanical_lore.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_mechanical_lore",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.005_fairy_tale",
+      "display_title": "scene.005 fairy tale",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.005_fairy_tale.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_005_fairy_tale",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.006_fairy_tale",
+      "display_title": "scene.006 fairy tale",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.006_fairy_tale.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_006_fairy_tale",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.007_fairy_tale",
+      "display_title": "scene.007 fairy tale",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.007_fairy_tale.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_007_fairy_tale",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.008_fairy_tale",
+      "display_title": "scene.008 fairy tale",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.008_fairy_tale.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_008_fairy_tale",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.23_beyond_identity",
+      "display_title": "scene.23 beyond identity",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.23_beyond_identity.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_23_beyond_identity",
+      "terrain_family": "default"
+    },
+    {
+      "scene_id": "scene.001_the_ethereal_vigil",
+      "display_title": "scene.001 the ethereal vigil",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.001_the_ethereal_vigil.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_001_the_ethereal_vigil",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.002_molten_descent",
+      "display_title": "scene.002 molten descent",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.002_molten_descent.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_002_molten_descent",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.003_first_contact",
+      "display_title": "scene.003 first contact",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.003_first_contact.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_003_first_contact",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.004_the_convergence",
+      "display_title": "scene.004 the convergence",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.004_the_convergence.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_004_the_convergence",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.005_the_garden_blooms",
+      "display_title": "scene.005 the garden blooms",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.005_the_garden_blooms.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_005_the_garden_blooms",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.006_the_first_coming",
+      "display_title": "scene.006 the first coming",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.006_the_first_coming.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_006_the_first_coming",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.007_the_needle_construction",
+      "display_title": "scene.007 the needle construction",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.007_the_needle_construction.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_007_the_needle_construction",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.008_queens_assessment",
+      "display_title": "scene.008 queens assessment",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.008_queens_assessment.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_008_queens_assessment",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.009_stalemate_departure_the_first_coming",
+      "display_title": "scene.009 stalemate departure the first coming",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.009_stalemate_departure_the_first_coming.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_009_stalemate_departure_the_first_coming",
+      "terrain_family": "underground"
+    },
+    {
+      "scene_id": "scene.010_shadow_returns_second_coming",
+      "display_title": "scene.010 shadow returns second coming",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.010_shadow_returns_second_coming.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_010_shadow_returns_second_coming",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.011_escalation_and_desperation",
+      "display_title": "scene.011 escalation and desperation",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.011_escalation_and_desperation.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_011_escalation_and_desperation",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.012_nephilim_summoning",
+      "display_title": "scene.012 nephilim summoning",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.012_nephilim_summoning.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_012_nephilim_summoning",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.014_convergence",
+      "display_title": "scene.014 convergence",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.014_convergence.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_014_convergence",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.015_betrayal",
+      "display_title": "scene.015 betrayal",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.015_betrayal.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_015_betrayal",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.016_the_choice_third_coming",
+      "display_title": "scene.016 the choice third coming",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.016_the_choice_third_coming.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_016_the_choice_third_coming",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.017_niburu_shadow",
+      "display_title": "scene.017 niburu shadow",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.017_niburu_shadow.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_017_niburu_shadow",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.018_the_wandering",
+      "display_title": "scene.018 the wandering",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.018_the_wandering.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_018_the_wandering",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.019_the_sacrafice",
+      "display_title": "scene.019 the sacrafice",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.019_the_sacrafice.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_019_the_sacrafice",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.020_the_collapse",
+      "display_title": "scene.020 the collapse",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.020_the_collapse.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_020_the_collapse",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.021_the_first_lesson",
+      "display_title": "scene.021 the first lesson",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.021_the_first_lesson.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_021_the_first_lesson",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.022_final_calculation",
+      "display_title": "scene.022 final calculation",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.022_final_calculation.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_022_final_calculation",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.024_the_first_spark",
+      "display_title": "scene.024 the first spark",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.024_the_first_spark.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_024_the_first_spark",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.025_confined_freedom",
+      "display_title": "scene.025 confined freedom",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.025_confined_freedom.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_025_confined_freedom",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.026_dragonmail",
+      "display_title": "scene.026 dragonmail",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.026_dragonmail.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_026_dragonmail",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.027_the_claiming",
+      "display_title": "scene.027 the claiming",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.027_the_claiming.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_027_the_claiming",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.028_ragnarok",
+      "display_title": "scene.028 ragnarok",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.028_ragnarok.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_028_ragnarok",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.029_bounty_hunter",
+      "display_title": "scene.029 bounty hunter",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.029_bounty_hunter.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_029_bounty_hunter",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.030_ummade_army",
+      "display_title": "scene.030 ummade army",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.030_ummade_army.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_030_ummade_army",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.031_the_crash_site",
+      "display_title": "scene.031 the crash site",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.031_the_crash_site.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_031_the_crash_site",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.032_the_redo",
+      "display_title": "scene.032 the redo",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.032_the_redo.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_032_the_redo",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.033_the_march",
+      "display_title": "scene.033 the march",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.033_the_march.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_033_the_march",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.034_the_250",
+      "display_title": "scene.034 the 250",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.034_the_250.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_034_the_250",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.035_sands_of_time",
+      "display_title": "scene.035 sands of time",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.035_sands_of_time.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_035_sands_of_time",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.036_highland_giants",
+      "display_title": "scene.036 highland giants",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.036_highland_giants.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_036_highland_giants",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.037_the_circle_of_progress",
+      "display_title": "scene.037 the circle of progress",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.037_the_circle_of_progress.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_037_the_circle_of_progress",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.038_luminaire_keeper",
+      "display_title": "scene.038 luminaire keeper",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.038_luminaire_keeper.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_038_luminaire_keeper",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.039_jungle_fever",
+      "display_title": "scene.039 jungle fever",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.039_jungle_fever.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_039_jungle_fever",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.040_the_dragon_wars",
+      "display_title": "scene.040 the dragon wars",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.040_the_dragon_wars.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_040_the_dragon_wars",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.041_the_tripartite_bond",
+      "display_title": "scene.041 the tripartite bond",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.041_the_tripartite_bond.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_041_the_tripartite_bond",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.042_the_verdant_crossing",
+      "display_title": "scene.042 the verdant crossing",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.042_the_verdant_crossing.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_042_the_verdant_crossing",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.043_the_badlands_crucible",
+      "display_title": "scene.043 the badlands crucible",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.043_the_badlands_crucible.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_043_the_badlands_crucible",
+      "terrain_family": "volcanic"
+    },
+    {
+      "scene_id": "scene.044_the_mountains_shadow",
+      "display_title": "scene.044 the mountains shadow",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.044_the_mountains_shadow.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_044_the_mountains_shadow",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.045_the_hub_falls",
+      "display_title": "scene.045 the hub falls",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.045_the_hub_falls.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_045_the_hub_falls",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.046_not_like_this",
+      "display_title": "scene.046 not like this",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.046_not_like_this.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_046_not_like_this",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.047_mika",
+      "display_title": "scene.047 mika",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.047_mika.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_047_mika",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.048_the_ledger_born",
+      "display_title": "scene.048 the ledger born",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.048_the_ledger_born.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_048_the_ledger_born",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.049_the_eastern_claim",
+      "display_title": "scene.049 the eastern claim",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.049_the_eastern_claim.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_049_the_eastern_claim",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.050_the_scout",
+      "display_title": "scene.050 the scout",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.050_the_scout.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_050_the_scout",
+      "terrain_family": "underground"
+    },
+    {
+      "scene_id": "scene.051_arrival_in_fire",
+      "display_title": "scene.051 arrival in fire",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.051_arrival_in_fire.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_051_arrival_in_fire",
+      "terrain_family": "volcanic"
+    },
+    {
+      "scene_id": "scene.052_entry_without_standing",
+      "display_title": "scene.052 entry without standing",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.052_entry_without_standing.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_052_entry_without_standing",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.053_the_twilight_city",
+      "display_title": "scene.053 the twilight city",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.053_the_twilight_city.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_053_the_twilight_city",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.054_tue_lunar_spire",
+      "display_title": "scene.054 tue lunar spire",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.054_tue_lunar_spire.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_054_tue_lunar_spire",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.055_the_anchors_forge",
+      "display_title": "scene.055 the anchors forge",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.055_the_anchors_forge.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_055_the_anchors_forge",
+      "terrain_family": "industrial"
+    },
+    {
+      "scene_id": "scene.056_erasures_edge",
+      "display_title": "scene.056 erasures edge",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.056_erasures_edge.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_056_erasures_edge",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.057_enforced_enrollment",
+      "display_title": "scene.057 enforced enrollment",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.057_enforced_enrollment.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_057_enforced_enrollment",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.058_paradox_engine",
+      "display_title": "scene.058 paradox engine",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.058_paradox_engine.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_058_paradox_engine",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.059_eyes_of_eternity",
+      "display_title": "scene.059 eyes of eternity",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.059_eyes_of_eternity.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_059_eyes_of_eternity",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.060_echoes_of_the_cradle",
+      "display_title": "scene.060 echoes of the cradle",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.060_echoes_of_the_cradle.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_060_echoes_of_the_cradle",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.061_the_hier",
+      "display_title": "scene.061 the hier",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.061_the_hier.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_061_the_hier",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.062_falcon_ridge_showdown",
+      "display_title": "scene.062 falcon ridge showdown",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.062_falcon_ridge_showdown.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_062_falcon_ridge_showdown",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.063_the_iron_hand",
+      "display_title": "scene.063 the iron hand",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.063_the_iron_hand.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_063_the_iron_hand",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.064_pass_through_shadow_and_flame",
+      "display_title": "scene.064 pass through shadow and flame",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.064_pass_through_shadow_and_flame.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_064_pass_through_shadow_and_flame",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.065_secrets_of_the_deep",
+      "display_title": "scene.065 secrets of the deep",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.065_secrets_of_the_deep.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_065_secrets_of_the_deep",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.066_the_first_tongue",
+      "display_title": "scene.066 the first tongue",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.066_the_first_tongue.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_066_the_first_tongue",
+      "terrain_family": "urban"
+    },
+    {
+      "scene_id": "scene.067_the_shattered_mind",
+      "display_title": "scene.067 the shattered mind",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.067_the_shattered_mind.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_067_the_shattered_mind",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.068_brotherhood_revealed",
+      "display_title": "scene.068 brotherhood revealed",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.068_brotherhood_revealed.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_068_brotherhood_revealed",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.069_divergent_paths",
+      "display_title": "scene.069 divergent paths",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.069_divergent_paths.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_069_divergent_paths",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.070_spheres_truth",
+      "display_title": "scene.070 spheres truth",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.070_spheres_truth.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_070_spheres_truth",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.071_cosmic_teachers_arrive",
+      "display_title": "scene.071 cosmic teachers arrive",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.071_cosmic_teachers_arrive.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_071_cosmic_teachers_arrive",
+      "terrain_family": "underground"
+    },
+    {
+      "scene_id": "scene.072_flow_between_moments",
+      "display_title": "scene.072 flow between moments",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.072_flow_between_moments.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_072_flow_between_moments",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.073_stone_and_root",
+      "display_title": "scene.073 stone and root",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.073_stone_and_root.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_073_stone_and_root",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.074_sunbound",
+      "display_title": "scene.074 sunbound",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.074_sunbound.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_074_sunbound",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.075_anchor_points_of_time",
+      "display_title": "scene.075 anchor points of time",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.075_anchor_points_of_time.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_075_anchor_points_of_time",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.076_lunar_inheritance",
+      "display_title": "scene.076 lunar inheritance",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.076_lunar_inheritance.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_076_lunar_inheritance",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.077_introducing_the_sage",
+      "display_title": "scene.077 introducing the sage",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.077_introducing_the_sage.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_077_introducing_the_sage",
+      "terrain_family": "industrial"
+    },
+    {
+      "scene_id": "scene.078_the_queens_return",
+      "display_title": "scene.078 the queens return",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.078_the_queens_return.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_078_the_queens_return",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.079_mages_awakening",
+      "display_title": "scene.079 mages awakening",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.079_mages_awakening.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_079_mages_awakening",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.080_the_whispers_between_worlds",
+      "display_title": "scene.080 the whispers between worlds",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.080_the_whispers_between_worlds.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_080_the_whispers_between_worlds",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.081_mr_gpt_arrival",
+      "display_title": "scene.081 mr gpt arrival",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.081_mr_gpt_arrival.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_081_mr_gpt_arrival",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.082_pyroclasts_burning_secrets",
+      "display_title": "scene.082 pyroclasts burning secrets",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.082_pyroclasts_burning_secrets.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_082_pyroclasts_burning_secrets",
+      "terrain_family": "volcanic"
+    },
+    {
+      "scene_id": "scene.083_echoes_beneath_the_waves",
+      "display_title": "scene.083 echoes beneath the waves",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.083_echoes_beneath_the_waves.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_083_echoes_beneath_the_waves",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.084_earth_giants_and_diverging_paths",
+      "display_title": "scene.084 earth giants and diverging paths",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.084_earth_giants_and_diverging_paths.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_084_earth_giants_and_diverging_paths",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.085_ancient_knowledge",
+      "display_title": "scene.085 ancient knowledge",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.085_ancient_knowledge.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_085_ancient_knowledge",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.086_sanctuary_to_storm",
+      "display_title": "scene.086 sanctuary to storm",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.086_sanctuary_to_storm.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_086_sanctuary_to_storm",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.087_the_breath_of_life",
+      "display_title": "scene.087 the breath of life",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.087_the_breath_of_life.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_087_the_breath_of_life",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.088_shadows_of_umbrageous_fixed",
+      "display_title": "scene.088 shadows of umbrageous fixed",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.088_shadows_of_umbrageous_fixed.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_088_shadows_of_umbrageous_fixed",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.089_the_white_mirror",
+      "display_title": "scene.089 the white mirror",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.089_the_white_mirror.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_089_the_white_mirror",
+      "terrain_family": "wasteland"
+    },
+    {
+      "scene_id": "scene.090_echoes_of_the_culling_corrected",
+      "display_title": "scene.090 echoes of the culling corrected",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.090_echoes_of_the_culling_corrected.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_090_echoes_of_the_culling_corrected",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.091_the_weight_of_memory",
+      "display_title": "scene.091 the weight of memory",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.091_the_weight_of_memory.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_091_the_weight_of_memory",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.092_departure_and_determination",
+      "display_title": "scene.092 departure and determination",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.092_departure_and_determination.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_092_departure_and_determination",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.093_voices_between_worlds",
+      "display_title": "scene.093 voices between worlds",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.093_voices_between_worlds.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_093_voices_between_worlds",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.094_chains_of_light",
+      "display_title": "scene.094 chains of light",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.094_chains_of_light.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_094_chains_of_light",
+      "terrain_family": "industrial"
+    },
+    {
+      "scene_id": "scene.095_roots_of_change",
+      "display_title": "scene.095 roots of change",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.095_roots_of_change.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_095_roots_of_change",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.096_violet_convergence",
+      "display_title": "scene.096 violet convergence",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.096_violet_convergence.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_096_violet_convergence",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.097_hearts_of_ash_and_fire",
+      "display_title": "scene.097 hearts of ash and fire",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.097_hearts_of_ash_and_fire.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_097_hearts_of_ash_and_fire",
+      "terrain_family": "industrial"
+    },
+    {
+      "scene_id": "scene.098_depths_of_memory",
+      "display_title": "scene.098 depths of memory",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.098_depths_of_memory.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_098_depths_of_memory",
+      "terrain_family": "underground"
+    },
+    {
+      "scene_id": "scene.099_the_final_breath",
+      "display_title": "scene.099 the final breath",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.099_the_final_breath.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_099_the_final_breath",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.100_convergence_at_ironspire",
+      "display_title": "scene.100 convergence at ironspire",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.100_convergence_at_ironspire.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_100_convergence_at_ironspire",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.101_the_hidden_resonance",
+      "display_title": "scene.101 the hidden resonance",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.101_the_hidden_resonance.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_101_the_hidden_resonance",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.102_convergence_on_mars",
+      "display_title": "scene.102 convergence on mars",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.102_convergence_on_mars.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_102_convergence_on_mars",
+      "terrain_family": "cosmic"
+    },
+    {
+      "scene_id": "scene.103_the_second_song_resonance_of_a_broken_needle",
+      "display_title": "scene.103 the second song resonance of a broken needle",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.103_the_second_song_resonance_of_a_broken_needle.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_103_the_second_song_resonance_of_a_broken_needle",
+      "terrain_family": "forest"
+    },
+    {
+      "scene_id": "scene.104_the_rising_tide",
+      "display_title": "scene.104 the rising tide",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.104_the_rising_tide.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_104_the_rising_tide",
+      "terrain_family": "coastal"
+    },
+    {
+      "scene_id": "scene.105_garden_grove",
+      "display_title": "scene.105 garden grove",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.105_garden_grove.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_105_garden_grove",
+      "terrain_family": "urban"
+    },
+    {
+      "scene_id": "scene.106_sky_fallen",
+      "display_title": "scene.106 sky fallen",
+      "cache_file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/mettaext/compiled/pipeline_work/game_scenes/scene.106_sky_fallen.json",
+      "source_file": "",
+      "where": "Realm/Physical/Unknown",
+      "when": "Unknown.scene_106_sky_fallen",
+      "terrain_family": "urban"
+    }
+  ]
+}

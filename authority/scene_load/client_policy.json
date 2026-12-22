@@ -1,0 +1,10 @@
+{
+  "contract": "engainos.local_client_policy.v1",
+  "clients": {
+    "acceptance-scene-loader": {
+      "actor_id": "acceptance-test:scene-loader",
+      "actor_authority_tier": 1,
+      "routes": ["load"]
+    }
+  }
+}

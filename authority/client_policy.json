@@ -1,0 +1,25 @@
+{
+  "contract": "engainos.local_client_policy.v1",
+  "clients": {
+    "acceptance-ca793ca4-proposer": {
+      "routes": [
+        "edit_propose"
+      ]
+    },
+    "acceptance-ca793ca4-executor": {
+      "routes": [
+        "edit_execute"
+      ]
+    },
+    "acceptance-ca793ca4-approver": {
+      "routes": [
+        "edit_approve"
+      ]
+    },
+    "acceptance-ca793ca4-human-input": {
+      "routes": [
+        "edit_attest"
+      ]
+    }
+  }
+}

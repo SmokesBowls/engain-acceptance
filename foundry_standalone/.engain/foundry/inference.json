@@ -1,0 +1,10 @@
+{
+  "hermes_profile": "foundry",
+  "hermes_version": "0.19.0",
+  "model": "qwen3.5:9b",
+  "provider": "ollama-local",
+  "schema": "engain.dragon_inference.v1",
+  "seat": "foundry",
+  "selected_at": "2026-12-02T07:14:40Z",
+  "selected_via": "hermes_inventory_flags"
+}

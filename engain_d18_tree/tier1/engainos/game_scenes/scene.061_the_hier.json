@@ -1,0 +1,527 @@
+{
+  "scene_id": "scene.061_the_hier",
+  "description": "book 11",
+  "entities": [
+    {
+      "id": "rongtai",
+      "name": "Rongtai",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "thang",
+      "name": "Thang",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 16,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The readings are troubling,\"",
+        "line": 24
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me,\"",
+        "line": 34
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 27,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"Nibiru,\"",
+        "line": 40
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 39,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"So it returns,\"",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 41,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Majesty,\"",
+        "line": 60
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 43,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The readings are confirmed,\"",
+        "line": 63
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 49,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the Earth dwellers?\"",
+        "line": 71
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 51,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"No, Your Majesty,\"",
+        "line": 74
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 55,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The old prophecies speak of this time,\"",
+        "line": 80
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 59,
+      "actor": "Rongtai",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Majesty,\"",
+        "line": 86
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 60,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I believe what the stars have always told us,\"",
+        "line": 88
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 66,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Something's wrong,\"",
+        "line": 97
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 69,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The shadows... they're contaminated,\"",
+        "line": 102
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"It has begun,\"",
+        "line": 107
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 83,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Applicators,\"",
+        "line": 122
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 88,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The palace defenses are failing,\"",
+        "line": 129
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 90,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Of course they are,\"",
+        "line": 132
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Rongtai,\"",
+        "line": 138
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 100,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Majesty, I won't leave you\u2014\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 102,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You will!\"",
+        "line": 149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is the Heart of Lyraleth,\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 111,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 162
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 112,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We can delay them,\"",
+        "line": 164
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 117,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The heir will need training,\"",
+        "line": 171
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 121,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Majesty, there has to be another way\u2014\"",
+        "line": 177
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 123,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There is no other way,\"",
+        "line": 180
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 125,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You have served faithfully,\"",
+        "line": 183
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 129,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Find her,\"",
+        "line": 189
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 144,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"Brace yourself!\"",
+        "line": 210
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 150,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Queen?\"",
+        "line": 219
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 151,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Gone,\"",
+        "line": 221
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 155,
+      "actor": "Rongtai",
+      "action": "speak",
+      "data": {
+        "text": "\"The invasion,\"",
+        "line": 227
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 156,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we're in the right place,\"",
+        "line": 229
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 161,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"The Queen's final command stands,\"",
+        "line": 236
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 165,
+      "actor": "Rongtai",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you feel that?\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 166,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Earth magic,\"",
+        "line": 244
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 168,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Like moonlight,\"",
+        "line": 247
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 170,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"Come,\"",
+        "line": 250
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "rongtai": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "thang": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "rongtai": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "thang": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_061_the_hier",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "from the shadows that gathered in the chamber's corners, her form shi",
+      "primary_path": "",
+      "landmarks": [
+        "The Astral Resonance Chamber",
+        "Across the chamber",
+        "first claimed the throne",
+        "moved through the chamber",
+        "when the lunar throne"
+      ],
+      "boundaries": [
+        "usic, their faceted walls catching and refracting the l",
+        "But there, at the edge of the display, something move"
+      ],
+      "hazards": [
+        "e civilization trapped in the Ethereal Realm by those they had tr"
+      ],
+      "points_of_interest": [
+        ", a civilization of crystalline spires and lunar nobili",
+        "he Astral Resonance Chamber, as it was known to those f"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "sparse"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "from the shadows that gathered in the chamber's corners, her form shi",
+    "primary_path": "",
+    "landmarks": [
+      "The Astral Resonance Chamber",
+      "Across the chamber",
+      "first claimed the throne",
+      "moved through the chamber",
+      "when the lunar throne"
+    ],
+    "boundaries": [
+      "usic, their faceted walls catching and refracting the l",
+      "But there, at the edge of the display, something move"
+    ],
+    "hazards": [
+      "e civilization trapped in the Ethereal Realm by those they had tr"
+    ],
+    "points_of_interest": [
+      ", a civilization of crystalline spires and lunar nobili",
+      "he Astral Resonance Chamber, as it was known to those f"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "sparse"
+  }
+}

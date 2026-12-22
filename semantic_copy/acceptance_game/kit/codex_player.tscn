@@ -1,0 +1,38 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://acceptance_game/kit/codex_player.gd" id="1"]
+
+[sub_resource type="CapsuleShape3D" id="shape"]
+radius = 0.35
+height = 1.6
+
+[node name="CodexPlayer" type="CharacterBody3D"]
+script = ExtResource("1")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("shape")
+
+[node name="Sprite" type="Sprite3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+billboard = 2
+shaded = false
+alpha_cut = 1
+texture_filter = 0
+
+[node name="AvatarSpotlight" type="SpotLight3D" parent="."]
+position = Vector3(0, 3, 2)
+rotation = Vector3(-0.785398, 0, 0)
+light_color = Color(1, 0.78, 0.56, 1)
+light_energy = 2.4
+light_indirect_energy = 0.25
+light_volumetric_fog_energy = 0.35
+shadow_enabled = false
+spot_range = 6.5
+spot_attenuation = 1.6
+spot_angle = 38.0
+spot_angle_attenuation = 1.25
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.8, 0.6, 0, -0.6, 0.8, 0, 7, 9)
+fov = 50.0

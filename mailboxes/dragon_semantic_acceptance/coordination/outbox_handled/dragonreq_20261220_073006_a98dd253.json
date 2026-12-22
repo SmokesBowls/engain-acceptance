@@ -1,0 +1,9 @@
+{
+  "body": "In the current Mainline runtime content, identify the existing visible girl avatar shown in the player viewport and add a SpotLight3D as a child of that avatar so it follows her movement. Position it slightly above and in front of her, rotate it downward to center the beam on her body and feet, and tune its range, angle, energy, and attenuation for a localized warm spotlight that makes her clearly visible without overwhelming the scene. Enable shadows only if supported without harming performance. Do not create scripts, modify player movement, alter unrelated scene geometry, or change engine architecture. Validate the target scene if the sandbox permits and report the exact file(s) changed and result.",
+  "created_at": 1797751806.2169094,
+  "destination": "editor",
+  "message_id": "dragonreq_20261220_073006_a98dd253",
+  "parent_message_id": "dragon3d_a06fb37b8aa44ac37d1ad07efe24a8ff_1",
+  "schema": "engain.dragon_request.v1",
+  "source": "dragon_semantic_acceptance"
+}

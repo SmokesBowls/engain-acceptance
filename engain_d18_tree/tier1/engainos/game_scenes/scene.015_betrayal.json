@@ -1,0 +1,510 @@
+{
+  "scene_id": "scene.015_betrayal",
+  "description": "book 3",
+  "entities": [
+    {
+      "id": "korrhan",
+      "name": "Korrhan",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "pazuzu",
+      "name": "Pazuzu",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "torhh",
+      "name": "Torhh",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 11,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We can't survive another season like this,\"",
+        "line": 17
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 13,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The other tribes\u2014\"",
+        "line": 20
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 16,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We could migrate,\"",
+        "line": 25
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 18,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And enter Forest Giant territory? Desert lands? They barely tolerate our presence at inter-tribal gatherings. They won't welcome refugees who represent everything they blamed for the ritual's cost.\"",
+        "line": 28
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 27,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Enlil,\"",
+        "line": 43
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 29,
+      "actor": "Korrhan",
+      "action": "speak",
+      "data": {
+        "text": "\"What arrangement?\"",
+        "line": 46
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 30,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your tribe requires resources: healing for ritual-damaged physiology, territory at sustainable altitudes, security against potential retaliation from other tribes who blame you for the convergence's cost. We require: cooperation in maintaining Needle infrastructure, intelligence regarding other Giant populations, access to mountain territories for monitoring operations.\"",
+        "line": 48
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 35,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And if we refuse?\"",
+        "line": 55
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You die slowly. Across perhaps three generations. The ritual damage is too severe for natural healing, and the other tribes won't provide the aid required for recovery. Your isolation\u2014carefully cultivated across three thousand years of subtle programming\u2014has ensured that you face this choice alone.\"",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 40,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You orchestrated our destruction to force this choice.\"",
+        "line": 63
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 41,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We created conditions where you would make the choice freely. There is distinction. We don't require slaves who obey because compulsion leaves no alternative. We prefer collaborators who recognize that our purposes occasionally align with their survival.\"",
+        "line": 65
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 50,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"If we accept... what happens to the other tribes?\"",
+        "line": 77
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 51,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We continue pressure operations. Deploy additional creatures during the Third Coming. Gradually reduce their populations and capabilities until either they accept similar arrangements or prove insufficiently useful to maintain. Your cooperation accelerates that timeline. Your intelligence regarding their territories, their capabilities, their fault lines makes subjugation more efficient.\"",
+        "line": 79
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 52,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And if they discover our betrayal?\"",
+        "line": 81
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 63,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I need time to consult with my tribe.\"",
+        "line": 95
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 64,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You have three days. After which we withdraw our offer and allow natural consequences to proceed. Your choice, freely made. We respect that freedom even as we calculate its inevitable outcome.\"",
+        "line": 97
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become what we resisted. We betray everything the Garden represented. We trade principles for survival and make ourselves into cautionary tales that will poison Giant cooperation for thousands of years.\"",
+        "line": 108
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Or we maintain principles while our children die slowly,\"",
+        "line": 112
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The other tribes already judge us,\"",
+        "line": 115
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 76,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we've already lost what we'd be betraying,\"",
+        "line": 118
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 79,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Vote,\"",
+        "line": 123
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They chose them,\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"We blamed them,\"",
+        "line": 149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 97,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"So this is our fault?\"",
+        "line": 151
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is the Queen's design, executed perfectly across three thousand years of patient manipulation. She planted lies that isolated them. She deployed Gruulith specifically to break them. She knew the ritual would fracture alliances along existing suspicions. And she calculated that when we blamed them for requiring rescue, they would hear confirmation that they had always been separate, always been judged, always been alone.\"",
+        "line": 153
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 104,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the Sundering is complete,\"",
+        "line": 161
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Can it be healed? In time, can we\u2014\"",
+        "line": 164
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 166
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 138,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Departure authorization,\"",
+        "line": 209
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 149,
+      "actor": "Torhh",
+      "action": "speak",
+      "data": {
+        "text": "\"We failed,\"",
+        "line": 228
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 150,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We tried,\"",
+        "line": 230
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 152,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then what do we do for the next three thousand years? Watch the tribes isolate further? See the Ash Giants become exactly what the golden ones needed them to be? Wait for the Third Coming to test whether we've learned anything from this disaster?\"",
+        "line": 233
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 153,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"We maintain friendship,\"",
+        "line": 235
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 154,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And if no such beings ever emerge? If the Fifth Coming arrives and finds Giants still fractured, still isolated, still carrying suspicions that feel organic because no one remembers they were planted?\"",
+        "line": 237
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 155,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we'll have failed permanently,\"",
+        "line": 239
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "korrhan": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "pazuzu": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "torhh": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "korrhan": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pazuzu": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "torhh": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_015_betrayal",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "3  Northern Mountain",
+        "pressure changes that mountain",
+        "the massive Crimson Citadel",
+        "the journey from mountain",
+        "populations access to mountain"
+      ],
+      "boundaries": [
+        "1, Day 3 - Northern Mountain Range (Ash Giant Territory"
+      ],
+      "hazards": [
+        "The immediate threat had been eliminated."
+      ],
+      "points_of_interest": [],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "sparse"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "3  Northern Mountain",
+      "pressure changes that mountain",
+      "the massive Crimson Citadel",
+      "the journey from mountain",
+      "populations access to mountain"
+    ],
+    "boundaries": [
+      "1, Day 3 - Northern Mountain Range (Ash Giant Territory"
+    ],
+    "hazards": [
+      "The immediate threat had been eliminated."
+    ],
+    "points_of_interest": [],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "sparse"
+  }
+}

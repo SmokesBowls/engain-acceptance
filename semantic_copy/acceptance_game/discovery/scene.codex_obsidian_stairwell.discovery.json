@@ -1,0 +1,1411 @@
+{
+ "basis": "Unreviewed discovery material, not canon. 'manuscript' is the source text (authoritative). 'inventory' and 'readings' come from qwen3.5:9b passes: their quoted words were checked against the text, their categories, usages, verdicts and kinds were not. A verdict 'no' means the model judged a Pass 2 detail not stated about that subject; it can be wrong. Interpret from the manuscript; disagree openly.",
+ "chapter": "the_ragnarok/highland_giants",
+ "inventory": [
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w1252",
+   "words": "newly forged lattice"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w2966",
+   "words": "descending into infinite darkness"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w326occ7",
+   "words": "before the Heartpeak spire"
+  },
+  {
+   "categories": [
+    "appearance",
+    "terrain"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w4603occ8",
+   "words": "obsidian stairwell"
+  },
+  {
+   "categories": [
+    "appearance",
+    "surroundings"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w10920",
+   "words": "galaxies condensed into whispered secrets"
+  },
+  {
+   "categories": [
+    "terrain"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w10occ125",
+   "words": "The stairs were impossibly smooth"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w10occ126",
+   "words": "The air hummed with the weight of all existence"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w1207",
+   "words": "Around them, the Akashic Records unfolded"
+  },
+  {
+   "categories": [
+    "appearance",
+    "surroundings"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w12240",
+   "words": "Nebulae swirled into equations"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w2022",
+   "words": "pressing against Geralt’s senses"
+  },
+  {
+   "categories": [
+    "light_atmosphere",
+    "material"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w2268occ6",
+   "words": "cold beneath their boots"
+  },
+  {
+   "categories": [
+    "appearance",
+    "surroundings"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w2933",
+   "words": "constellations shifting into faces"
+  },
+  {
+   "categories": [
+    "appearance",
+    "surroundings"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w470occ3",
+   "words": "living starscapes"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w65occ40",
+   "words": "into the abyss"
+  },
+  {
+   "categories": [
+    "appearance"
+   ],
+   "line": 88,
+   "ref": "the_ragnarok/highland_giants#w9733",
+   "words": "battles, moments frozen in time"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 90,
+   "ref": "the_ragnarok/highland_giants#w10occ128",
+   "words": "The descent felt eternal"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 90,
+   "ref": "the_ragnarok/highland_giants#w20occ337",
+   "words": "the starscape pressing closer"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 90,
+   "ref": "the_ragnarok/highland_giants#w257occ38",
+   "words": "They twisted, branched, reformed"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 90,
+   "ref": "the_ragnarok/highland_giants#w5081",
+   "words": "whispering forgotten lore and futures unmade"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 90,
+   "ref": "the_ragnarok/highland_giants#w51occ26",
+   "words": "not carved, but *willed* into being"
+  },
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 96,
+   "ref": "the_ragnarok/highland_giants#w67occ3",
+   "words": "chaos"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 98,
+   "ref": "the_ragnarok/highland_giants#w35occ24",
+   "words": "through a corridor"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 98,
+   "ref": "the_ragnarok/highland_giants#w7141occ4",
+   "words": "corridor where spatial dimensions frayed like rotten cloth"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 100,
+   "ref": "the_ragnarok/highland_giants#w1210occ7",
+   "words": "solidified step-platform"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 100,
+   "ref": "the_ragnarok/highland_giants#w12238occ2",
+   "words": "stairwell"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 100,
+   "ref": "the_ragnarok/highland_giants#w12272occ2",
+   "words": "stair beneath his hands"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 100,
+   "ref": "the_ragnarok/highland_giants#w4603occ10",
+   "words": "obsidian underfoot"
+  },
+  {
+   "categories": [
+    "material"
+   ],
+   "line": 100,
+   "ref": "the_ragnarok/highland_giants#w4603occ9",
+   "words": "obsidian stair"
+  },
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 102,
+   "ref": "the_ragnarok/highland_giants#w1088occ2",
+   "words": "depths"
+  },
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 102,
+   "ref": "the_ragnarok/highland_giants#w259occ10",
+   "words": "Akashic starscape"
+  }
+ ],
+ "kind": "codex.discovery_packet.v0",
+ "lines": [
+  86,
+  106
+ ],
+ "manuscript": [
+  {
+   "line": 86,
+   "text": "Jorik shifted his horn bow, eyes wide with awe. Geralt gripped his shoulder. \"Stay sharp,\" he murmured. \"The path ahead... it won't be stone.\" Jorik managed a tight nod. \"Wherever it leads, Commander.\" Geralt turned back to the spire. He didn't activate it. He let his tripartite signature bleed into its newly forged lattice – applicator’s precision, armor’s defiance, his unwavering focus on Mika. The spire *recognized* him. The air shimmered violently, not tearing, but *folding*. Reality buckled silently. One heartbeat, Geralt and Jorik stood before the Heartpeak spire. The next, they stood upon an obsidian stairwell descending into infinite darkness. Behind them, the spire’s resonance faded like a closing door."
+  },
+  {
+   "line": 88,
+   "text": "They descended. The stairs were impossibly smooth, cold beneath their boots, each step echoing faintly into the abyss. Around them, the Akashic Records unfolded. Not as dusty archives, but as living starscapes – constellations shifting into faces, battles, moments frozen in time. Nebulae swirled into equations, galaxies condensed into whispered secrets. The air hummed with the weight of all existence, pressing against Geralt’s senses. Jorik gasped softly, stumbling as a phantom wave crashed silently beside them. \"It's... everything,\" he breathed, overwhelmed."
+  },
+  {
+   "line": 90,
+   "text": "Geralt kept his eyes fixed downward. The stairs felt unfamiliar, yet deeply known. They twisted, branched, reformed – not carved, but *willed* into being. He wasn't following a path; he was forging it with every step, guided by the spire’s silent beacon towards Mika’s unique resonance. The descent felt eternal, the starscape pressing closer, whispering forgotten lore and futures unmade."
+  },
+  {
+   "line": 92,
+   "text": "Instinct screamed. He halted, shoving Jorik back behind him. The air *crackled*. Before them, the starfield fractured violently. Not stars, but *aspects*. Pure, blinding light coalesced into a radiant, feminine form – intent etched into its luminous contours. Simultaneously, primal sound coalesced into a resonating, vibrating counterpart – raw, unstable power humming like an overloaded reactor. They weren't separate entities. They were halves of a terrifying whole, moments after a catastrophic division. The Light Aspect pulsed with desperate navigational urgency – a map screaming its destination. The Sound Aspect vibrated with agonizing pressure, seeking release, a projectile primed for launch."
+  },
+  {
+   "line": 94,
+   "text": "*Prime Catalyst.* The knowledge slammed into Geralt – not learned, but *remembered* from the Heartpeak spire’s deep configuration. This wasn’t Luminara *in* stasis. This was Luminara *as* ignition. The Seed Jump was mid-flight. The Sound Aspect – the volatile Activator – was already hurtling through the chaos of the damaged Akashic pathways, aimed towards an impossibly distant Spire. Success meant a new node ignited. Failure meant… annihilation. And the Light Aspect remained, the Locator, radiating frantic purpose, already calculating the next iteration should this one fail."
+  },
+  {
+   "line": 96,
+   "text": "The Light Aspect turned its luminous gaze upon Geralt. It wasn't recognition; it was *assessment*. Raw Akashic potential flowed around him, reacting to his tripartite signature. The spire’s silent probe, tuned perfectly to Mika’s retrieval, resonated unexpectedly with the Locator’s desperate need. Geralt saw it: a fleeting harmonic overlap. His configured spire wasn’t just a key; it was a potential anchor point *within* the chaotic jump-pathway Luminara had been forced to use. The Light Aspect shifted, its navigational focus momentarily locking onto *him*. The implication was staggering: His presence offered a stable resonance point amidst the chaos. A lifeline. A chance for the Catalyst’s halves to synchronize *now*, bypassing the perilous void-crossing. The risk was immense – stabilizing that volatile Sound Aspect mid-transit could tear reality apart. But the Light Aspect, the essence of Luminara’s persistent will, flowed towards Geralt, resonating with his purpose. It wasn't asking permission. It was *choosing* the anchor he represented. The air screamed with impending fusion."
+  },
+  {
+   "line": 98,
+   "text": "\"Commander!\" Jorik yelled, staggering back as primal harmonics threatened to shatter his bones. Geralt braced himself, Star Needle applicator flaring crimson warnings. He saw the Light Aspect – pure information, Mika’s face flickering within its luminous matrix – merge with his tripartite signature. It wasn't possession; it was resonance amplification. His senses exploded. Suddenly, he perceived the Sound Half’s terrifying trajectory: a screaming comet of raw chroniton fury hurtling through a corridor where spatial dimensions frayed like rotten cloth. It was nanoseconds from catastrophic dispersion. The Light Aspect *used* Geralt’s spire-tuned awareness, projecting Mika’s resonant signature like a homing flare directly into the Sound Half’s path. Not guidance. A *command*. *Redirect.* The Sound Aspect obeyed instantly, violently altering course. It wasn't heading for a distant spire anymore. It was plunging *towards them*."
+  },
+  {
+   "line": 100,
+   "text": "Impact was imminent. Geralt acted on pure Void Spire instinct. He didn't fight the Catalyst’s flow; he *conducted* it. Shoving Jorik bodily behind him onto a solidified step-platform, Geralt slammed his palms downward onto the obsidian stair. The Star Needle applicator shrieked, projecting latticework harmonics directly into the Akashic substrate. He didn't try to contain the Sound Aspect's fury. He *channeled* it. Using the Light Aspect’s navigational precision flooding his mind, he shaped the screaming chroniton torrent into a focused beam, directing its colossal energy *through* the stair beneath his hands. The obsidian underfoot didn't shatter; it *resonated*, transforming into a lens of pure harmonic potential. The Sound Aspect struck the focal point. Light and Sound collided not with destruction, but with blinding, resonant *integration*. The stairwell vanished in a silent detonation of stabilized power."
+  },
+  {
+   "line": 102,
+   "text": "Silence descended, thick and profound. The Akashic starscape slowly reformed around them. Standing where the focal point had been, radiating impossible calm amidst fading chroniton sparks, was Luminara: whole, unified, and terrifyingly present. Her eyes, swirling galaxies of ancient knowledge, fixed on Geralt. A faint harmonic hum resonated deep within Jorik's bones – the newly anchored Spire node, born not on a distant world, but *here*, within the Akashic pathway itself. Luminara inclined her head, her voice a chorus echoing with the weight of countless Seed Jumps. \"You provided the anchor, Resonant Keeper. An unforeseen variable.\" Her gaze shifted towards the depths where Mika’s signature pulsed faintly. \"Now. Shall we retrieve what *you* seek?\""
+  },
+  {
+   "line": 104,
+   "text": "The implications slammed into Geralt. Luminara wasn’t a destination; she was the ignition key itself, cyclically sacrificing fragments of her essence across the cosmos. His spire-tuned resonance hadn't just illuminated Mika’s location; it had offered the Catalyst a stable fulcrum mid-leap, transforming a desperate void-crossing into instantaneous integration. This node wasn't merely *activated*; it was *forged* around his purpose. The risk hadn't vanished; it had merely shifted form. Stabilizing the volatile Activator mid-flight had anchored Luminara *here*, within the Akashic flow, tying her immense power directly to Geralt’s quest. Her presence wasn't passive aid; it was a live conduit to the deepest currents of existence."
+  },
+  {
+   "line": 106,
+   "text": "Luminara stepped forward, her form shimmering slightly. \"Your Legion Commander,\" she stated, her voice resonating with the Akashic pulse, \"did not merely endure the void. They *clung*.\" She gestured, and the starscape fractured into a vision: soldiers adrift in temporal eddies, drowning in oblivion. Then, a familiar resonance pulsed – Mika’s raw, desperate focus on Geralt’s survival, amplified by the temporal bleed rippling from his assault on Xal'Zirith’s scar. \"Your fury tore the scar, Geralt, but it spilled chroniton chaos outward. Within that bleed, Mika’s unwavering belief in you became a lifeline. Her echo of existence, her primal drive to reunite, resonated across the Eddy.\" The vision shifted: warriors latching onto Mika’s psychic signature, pulled from non-existence not by Geralt’s straining hands, but by the anchor forged from *her* love and *his* relentless refusal to yield. \"Where others felt loss, you pushed harder. Your determination sculpted the Eddy itself. Your Legion didn’t escape oblivion. They were *salvaged* by the bond you share.\" Luminara’s galactic eyes held his. \"This node isn’t just my anchor. It’s the confluence of your purpose.\""
+  }
+ ],
+ "readings": [
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w675occ15",
+     "text": "here",
+     "usage": null
+    },
+    {
+     "line": 104,
+     "ref": "the_ragnarok/highland_giants#w675occ16",
+     "text": "here",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "here",
+   "types": [
+    "ambiguous"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w7250occ2",
+     "text": "closing door",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "closing door",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w27occ127",
+     "words": "a screaming comet of raw chroniton fury hurtling through a corridor where spatial dimensions frayed like rotten cloth"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w7141occ4",
+     "text": "corridor",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w35occ24",
+     "verdict": "no",
+     "words": "through a corridor"
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w29occ8",
+     "verdict": "no",
+     "words": "where spatial dimensions frayed like rotten cloth"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "verdict": "no",
+     "words": "solidified step-platform"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "verdict": "no",
+     "words": "obsidian stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ10",
+     "verdict": "no",
+     "words": "obsidian underfoot"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12272occ2",
+     "verdict": "no",
+     "words": "stair beneath his hands"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12238occ2",
+     "verdict": "no",
+     "words": "stairwell"
+    }
+   ],
+   "subject": "corridor",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ12",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ13",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ14",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ15",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w4655occ16",
+     "text": "spire",
+     "usage": "place"
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w4655occ17",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w11128occ10",
+     "text": "Spire",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w4655occ18",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w4655occ19",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w4655occ20",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w4655occ21",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w11128occ11",
+     "text": "Spire",
+     "usage": null
+    },
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w11128occ12",
+     "text": "Spire",
+     "usage": null
+    },
+    {
+     "line": 104,
+     "ref": "the_ragnarok/highland_giants#w4655occ22",
+     "text": "spire",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w303occ4",
+     "text": "archives",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "archives",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "spatial",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w326occ7",
+     "words": "before the Heartpeak spire"
+    },
+    {
+     "kind": "function",
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w63occ29",
+     "words": "from the Heartpeak spire’s deep configuration"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12213occ3",
+     "text": "Heartpeak",
+     "usage": "place"
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w12213occ4",
+     "text": "Heartpeak",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "heartpeak",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w259occ11",
+     "text": "Akashic pathway",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "verdict": "no",
+     "words": "solidified step-platform"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "verdict": "no",
+     "words": "obsidian stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12238occ2",
+     "verdict": "no",
+     "words": "stairwell"
+    },
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w259occ10",
+     "verdict": "no",
+     "words": "Akashic starscape"
+    },
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w1088occ2",
+     "verdict": "no",
+     "words": "depths"
+    }
+   ],
+   "subject": "akashic pathway",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "words": "descending into infinite darkness"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12213occ3",
+     "text": "Heartpeak spire",
+     "usage": "place"
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w12213occ4",
+     "text": "Heartpeak spire",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w20occ331",
+     "verdict": "yes",
+     "words": "the Heartpeak spire"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1252",
+     "verdict": "no",
+     "words": "newly forged lattice"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w326occ7",
+     "verdict": "no",
+     "words": "before the Heartpeak spire"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "verdict": "no",
+     "words": "obsidian stairwell"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "verdict": "no",
+     "words": "descending into infinite darkness"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10occ125",
+     "verdict": "no",
+     "words": "The stairs were impossibly smooth"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2268occ6",
+     "verdict": "no",
+     "words": "cold beneath their boots"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w20occ334",
+     "verdict": "no",
+     "words": "the Akashic Records unfolded"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w470occ3",
+     "verdict": "no",
+     "words": "living starscapes"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2933",
+     "verdict": "no",
+     "words": "constellations shifting into faces"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w12240",
+     "verdict": "no",
+     "words": "Nebulae swirled"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10920",
+     "verdict": "no",
+     "words": "galaxies condensed"
+    }
+   ],
+   "subject": "heartpeak spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "words": "descending into infinite darkness"
+    },
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1578occ2",
+     "words": "Behind them, the spire’s resonance faded like a closing door"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "text": "obsidian stairwell",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "verdict": "yes",
+     "words": "obsidian stairwell"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1203occ2",
+     "verdict": "yes",
+     "words": "infinite darkness"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w3578occ4",
+     "verdict": "yes",
+     "words": "impossibly smooth"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2268occ6",
+     "verdict": "yes",
+     "words": "cold beneath their boots"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w20occ334",
+     "verdict": "no",
+     "words": "the Akashic Records unfolded"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w470occ3",
+     "verdict": "no",
+     "words": "living starscapes"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2933",
+     "verdict": "no",
+     "words": "constellations shifting into faces"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w9733",
+     "verdict": "no",
+     "words": "battles"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w1488occ2",
+     "verdict": "no",
+     "words": "moments frozen in time"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w12240",
+     "verdict": "no",
+     "words": "Nebulae swirled into equations"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10920",
+     "verdict": "no",
+     "words": "galaxies condensed into whispered secrets"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10occ126",
+     "verdict": "no",
+     "words": "The air hummed with the weight of all existence"
+    }
+   ],
+   "subject": "obsidian stairwell",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w3578occ4",
+     "words": "impossibly smooth, cold beneath their boots"
+    },
+    {
+     "kind": "surroundings",
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w65occ40",
+     "words": "into the abyss"
+    },
+    {
+     "kind": "appearance",
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w1326",
+     "words": "unfamiliar, yet deeply known"
+    },
+    {
+     "kind": "rule",
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w4034occ2",
+     "words": "twisted, branched, reformed"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w8579",
+     "text": "stairs",
+     "usage": "place"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w8579occ2",
+     "text": "stairs",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1203occ2",
+     "verdict": "no",
+     "words": "infinite darkness"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "verdict": "yes",
+     "words": "obsidian"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w3578occ4",
+     "verdict": "yes",
+     "words": "impossibly smooth"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2268occ6",
+     "verdict": "yes",
+     "words": "cold beneath their boots"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w65occ40",
+     "verdict": "yes",
+     "words": "into the abyss"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w4034occ2",
+     "verdict": "yes",
+     "words": "twisted, branched, reformed"
+    }
+   ],
+   "subject": "stairs",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w259occ6",
+     "text": "Akashic Records",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w470occ3",
+     "verdict": "yes",
+     "words": "living starscapes"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2933",
+     "verdict": "yes",
+     "words": "constellations shifting into faces"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w9733",
+     "verdict": "yes",
+     "words": "battles, moments frozen in time"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w12240",
+     "verdict": "yes",
+     "words": "Nebulae swirled into equations"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10920",
+     "verdict": "yes",
+     "words": "galaxies condensed into whispered secrets"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10occ126",
+     "verdict": "yes",
+     "words": "The air hummed with the weight of all existence"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2022",
+     "verdict": "yes",
+     "words": "pressing against Geralt’s senses"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w10occ125",
+     "verdict": "no",
+     "words": "The stairs were impossibly smooth"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w2268occ6",
+     "verdict": "no",
+     "words": "cold beneath their boots"
+    },
+    {
+     "line": 88,
+     "ref": "the_ragnarok/highland_giants#w1207",
+     "verdict": "yes",
+     "words": "Around them, the Akashic Records unfolded"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w257occ38",
+     "verdict": "no",
+     "words": "They twisted, branched, reformed"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w51occ26",
+     "verdict": "no",
+     "words": "not carved, but *willed* into being"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w10occ128",
+     "verdict": "no",
+     "words": "The descent felt eternal"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w20occ337",
+     "verdict": "no",
+     "words": "the starscape pressing closer"
+    },
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w5081",
+     "verdict": "no",
+     "words": "whispering forgotten lore and futures unmade"
+    }
+   ],
+   "subject": "akashic records",
+   "types": [
+    "region"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 90,
+     "ref": "the_ragnarok/highland_giants#w12241",
+     "text": "starscape",
+     "usage": null
+    },
+    {
+     "line": 102,
+     "ref": "the_ragnarok/highland_giants#w12241occ2",
+     "text": "starscape",
+     "usage": null
+    },
+    {
+     "line": 106,
+     "ref": "the_ragnarok/highland_giants#w12241occ3",
+     "text": "starscape",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "starscape",
+   "types": [
+    "material"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 92,
+     "ref": "the_ragnarok/highland_giants#w1297occ2",
+     "text": "Sound Aspect",
+     "usage": null
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w1297occ3",
+     "text": "Sound Aspect",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w1297occ4",
+     "text": "Sound Aspect",
+     "usage": null
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w1297occ7",
+     "text": "Sound Aspect",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1297occ8",
+     "text": "Sound Aspect",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1297occ9",
+     "text": "Sound Aspect",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "sound aspect",
+   "types": [
+    "not_place"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w12255",
+     "text": "Seed Jump",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "seed jump",
+   "types": [
+    "not_place"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 92,
+     "ref": "the_ragnarok/highland_giants#w6849",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 94,
+     "ref": "the_ragnarok/highland_giants#w6849occ2",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w6849occ3",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w6849occ4",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w6849occ5",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w6849occ6",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w6849occ7",
+     "text": "Light Aspect",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w6849occ8",
+     "text": "Light Aspect",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "light aspect",
+   "types": [
+    "not_place"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w1911occ2",
+     "text": "chaotic jump-pathway",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 96,
+     "ref": "the_ragnarok/highland_giants#w67occ3",
+     "verdict": "no",
+     "words": "chaos"
+    },
+    {
+     "line": 98,
+     "ref": "the_ragnarok/highland_giants#w7141occ4",
+     "verdict": "no",
+     "words": "corridor where spatial dimensions frayed like rotten cloth"
+    }
+   ],
+   "subject": "chaotic jump-pathway",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w2506occ5",
+     "words": "behind him onto a solidified step-platform"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "text": "solidified step-platform",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "verdict": "yes",
+     "words": "solidified step-platform"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "verdict": "no",
+     "words": "obsidian stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12238occ2",
+     "verdict": "no",
+     "words": "stairwell"
+    }
+   ],
+   "subject": "solidified step-platform",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "text": "obsidian stair",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "verdict": "yes",
+     "words": "solidified step-platform"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "verdict": "yes",
+     "words": "obsidian stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12272",
+     "verdict": "yes",
+     "words": "stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w341occ17",
+     "verdict": "yes",
+     "words": "beneath his hands"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12238occ2",
+     "verdict": "yes",
+     "words": "stairwell"
+    }
+   ],
+   "subject": "obsidian stair",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1203occ2",
+     "words": "infinite darkness"
+    },
+    {
+     "kind": "appearance",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "words": "obsidian stairwell"
+    },
+    {
+     "kind": "surroundings",
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "words": "solidified step-platform"
+    },
+    {
+     "kind": "appearance",
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "words": "obsidian stair"
+    },
+    {
+     "kind": "function",
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w341occ17",
+     "words": "beneath his hands"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12238",
+     "text": "stairwell",
+     "usage": "place"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12238occ2",
+     "text": "stairwell",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w1210occ7",
+     "verdict": "no",
+     "words": "solidified step-platform"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "verdict": "yes",
+     "words": "obsidian stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w12272",
+     "verdict": "yes",
+     "words": "stair"
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w341occ17",
+     "verdict": "yes",
+     "words": "beneath his hands"
+    }
+   ],
+   "subject": "stairwell",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 104,
+     "ref": "the_ragnarok/highland_giants#w259occ12",
+     "text": "Akashic flow",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "akashic flow",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 106,
+     "ref": "the_ragnarok/highland_giants#w12278",
+     "text": "Eddy",
+     "usage": "place"
+    },
+    {
+     "line": 106,
+     "ref": "the_ragnarok/highland_giants#w12278occ2",
+     "text": "Eddy",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "eddy",
+   "types": [
+    "region"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "text": "obsidian",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ9",
+     "text": "obsidian",
+     "usage": null
+    },
+    {
+     "line": 100,
+     "ref": "the_ragnarok/highland_giants#w4603occ10",
+     "text": "obsidian",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "obsidian",
+   "types": [
+    "material"
+   ]
+  }
+ ],
+ "scene_id": "scene.codex_obsidian_stairwell",
+ "source": {
+  "path": "book_06_the_ragnarok/036_highland_giants.md",
+  "sha256": "b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634"
+ }
+}

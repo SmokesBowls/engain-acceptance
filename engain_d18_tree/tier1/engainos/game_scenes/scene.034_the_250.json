@@ -1,0 +1,218 @@
+{
+  "scene_id": "scene.034_the_250",
+  "description": "book 6",
+  "entities": [
+    {
+      "id": "kaelen",
+      "name": "Kaelen",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 59,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My purpose?\"",
+        "line": 65
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 61,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"To *understand* it,\"",
+        "line": 68
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 63,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"How?\"",
+        "line": 71
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 83,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Not erased,\"",
+        "line": 93
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 95,
+      "actor": "Kaelen",
+      "action": "speak",
+      "data": {
+        "text": "\"A chroniton sinkhole,\"",
+        "line": 107
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "Kaelen",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely,\"",
+        "line": 109
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 97,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"For Mika,\"",
+        "line": 111
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 189,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 209
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 460,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your symbiosis grows,\"",
+        "line": 494
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 625,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not lost,\"",
+        "line": 669
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "kaelen": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "kaelen": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_034_the_250",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "The cavern",
+        "the Queen\u2019s corrupted Spire"
+      ],
+      "boundaries": [
+        "elf against the ice wall."
+      ],
+      "hazards": [
+        ", humming with unstable energy.",
+        "pening invites collapse."
+      ],
+      "points_of_interest": [
+        "uster of fist-sized crystals \u2013 raw chroniton nodes, hum"
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "The cavern",
+      "the Queen\u2019s corrupted Spire"
+    ],
+    "boundaries": [
+      "elf against the ice wall."
+    ],
+    "hazards": [
+      ", humming with unstable energy.",
+      "pening invites collapse."
+    ],
+    "points_of_interest": [
+      "uster of fist-sized crystals \u2013 raw chroniton nodes, hum"
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

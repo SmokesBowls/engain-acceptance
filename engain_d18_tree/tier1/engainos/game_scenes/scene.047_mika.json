@@ -1,0 +1,441 @@
+{
+  "scene_id": "scene.047_mika",
+  "description": "book 8",
+  "entities": [
+    {
+      "id": "celly",
+      "name": "Celly",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "mika",
+      "name": "Mika",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "zephyr",
+      "name": "Zephyr",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 21,
+      "actor": "Mika",
+      "action": "speak",
+      "data": {
+        "text": "\"Ironspire,\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 30,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We did,\"",
+        "line": 41
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 38,
+      "actor": "Mika",
+      "action": "speak",
+      "data": {
+        "text": "\"Where are the founders?\"",
+        "line": 51
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 68,
+      "actor": "Celly",
+      "action": "speak",
+      "data": {
+        "text": "\"More survivors keep arriving,\"",
+        "line": 89
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 111,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Again?\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 112,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Again,\"",
+        "line": 148
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 120,
+      "actor": "Mika",
+      "action": "speak",
+      "data": {
+        "text": "\"The place we missed by fifty meters,\"",
+        "line": 160
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 131,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"How is this here?\"",
+        "line": 174
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 143,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Welcome to Falcon Ridge,\"",
+        "line": 190
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 167,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Perimeter's good,\"",
+        "line": 222
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 177,
+      "actor": "Zephyr",
+      "action": "speak",
+      "data": {
+        "text": "\"The First Tongue isn't spoken,\"",
+        "line": 237
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"One of them. The one this world was sung in.\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 183,
+      "actor": "Zephyr",
+      "action": "speak",
+      "data": {
+        "text": "\"Sek'han,\"",
+        "line": 247
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 200,
+      "actor": "Mika",
+      "action": "speak",
+      "data": {
+        "text": "\"It felt natural,\"",
+        "line": 269
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 226,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm not built for quiet,\"",
+        "line": 303
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 228,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Where will you go?\"",
+        "line": 306
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 229,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Somewhere that needs defending. Somewhere that needs... action.\"",
+        "line": 308
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 231,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"You saved us as much as we saved you,\"",
+        "line": 311
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 232,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're even, then.\"",
+        "line": 313
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 243,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The book's done,\"",
+        "line": 328
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 249,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm done.\"",
+        "line": 336
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 250,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I know.\"",
+        "line": 338
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"See you tomorrow,\"",
+        "line": 346
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 256,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"See you tomorrow,\"",
+        "line": 348
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 274,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"For Mika,\"",
+        "line": 375
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 276,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She'd like those,\"",
+        "line": 378
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "celly": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "mika": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "zephyr": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "celly": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "geralt": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "mika": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        },
+        "zephyr": {
+          "x": 15,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_047_mika",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "plots against the mountain"
+      ],
+      "boundaries": [
+        "rizon resolved into walls.",
+        "ne, rising from the mountain's scar.",
+        "The gates swung open."
+      ],
+      "hazards": [
+        "went up\u2014not of alarm, but of recognition."
+      ],
+      "points_of_interest": [
+        "entral well with a clever pulley system."
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "plots against the mountain"
+    ],
+    "boundaries": [
+      "rizon resolved into walls.",
+      "ne, rising from the mountain's scar.",
+      "The gates swung open."
+    ],
+    "hazards": [
+      "went up\u2014not of alarm, but of recognition."
+    ],
+    "points_of_interest": [
+      "entral well with a clever pulley system."
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

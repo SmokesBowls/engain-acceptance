@@ -1,0 +1,18 @@
+{
+  "capabilities": {
+    "continuity_mode": "CLEAN_CONTINUATION",
+    "foundry": {
+      "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+      "enabled": true,
+      "hermes_profile": "foundry",
+      "proposer_config": "/mnt/data-drive/engain_acceptance/authority/proposer.json"
+    },
+    "permissions": [
+      "PROPOSE_EDITS"
+    ]
+  },
+  "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+  "project_id": "godot_semantic_acceptance",
+  "recorded_at": "2026-11-08T21:36:24Z",
+  "schema": "engain.dragon_installation_record.v1"
+}

@@ -1,0 +1,737 @@
+{
+  "scene_id": "scene.063_the_iron_hand",
+  "description": "book 11",
+  "entities": [
+    {
+      "id": "keen",
+      "name": "Keen",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "thang",
+      "name": "Thang",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 8,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Dawn Sensory Immersion]*\"",
+        "line": 13
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 15,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 23
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 18,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Keen's Awakened Perception]*\"",
+        "line": 28
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 24,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 37
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 33,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Tran's Channel Resistance]*\"",
+        "line": 50
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 37,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's not *choosing*,\"",
+        "line": 56
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 44,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 66
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 56,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Vi\u00ean's Trauma Response]*\"",
+        "line": 83
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 60,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[SENSORY FLASHBACK]*\"",
+        "line": 90
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 61,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Cold metal against his cheek. Blue energy restraints humming like angry wasps. A voice speaking Igigi: \"Subject Seven resisting neural calibration.\" The smell of ozone and voided bowels. A needle's bite in his neck\u2014\"",
+        "line": 91
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 68,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 101
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Thang/Rongtai Disguise Strain]*\"",
+        "line": 108
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 78,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 117
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 79,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"So what do you think?\"",
+        "line": 119
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 92,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Military Approach Details]*\"",
+        "line": 137
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 95,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Twenty riders,\"",
+        "line": 142
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 100,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 102,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"They'll come looking,\"",
+        "line": 153
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Thalia's Memory Trigger]*\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 112,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 168
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 119,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Ulric's Arrival Description]*\"",
+        "line": 178
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 127,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 190
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 132,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Survivors of Sundrift!\"",
+        "line": 198
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 133,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Keen's Deception Preparation]*\"",
+        "line": 200
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 142,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 213
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 145,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Protection,\"",
+        "line": 218
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 148,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Unknown individuals displaying unauthorized magical capabilities!\"",
+        "line": 223
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 150,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Tran's Scythe Response]*\"",
+        "line": 226
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 154,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"*Unauthorized?*\"",
+        "line": 232
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 157,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 237
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 160,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"And if we decline your generous offer?\"",
+        "line": 242
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 163,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Ulric's Knowledge Reveal]*\"",
+        "line": 247
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 167,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Tran and Keen, proprietors of Solis Ranch,\"",
+        "line": 254
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 169,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 257
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 177,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Not a trader,\"",
+        "line": 269
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 178,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Garric vs Thalia Tension]*\"",
+        "line": 271
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 181,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"My granddaughter breathes because of you,\"",
+        "line": 276
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 186,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 285
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 191,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"We should go down,\"",
+        "line": 293
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 210,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Facilities,\"",
+        "line": 319
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 214,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"There's another option,\"",
+        "line": 325
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 215,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Isla's Bargaining]*\"",
+        "line": 327
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 218,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I'll enter Ironspire,\"",
+        "line": 332
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 222,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"You're hardly in a position to negotiate,\"",
+        "line": 338
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 223,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Aren't I?\"",
+        "line": 340
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 225,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 343
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 229,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Captain Ulric!\"",
+        "line": 350
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 239,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The giants,\"",
+        "line": 365
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Because some chains can't be seen,\"",
+        "line": 387
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 269,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Stand down,\"",
+        "line": 408
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 274,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The offer of protection stands,\"",
+        "line": 416
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 306,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Watch over each other,\"",
+        "line": 461
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 308,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Same to you,\"",
+        "line": 465
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 311,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"This isn't goodbye,\"",
+        "line": 470
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 314,
+      "actor": "Keen",
+      "action": "speak",
+      "data": {
+        "text": "\"Because some connections transcend distance,\"",
+        "line": 475
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 318,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Environmental Response to Separation]*\"",
+        "line": 482
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 326,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 494
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 328,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you feel that?\"",
+        "line": 498
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 342,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[EXPANSION: Final Environmental Resonance]*\"",
+        "line": 518
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 350,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*[END EXPANSION]*\"",
+        "line": 530
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "keen": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "thang": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "keen": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "thang": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_063_the_iron_hand",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "normal under direct observation",
+      "primary_path": "",
+      "landmarks": [
+        "But the crown",
+        "The crown"
+      ],
+      "boundaries": [
+        "t broke over Falcon Ridge carried with it the weight of",
+        "terms with the knowledge that their lives had been fund",
+        "hysical blow. **Stargate calibration grids.** Earth's h"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "croscopic traces of crystalline dust that made their lu"
+      ],
+      "verticality": "flat",
+      "navigation_style": "low_visibility",
+      "encounter_density": "high"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "normal under direct observation",
+    "primary_path": "",
+    "landmarks": [
+      "But the crown",
+      "The crown"
+    ],
+    "boundaries": [
+      "t broke over Falcon Ridge carried with it the weight of",
+      "terms with the knowledge that their lives had been fund",
+      "hysical blow. **Stargate calibration grids.** Earth's h"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "croscopic traces of crystalline dust that made their lu"
+    ],
+    "verticality": "flat",
+    "navigation_style": "low_visibility",
+    "encounter_density": "high"
+  }
+}

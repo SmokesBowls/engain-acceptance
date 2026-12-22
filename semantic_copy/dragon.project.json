@@ -1,0 +1,31 @@
+{
+  "schema": "engain.dragon_installation.v1",
+  "actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+  "project_id": "godot_semantic_acceptance",
+  "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+  "project_root": "/mnt/data-drive/engain_acceptance/semantic_copy",
+  "scene_path": "res://Mainline.tscn",
+  "dragon_scene_path": "res://dragon/scenes/DragonAvatar3D.tscn",
+  "dragon_node_path": "World/DragonAvatar3D",
+  "transcript_node_path": "ControlHUD/Output",
+  "conversation_input_node_path": "ControlHUD/CollaborationInput",
+  "bridge_script_path": "res://dragon/scripts/EngAInBridge3D.gd",
+  "capture_root_res": "res://snapshots",
+  "caller_id": "dragon_semantic_acceptance",
+  "mailbox_root": "/mnt/data-drive/engain_acceptance/mailboxes",
+  "audit_dir": "/mnt/data-drive/engain_acceptance/audit/dragon_semantic_acceptance",
+  "continuity_mode": "CLEAN_CONTINUATION",
+  "permissions": [
+    "PROPOSE_EDITS"
+  ],
+  "presence": {
+    "url": "http://127.0.0.1:8777",
+    "mode": "attach"
+  },
+  "foundry": {
+    "enabled": true,
+    "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+    "hermes_profile": "foundry",
+    "proposer_config": "/mnt/data-drive/engain_acceptance/authority/proposer.json"
+  }
+}

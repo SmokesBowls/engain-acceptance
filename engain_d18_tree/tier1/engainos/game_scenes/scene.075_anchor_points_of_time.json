@@ -1,0 +1,740 @@
+{
+  "scene_id": "scene.075_anchor_points_of_time",
+  "description": "book 14",
+  "entities": [
+    {
+      "id": "voss",
+      "name": "Voss",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 13,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Young Master of Chaos,\"",
+        "line": 19
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 20,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"In the portal, your queen-friend learns to partner with planetary networks,\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 25,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And I need to learn the same thing?\"",
+        "line": 36
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 27,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You need to learn its complement,\"",
+        "line": 39
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 40,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me,\"",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 46,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Temporal Foundation Grid,\"",
+        "line": 66
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 58,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The medium nodes,\"",
+        "line": 83
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 61,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And the smallest nodes,\"",
+        "line": 88
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 69,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"These are the points that can't be allowed to change,\"",
+        "line": 99
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely,\"",
+        "line": 101
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"These are anchor points under stress,\"",
+        "line": 107
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 78,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is where Temporal Guardians prove their worth,\"",
+        "line": 113
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 83,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Like roots,\"",
+        "line": 120
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 86,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Exactly,\"",
+        "line": 125
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 89,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your chaos essence must learn to become order\u2014not by suppressing its nature, but by expressing it through perfect stability.\"",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 94,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Jhevari Decision,\"",
+        "line": 138
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What's threatening it?\"",
+        "line": 144
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Good,\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 109,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Draco essence is chaos,\"",
+        "line": 160
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 114,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"How is that possible?\"",
+        "line": 167
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 117,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"By understanding that chaos and order are not opposites\u2014they are partners. Your chaos essence allows you to exist in all possible states simultaneously. Choose to exist only in the state that preserves the anchor point, and your adaptability becomes absolute stability.\"",
+        "line": 172
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 121,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show me how,\"",
+        "line": 178
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 124,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Connect to the anchor point,\"",
+        "line": 183
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 130,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now,\"",
+        "line": 192
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 139,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Extraordinary,\"",
+        "line": 204
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 144,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Hold,\"",
+        "line": 211
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 152,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Enough,\"",
+        "line": 222
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 157,
+      "actor": "Voss",
+      "action": "speak",
+      "data": {
+        "text": "\"How do you feel?\"",
+        "line": 229
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 158,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Like I've discovered a muscle I never knew I had,\"",
+        "line": 231
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 163,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The second integration,\"",
+        "line": 238
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 166,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Every anchor point is connected to every other,\"",
+        "line": 243
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 170,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's like the planetary network Keen is learning about,\"",
+        "line": 249
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 173,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely. And just as she must learn to become a bridge between Earth and Moon, you must learn to become a bridge between past and future\u2014an anchor point that connects all timelines while belonging fully to none.\"",
+        "line": 254
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 178,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"Observe,\"",
+        "line": 262
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 181,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The moments when your species first developed language, agriculture, written history, space travel,\"",
+        "line": 267
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 189,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is what I'll be protecting?\"",
+        "line": 277
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 192,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This and much more. The approaching convergence will put strain on temporal anchors across multiple dimensions. Beings with the power to reshape reality will contest the very foundations of causality. Your queen-friend will need a guardian who can hold the line against forces that could unravel the timeline itself.\"",
+        "line": 282
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 196,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She learns sacrifice,\"",
+        "line": 288
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 198,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"While you learn endurance,\"",
+        "line": 291
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 201,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I can feel the anchor points,\"",
+        "line": 296
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 202,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The second gift,\"",
+        "line": 298
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 209,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"New instability detected,\"",
+        "line": 308
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 213,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Temporal paradox cascade,\"",
+        "line": 314
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 217,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"How is this possible?\"",
+        "line": 320
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 219,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"When beings with sufficient power attempt to change the past,\"",
+        "line": 324
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 223,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"And this is what I have to anchor?\"",
+        "line": 330
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 224,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not anchor,\"",
+        "line": 332
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 229,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nexus Choice,\"",
+        "line": 340
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 231,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I understand,\"",
+        "line": 343
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 237,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"Choose which one becomes the dominant timeline,\"",
+        "line": 352
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 256,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Extraordinary,\"",
+        "line": 380
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 259,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"You have mastered the deepest mystery of temporal guardianship,\"",
+        "line": 385
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 266,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She has learned to serve the network,\"",
+        "line": 395
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 268,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"More than that,\"",
+        "line": 398
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 273,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"When the convergence comes,\"",
+        "line": 405
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 279,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can feel them,\"",
+        "line": 414
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 281,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And others,\"",
+        "line": 417
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 287,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She will need me,\"",
+        "line": 426
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 289,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And you will need her,\"",
+        "line": 429
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 292,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your training in the deepest mysteries is complete,\"",
+        "line": 434
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 297,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Thank you,\"",
+        "line": 441
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 299,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"Thank you for proving that chaos and order can work in perfect harmony,\"",
+        "line": 445
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "voss": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "voss": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_075_anchor_points_of_time",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "in the crystalline space with movements that spoke of roots extending",
+      "primary_path": "",
+      "landmarks": [
+        "emanate from the chamber",
+        "the authority of mountain"
+      ],
+      "boundaries": [
+        "patient strength of mountains and the deep wisdom of ol",
+        "ade the crystalline walls of the Nexus resonate like st",
+        "een learning to navigate temporal currents through flow"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "l Nexus hummed with crystalline resonance as Vi\u00ean's con",
+        "r hands against the chamber's central stone, opening he",
+        "Mika offered would challenge him in completely differen"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "in the crystalline space with movements that spoke of roots extending",
+    "primary_path": "",
+    "landmarks": [
+      "emanate from the chamber",
+      "the authority of mountain"
+    ],
+    "boundaries": [
+      "patient strength of mountains and the deep wisdom of ol",
+      "ade the crystalline walls of the Nexus resonate like st",
+      "een learning to navigate temporal currents through flow"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "l Nexus hummed with crystalline resonance as Vi\u00ean's con",
+      "r hands against the chamber's central stone, opening he",
+      "Mika offered would challenge him in completely differen"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "authority_url": "http://127.0.0.1:8775",
+  "development_roots": {
+    "engain": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn",
+    "trixel3.2d": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d"
+  },
+  "sandbox_mask_paths": [
+    "/home/mytruelove/.hermes"
+  ],
+  "sandbox_ro_paths": [
+    "/home/mytruelove/.hermes/hermes-agent",
+    "/home/mytruelove/.local/bin",
+    "/home/mytruelove/.local/share/uv/python"
+  ],
+  "sandbox_rw_paths": [
+    "/home/mytruelove/.hermes/profiles/foundry"
+  ],
+  "hermes_profile": "foundry",
+  "client_id": "standalone-foundry-executor",
+  "key_file": "/mnt/data-drive/engain_acceptance/authority_standalone/keys/executor.key",
+  "approver_client_id": "standalone-foundry-approver",
+  "approver_key_file": "/mnt/data-drive/engain_acceptance/authority_standalone/keys/approver.key",
+  "installation_id": "d64b6ff9-984d-5fd5-8d40-16c8bd3a7849",
+  "project_id": "godot_foundry_standalone_acceptance",
+  "executor_actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+  "network_allow": [],
+  "local_inference": {
+    "ollama-local": "127.0.0.1:11434"
+  },
+  "observation_display": "off"
+}

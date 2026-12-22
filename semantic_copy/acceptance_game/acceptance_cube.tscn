@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="BoxMesh" id="BoxMesh_acceptance"]
+size = Vector3(2, 2, 2)
+
+[node name="AcceptanceCubeScene" type="Node3D"]
+
+[node name="AcceptanceCube" type="MeshInstance3D" parent="."]
+mesh = SubResource("BoxMesh_acceptance")
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(4, 3, 5)
+rotation_degrees = Vector3(-25.1, 38.66, 0)
+current = true
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-45, -30, 0)
+light_energy = 1.5

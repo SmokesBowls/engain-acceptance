@@ -1,0 +1,11 @@
+{
+  "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+  "capabilities": {
+    "dragon_cooperation": "none",
+    "hermes_profile": "foundry"
+  },
+  "installation_id": "d64b6ff9-984d-5fd5-8d40-16c8bd3a7849",
+  "project_id": "godot_foundry_standalone_acceptance",
+  "recorded_at": "2026-12-02T07:11:44Z",
+  "schema": "engain.foundry_installation_record.v1"
+}

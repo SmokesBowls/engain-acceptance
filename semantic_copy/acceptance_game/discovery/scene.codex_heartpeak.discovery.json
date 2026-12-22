@@ -1,0 +1,1943 @@
+{
+ "basis": "Unreviewed discovery material, not canon. 'manuscript' is the source text (authoritative). 'inventory' and 'readings' come from qwen3.5:9b passes: their quoted words were checked against the text, their categories, usages, verdicts and kinds were not. A verdict 'no' means the model judged a Pass 2 detail not stated about that subject; it can be wrong. Interpret from the manuscript; disagree openly.",
+ "chapter": "the_ragnarok/highland_giants",
+ "inventory": [
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w10occ99",
+   "words": "The First Speaker"
+  },
+  {
+   "categories": [
+    "appearance"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w11110occ2",
+   "words": "jagged frequencies"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w12201",
+   "words": "dais etched with harmonic sigils"
+  },
+  {
+   "categories": [
+    "material",
+    "structure"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w12202",
+   "words": "plinth of flawless blue ice"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w133occ5",
+   "words": "temporal static that stung Geralt’s skin"
+  },
+  {
+   "categories": [
+    "appearance",
+    "light_atmosphere",
+    "material"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w202occ4",
+   "words": "raw, chaotic chroniton energy"
+  },
+  {
+   "categories": [
+    "shape_size"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w2070occ2",
+   "words": "center rested a plinth"
+  },
+  {
+   "categories": [
+    "appearance"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w2162occ4",
+   "words": "holding a sphere of swirling, captured storm-light"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w2167occ3",
+   "words": "pulsed faintly with inner light"
+  },
+  {
+   "categories": [
+    "shape_size"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w2181occ3",
+   "words": "vast, circular dais"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w4716occ4",
+   "words": "storm’s roar"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w67",
+   "words": "chaos"
+  },
+  {
+   "categories": [
+    "terrain"
+   ],
+   "line": 74,
+   "ref": "the_ragnarok/highland_giants#w7942occ6",
+   "words": "cloud plaza"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w10915occ17",
+   "words": "towards a towering archway"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w2174",
+   "words": "towering archway carved from glacial ice"
+  },
+  {
+   "categories": [
+    "appearance"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w2803",
+   "words": "pulsing, contained sphere of ordered light"
+  },
+  {
+   "categories": [
+    "appearance",
+    "light_atmosphere"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w3914occ3",
+   "words": "calm, humming orb"
+  },
+  {
+   "categories": [
+    "appearance"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w4663",
+   "words": "screaming frequency within the storm"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w663occ4",
+   "words": "Silence fell abruptly, heavy and profound"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 76,
+   "ref": "the_ragnarok/highland_giants#w8597",
+   "words": "atop the plinth"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w10964occ4",
+   "words": "chroniton resonance vibrated through Geralt’s bones"
+  },
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w12215",
+   "words": "Far below, embedded like a splinter in the mountain’s core"
+  },
+  {
+   "categories": [
+    "light_atmosphere",
+    "surroundings"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w1921occ4",
+   "words": "frozen air"
+  },
+  {
+   "categories": [
+    "shape_size",
+    "structure"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w27occ100",
+   "words": "a colossal spike of dark Annunaki metal"
+  },
+  {
+   "categories": [
+    "surroundings"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w6790occ4",
+   "words": "Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w7394",
+   "words": "dormant power"
+  },
+  {
+   "categories": [
+    "spatial",
+    "surroundings"
+   ],
+   "line": 78,
+   "ref": "the_ragnarok/highland_giants#w7476",
+   "words": "apex of the Needle Spire"
+  },
+  {
+   "categories": [
+    "material"
+   ],
+   "line": 80,
+   "ref": "the_ragnarok/highland_giants#w2268occ5",
+   "words": "cold metal"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 80,
+   "ref": "the_ragnarok/highland_giants#w4205occ2",
+   "words": "embedded in the icy floor of the Heartpeak cavern"
+  },
+  {
+   "categories": [
+    "light_atmosphere"
+   ],
+   "line": 80,
+   "ref": "the_ragnarok/highland_giants#w4844occ2",
+   "words": "shimmering strands of light"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 80,
+   "ref": "the_ragnarok/highland_giants#w7476occ2",
+   "words": "apex"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 82,
+   "ref": "the_ragnarok/highland_giants#w4676",
+   "words": "foundational chroniton lattice"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 82,
+   "ref": "the_ragnarok/highland_giants#w948",
+   "words": "primary vrill collectors"
+  },
+  {
+   "categories": [
+    "structure"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w1252",
+   "words": "newly forged lattice"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w2966",
+   "words": "descending into infinite darkness"
+  },
+  {
+   "categories": [
+    "spatial"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w326occ7",
+   "words": "before the Heartpeak spire"
+  },
+  {
+   "categories": [
+    "appearance",
+    "terrain"
+   ],
+   "line": 86,
+   "ref": "the_ragnarok/highland_giants#w4603occ8",
+   "words": "obsidian stairwell"
+  }
+ ],
+ "kind": "codex.discovery_packet.v0",
+ "lines": [
+  74,
+  86
+ ],
+ "manuscript": [
+  {
+   "line": 74,
+   "text": "The First Speaker gestured silently. A section of the cloud plaza solidified into a vast, circular dais etched with harmonic sigils that pulsed faintly with inner light. At its center rested a plinth of flawless blue ice, holding a sphere of swirling, captured storm-light – raw, chaotic chroniton energy. **\"Harmonize the Vortex,\"** Althurion commanded, his harmonics resonating with grave finality. **\"Channel its fury into a stable resonance. Not suppression. Integration. Failure unravels the dais… and you.\"** The vortex hissed, lashing the air with temporal static that stung Geralt’s skin. Jorik instinctively stepped back, eyes wide. Geralt approached alone, his cracked applicator spitting warnings: *Chaotic chroniton density exceeding safe thresholds*. Zaron’s spirit within the armor flared, a low growl against the storm’s roar. This wasn't brute force. It was precision conducting. He closed his eyes, recalling Kaelen’s ruthless drills in the Nexus – feeling the rhythm beneath the chaos. He extended his hands, applicator whining as he mapped the vortex’s jagged frequencies. Not dominance. Dialogue. He wove his tripartite signature – armor’s defiant stability, applicator’s meticulous structure, his own unwavering focus on Mika’s retrieval – *into* the storm’s dissonance, seeking points of congruence, threads he could gently guide."
+  },
+  {
+   "line": 76,
+   "text": "Pain seared through him as the vortex resisted. Temporal shards sliced psychic feedback across his mind. He grounded himself in the image of the Whispering Stone's symbols, the Giants' own language of harmony. Slowly, agonizingly, he found a screaming frequency within the storm and answered it not with force, but with a counter-harmony of focused purpose. The vortex bucked violently. A sigil on the dais flickered out. Geralt poured more will into the weave, his vision blurring. He saw not just energy, but the potential Althurion warned of – timelines fracturing, knowledge devouring seekers. He channeled that understanding into his resonance, shaping the fury into a pulsing, contained sphere of ordered light atop the plinth. Silence fell abruptly, heavy and profound. The storm-light was now a calm, humming orb. Geralt swayed, blood trickling from his nose. The applicator's casing groaned. Althurion nodded once, a deep, resonant hum vibrating from his chest. **\"Understanding witnessed.\"** He turned, leading them towards a towering archway carved from glacial ice. **\"The Heartpeak awaits.\"**"
+  },
+  {
+   "line": 78,
+   "text": "Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm. Far below, embedded like a splinter in the mountain’s core, pulsed the apex of the Needle Spire – a colossal spike of dark Annunaki metal humming with dormant power. Its chroniton resonance vibrated through Geralt’s bones, calling fiercely. Althurion stopped at the causeway’s edge. **\"The Buried Resonance,\"** he intoned. **\"Its core remains dormant. To activate its archive… you must resonate *with* its harmonics. But know this: The spire’s activation echoes across the deep skein. It will draw attention.\"** His pale sky-eyes held Geralt’s. **\"Is your purpose worth that beacon?\"** Geralt stared at the spire, feeling the applicator’s fractured shell resonate. Purpose hardened within him. Mika. The Five. The scattered Legion. \"It is,\" he stated, voice echoing in the frozen air. He stepped onto the ice bridge. The Spire pulsed brighter. The true configuration began."
+  },
+  {
+   "line": 80,
+   "text": "The Needle Spire’s resonance wasn't merely a hum; it was a complex lattice of chroniton pathways, layered and interwoven like Annunaki code. Geralt knelt before its apex, embedded in the icy floor of the Heartpeak cavern. He placed his palms on the cold metal. The applicator flared, projecting shimmering strands of light – fractured, but functional. He felt the spire’s dormant potential: a repository designed for Akashic Records, yes, but fundamentally a *harvester*. Built to siphon vrill energy from temporal eddies and channel it for power… or teleportation. His lips thinned. *Annunaki tech.* Crude compared to his Void Spire training. He didn't need vrill extraction. He didn't crave unstable teleportation corridors between spiers. He’d navigated the Continuum Nexus itself, where space-time flowed like water. His need was sublime: a silent, surgical incision into the Akashic pathway itself. To enter the vast halls he only vaguely remembers when he was summoned their when presented the armor by the Aeon Keepers themselves. The void spiers... The needle spiers... They all share one fundamental connection.. The Grand spire. This was not something the training provided. This is the pulse, the pull tugging on his sleeve. This is knowledge that chose you. And it chose me."
+  },
+  {
+   "line": 82,
+   "text": "His fingers danced in the air, guided by the applicator’s projections. He bypassed the primary vrill collectors entirely. Instead, he delved deep into the spire’s foundational chroniton lattice – a structure older than the Annunaki modifications. He rewrote protocols, subverting the spire’s purpose. He silenced the broadcast harmonics that would announce its activation across the skein. No beacon. No fanfare. He programmed it not as a harvester or gate, but as a *key*. A silent, resonant probe tuned solely to *his* tripartite signature – applicator, armor, will. Its sole function: to map the deeper Akashic currents, seeking the unified connection. He carved his intent into the spire’s core: The spire’s hum shifted, deepening into an almost imperceptible thrum beneath the mountain’s song. Configuration complete. Silent. Specific. Undetectable."
+  },
+  {
+   "line": 84,
+   "text": "The cavern plunged into profound silence. The spire’s dark metal now pulsed with a deep, internal light – resonant, but contained. Geralt felt its new purpose humming through his armor: To light, and to Sound.. To Luminaire. To the Resonant Keeper whose signature was the final compass. He rose, turning towards the causeway. Althurion watched, a silent mountain. Geralt met his gaze. \"The spire sings only for my purpose,\" Geralt stated. \"It brings no threat. Only answers.\" The Giant gave a slow, resonant nod. **\"Harmony endures.\"**"
+  },
+  {
+   "line": 86,
+   "text": "Jorik shifted his horn bow, eyes wide with awe. Geralt gripped his shoulder. \"Stay sharp,\" he murmured. \"The path ahead... it won't be stone.\" Jorik managed a tight nod. \"Wherever it leads, Commander.\" Geralt turned back to the spire. He didn't activate it. He let his tripartite signature bleed into its newly forged lattice – applicator’s precision, armor’s defiance, his unwavering focus on Mika. The spire *recognized* him. The air shimmered violently, not tearing, but *folding*. Reality buckled silently. One heartbeat, Geralt and Jorik stood before the Heartpeak spire. The next, they stood upon an obsidian stairwell descending into infinite darkness. Behind them, the spire’s resonance faded like a closing door."
+  }
+ ],
+ "readings": [
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w7250occ2",
+     "text": "closing door",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "closing door",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4716occ3",
+     "text": "storm",
+     "usage": "figurative"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4716occ4",
+     "text": "storm",
+     "usage": "figurative"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4716occ5",
+     "text": "storm",
+     "usage": "figurative"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w4716occ6",
+     "text": "storm",
+     "usage": "figurative"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w4716occ7",
+     "text": "storm",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w202occ4",
+     "verdict": "no",
+     "words": "raw, chaotic chroniton energy"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w6856occ6",
+     "verdict": "no",
+     "words": "swirling, captured storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w133occ5",
+     "verdict": "no",
+     "words": "temporal static that stung Geralt’s skin"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w5954",
+     "verdict": "no",
+     "words": "inner light"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w4663",
+     "verdict": "no",
+     "words": "screaming frequency within the storm"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2803",
+     "verdict": "no",
+     "words": "pulsing, contained sphere of ordered light"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w663occ4",
+     "verdict": "no",
+     "words": "Silence fell abruptly, heavy and profound"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w3914occ3",
+     "verdict": "no",
+     "words": "calm, humming orb"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w12214",
+     "verdict": "no",
+     "words": "fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w39",
+     "verdict": "no",
+     "words": "pure, transparent ice"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w5881",
+     "verdict": "no",
+     "words": "spanning a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4205",
+     "verdict": "no",
+     "words": "embedded like a splinter in the mountain’s core"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w67",
+     "verdict": "no",
+     "words": "chaos"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w11571occ2",
+     "verdict": "no",
+     "words": "colossal spike of dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7394",
+     "verdict": "no",
+     "words": "dormant power"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w10964occ4",
+     "verdict": "no",
+     "words": "chroniton resonance vibrated through Geralt’s bones"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7476",
+     "verdict": "no",
+     "words": "apex of the Needle Spire"
+    }
+   ],
+   "subject": "storm",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w445occ9",
+     "text": "sky",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "sky",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w11882occ3",
+     "text": "chasm",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "chasm",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w717occ13",
+     "text": "mountain",
+     "usage": null
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w717occ14",
+     "text": "mountain",
+     "usage": "figurative"
+    },
+    {
+     "line": 84,
+     "ref": "the_ragnarok/highland_giants#w717occ15",
+     "text": "mountain",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "mountain",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w20occ286",
+     "words": "the Giants"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w12101occ4",
+     "text": "Whispering Stone",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "whispering stone",
+   "types": [
+    "structure",
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w11128occ6",
+     "text": "Spire",
+     "usage": "place"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4655occ2",
+     "text": "spire",
+     "usage": "place"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4655occ3",
+     "text": "spire",
+     "usage": "place"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w11128occ7",
+     "text": "Spire",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11128occ8",
+     "text": "Spire",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4655occ4",
+     "text": "spire",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11128occ9",
+     "text": "Spire",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4655occ5",
+     "text": "spire",
+     "usage": "place"
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4655occ6",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4655occ7",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4655occ8",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4655occ9",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 84,
+     "ref": "the_ragnarok/highland_giants#w4655occ10",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 84,
+     "ref": "the_ragnarok/highland_giants#w4655occ11",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ12",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ13",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ14",
+     "text": "spire",
+     "usage": null
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4655occ15",
+     "text": "spire",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ100",
+     "words": "a colossal spike of dark Annunaki metal"
+    },
+    {
+     "kind": "spatial",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4205",
+     "words": "embedded like a splinter in the mountain’s core"
+    },
+    {
+     "kind": "spatial",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4205occ2",
+     "words": "embedded in the icy floor of the Heartpeak cavern"
+    },
+    {
+     "kind": "appearance",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "words": "cold metal"
+    },
+    {
+     "kind": "spatial",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w7476occ2",
+     "words": "apex"
+    },
+    {
+     "kind": "surroundings",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "words": "icy floor of the Heartpeak cavern"
+    },
+    {
+     "kind": "function",
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w71occ42",
+     "words": "to map the deeper Akashic currents"
+    },
+    {
+     "kind": "function",
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w71occ42",
+     "words": "to map the deeper Akashic currents"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w3448occ9",
+     "text": "Needle Spire",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w3448occ10",
+     "text": "Needle Spire",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ100",
+     "verdict": "yes",
+     "words": "a colossal spike"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1698occ7",
+     "verdict": "yes",
+     "words": "dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4205",
+     "verdict": "yes",
+     "words": "embedded like a splinter in the mountain’s core"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w6790occ4",
+     "verdict": "no",
+     "words": "Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4205occ2",
+     "verdict": "yes",
+     "words": "embedded in the icy floor of the Heartpeak cavern"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "verdict": "yes",
+     "words": "cold metal"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "verdict": "yes",
+     "words": "icy floor"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w7476occ2",
+     "verdict": "yes",
+     "words": "apex"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w12213occ2",
+     "verdict": "yes",
+     "words": "Heartpeak cavern"
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4676",
+     "verdict": "yes",
+     "words": "foundational chroniton lattice"
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w948",
+     "verdict": "no",
+     "words": "primary vrill collectors"
+    }
+   ],
+   "subject": "needle spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w27occ86",
+     "words": "a vast, circular dais etched with harmonic sigils that pulsed faintly with inner light"
+    },
+    {
+     "kind": "surroundings",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w233occ10",
+     "words": "A section of the cloud plaza solidified into"
+    },
+    {
+     "kind": "function",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2162occ4",
+     "words": "holding a sphere of swirling, captured storm-light"
+    },
+    {
+     "kind": "rule",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w6363",
+     "words": "Failure unravels the dais"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2181occ3",
+     "text": "vast, circular dais",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2181occ3",
+     "verdict": "yes",
+     "words": "vast, circular dais"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4605occ4",
+     "verdict": "yes",
+     "words": "etched with harmonic sigils"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2167occ3",
+     "verdict": "yes",
+     "words": "pulsed faintly with inner light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12202",
+     "verdict": "no",
+     "words": "plinth of flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w8647",
+     "verdict": "no",
+     "words": "sphere of swirling, captured storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4732",
+     "verdict": "no",
+     "words": "flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w202occ4",
+     "verdict": "no",
+     "words": "raw, chaotic chroniton energy"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w7942occ6",
+     "verdict": "no",
+     "words": "cloud plaza"
+    }
+   ],
+   "subject": "vast, circular dais",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w27occ87",
+     "words": "a plinth of flawless blue ice"
+    },
+    {
+     "kind": "surroundings",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2094occ3",
+     "words": "At its center rested a plinth"
+    },
+    {
+     "kind": "function",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2162occ4",
+     "words": "holding a sphere of swirling, captured storm-light"
+    },
+    {
+     "kind": "appearance",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w8597",
+     "words": "atop the plinth"
+    },
+    {
+     "kind": "function",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2002",
+     "words": "shaping the fury into a pulsing, contained sphere of ordered light atop the plinth"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12202",
+     "text": "plinth",
+     "usage": "place"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w12202occ2",
+     "text": "plinth",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2181occ3",
+     "verdict": "no",
+     "words": "vast, circular dais"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4605occ4",
+     "verdict": "no",
+     "words": "etched with harmonic sigils"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2167occ3",
+     "verdict": "no",
+     "words": "pulsed faintly with inner light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4732",
+     "verdict": "yes",
+     "words": "flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2070occ2",
+     "verdict": "yes",
+     "words": "center rested a plinth"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2162occ4",
+     "verdict": "yes",
+     "words": "holding a sphere of swirling, captured storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w202occ4",
+     "verdict": "no",
+     "words": "raw, chaotic chroniton energy"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2803",
+     "verdict": "no",
+     "words": "pulsing, contained sphere of ordered light"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w8597",
+     "verdict": "yes",
+     "words": "atop the plinth"
+    }
+   ],
+   "subject": "plinth",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "function",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w11545",
+     "words": "Harmonize the Vortex"
+    },
+    {
+     "kind": "rule",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w6363",
+     "words": "Failure unravels the dais… and you"
+    },
+    {
+     "kind": "appearance",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w202occ4",
+     "words": "raw, chaotic chroniton energy"
+    },
+    {
+     "kind": "appearance",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w11110occ2",
+     "words": "jagged frequencies"
+    },
+    {
+     "kind": "appearance",
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w133occ5",
+     "words": "temporal static"
+    },
+    {
+     "kind": "appearance",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w3914occ3",
+     "words": "calm, humming orb"
+    },
+    {
+     "kind": "appearance",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2803",
+     "words": "pulsing, contained sphere of ordered light"
+    },
+    {
+     "kind": "function",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w10occ101",
+     "words": "The vortex bucked violently"
+    },
+    {
+     "kind": "rule",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w7097",
+     "words": "Pain seared through him as the vortex resisted"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12203",
+     "text": "Vortex",
+     "usage": "place"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w1942",
+     "text": "vortex",
+     "usage": "place"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w1942occ2",
+     "text": "vortex",
+     "usage": "place"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w1942occ3",
+     "text": "vortex",
+     "usage": "place"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w1942occ4",
+     "text": "vortex",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2181occ3",
+     "verdict": "no",
+     "words": "vast, circular dais"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4732",
+     "verdict": "no",
+     "words": "flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12202",
+     "verdict": "no",
+     "words": "plinth"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w8647",
+     "verdict": "yes",
+     "words": "sphere of swirling, captured storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w202occ4",
+     "verdict": "yes",
+     "words": "raw, chaotic chroniton energy"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w5954",
+     "verdict": "yes",
+     "words": "inner light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w11110occ2",
+     "verdict": "yes",
+     "words": "jagged frequencies"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w133occ5",
+     "verdict": "yes",
+     "words": "temporal static"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w3914occ3",
+     "verdict": "yes",
+     "words": "calm, humming orb"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12202",
+     "verdict": "no",
+     "words": "plinth of flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4716occ3",
+     "verdict": "yes",
+     "words": "storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w6856occ6",
+     "verdict": "yes",
+     "words": "swirling, captured storm-light"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2803",
+     "verdict": "yes",
+     "words": "pulsing, contained sphere of ordered light"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w663occ4",
+     "verdict": "no",
+     "words": "Silence fell abruptly, heavy and profound"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w4716occ4",
+     "verdict": "no",
+     "words": "storm’s roar"
+    }
+   ],
+   "subject": "vortex",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2766",
+     "text": "Nexus",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2766occ2",
+     "text": "Nexus",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w2181occ3",
+     "verdict": "no",
+     "words": "vast, circular dais"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12202",
+     "verdict": "no",
+     "words": "plinth of flawless blue ice"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w8647",
+     "verdict": "no",
+     "words": "sphere of swirling, captured storm-light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w5954",
+     "verdict": "no",
+     "words": "inner light"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w7942occ6",
+     "verdict": "no",
+     "words": "cloud plaza"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w12201",
+     "verdict": "no",
+     "words": "dais etched with harmonic sigils"
+    },
+    {
+     "line": 74,
+     "ref": "the_ragnarok/highland_giants#w10occ99",
+     "verdict": "no",
+     "words": "The First Speaker"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w2174",
+     "verdict": "no",
+     "words": "towering archway carved from glacial ice"
+    },
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w10915occ17",
+     "verdict": "no",
+     "words": "towards a towering archway"
+    }
+   ],
+   "subject": "nexus",
+   "types": [
+    "region"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "alias",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w10occ104",
+     "words": "The Heartpeak"
+    },
+    {
+     "kind": "surroundings",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "words": "icy floor of the Heartpeak cavern"
+    },
+    {
+     "kind": "spatial",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w326occ7",
+     "words": "before the Heartpeak spire"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w12213",
+     "text": "Heartpeak",
+     "usage": "place"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w12213occ2",
+     "text": "Heartpeak",
+     "usage": "place"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12213occ3",
+     "text": "Heartpeak",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ98",
+     "verdict": "no",
+     "words": "a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ97",
+     "verdict": "no",
+     "words": "a narrow causeway of pure, transparent ice"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ100",
+     "verdict": "no",
+     "words": "a colossal spike of dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    }
+   ],
+   "subject": "heartpeak",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ97",
+     "words": "a narrow causeway of pure, transparent ice"
+    },
+    {
+     "kind": "surroundings",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w5881",
+     "words": "spanning a fathomless chasm"
+    },
+    {
+     "kind": "surroundings",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w12215",
+     "words": "Far below, embedded like a splinter in the mountain’s core"
+    },
+    {
+     "kind": "surroundings",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7476",
+     "words": "apex of the Needle Spire"
+    },
+    {
+     "kind": "surroundings",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "words": "frozen air"
+    },
+    {
+     "kind": "surroundings",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "words": "icy floor of the Heartpeak cavern"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7153occ2",
+     "text": "narrow causeway",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7153occ2",
+     "verdict": "no",
+     "words": "narrow causeway"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w39",
+     "verdict": "no",
+     "words": "pure, transparent ice"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w5881",
+     "verdict": "no",
+     "words": "spanning a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w12215",
+     "verdict": "no",
+     "words": "Far below, embedded like a splinter in the mountain’s core"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w7476",
+     "verdict": "no",
+     "words": "apex of the Needle Spire"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "verdict": "no",
+     "words": "icy floor of the Heartpeak cavern"
+    }
+   ],
+   "subject": "narrow causeway",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w6790occ4",
+     "words": "Beyond the arch stretched a narrow causeway of pure, transparent ice spanning a fathomless chasm. Far below, embedded like a splinter in the mountain’s core, pulsed the apex of the Needle Spire"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w12214",
+     "text": "fathomless chasm",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ98",
+     "verdict": "no",
+     "words": "a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ97",
+     "verdict": "no",
+     "words": "a narrow causeway of pure, transparent ice"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w5881",
+     "verdict": "no",
+     "words": "spanning a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w12215",
+     "verdict": "no",
+     "words": "Far below"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4205",
+     "verdict": "no",
+     "words": "embedded like a splinter in the mountain’s core"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1698occ7",
+     "verdict": "no",
+     "words": "dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4205occ2",
+     "verdict": "no",
+     "words": "embedded in the icy floor of the Heartpeak cavern"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "verdict": "no",
+     "words": "cold metal"
+    }
+   ],
+   "subject": "fathomless chasm",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "alias",
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w20occ298",
+     "words": "the deep skein"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w494occ7",
+     "text": "deep skein",
+     "usage": "figurative"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ97",
+     "verdict": "no",
+     "words": "a narrow causeway of pure, transparent ice spanning a fathomless chasm"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w27occ100",
+     "verdict": "no",
+     "words": "a colossal spike of dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1698occ7",
+     "verdict": "no",
+     "words": "dark Annunaki metal"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w4205",
+     "verdict": "no",
+     "words": "embedded like a splinter in the mountain’s core"
+    },
+    {
+     "line": 78,
+     "ref": "the_ragnarok/highland_giants#w1921occ4",
+     "verdict": "no",
+     "words": "frozen air"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4205occ2",
+     "verdict": "no",
+     "words": "embedded in the icy floor of the Heartpeak cavern"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "verdict": "no",
+     "words": "cold metal"
+    }
+   ],
+   "subject": "deep skein",
+   "types": [
+    "region"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "text": "icy floor",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "icy floor",
+   "types": [
+    "material"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "words": "icy floor of the Heartpeak cavern"
+    },
+    {
+     "kind": "surroundings",
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "words": "cold metal"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w12213occ2",
+     "text": "Heartpeak cavern",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "verdict": "no",
+     "words": "icy floor"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w7476occ2",
+     "verdict": "no",
+     "words": "apex"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w2268occ5",
+     "verdict": "no",
+     "words": "cold metal"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4844occ2",
+     "verdict": "no",
+     "words": "shimmering strands of light"
+    }
+   ],
+   "subject": "heartpeak cavern",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w259occ4",
+     "text": "Akashic pathway",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "akashic pathway",
+   "types": [
+    "terrain"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w4896",
+     "text": "Grand spire",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w11965occ4",
+     "verdict": "no",
+     "words": "icy floor"
+    },
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w7476occ2",
+     "verdict": "no",
+     "words": "apex"
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w4676",
+     "verdict": "no",
+     "words": "foundational chroniton lattice"
+    },
+    {
+     "line": 82,
+     "ref": "the_ragnarok/highland_giants#w948",
+     "verdict": "no",
+     "words": "primary vrill collectors"
+    }
+   ],
+   "subject": "grand spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "words": "descending into infinite darkness"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12213occ3",
+     "text": "Heartpeak spire",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w20occ331",
+     "verdict": "yes",
+     "words": "the Heartpeak spire"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1252",
+     "verdict": "no",
+     "words": "newly forged lattice"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w326occ7",
+     "verdict": "no",
+     "words": "before the Heartpeak spire"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "verdict": "no",
+     "words": "obsidian stairwell"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "verdict": "no",
+     "words": "descending into infinite darkness"
+    }
+   ],
+   "subject": "heartpeak spire",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w2966",
+     "words": "descending into infinite darkness"
+    },
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1578occ2",
+     "words": "Behind them, the spire’s resonance faded like a closing door"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "text": "obsidian stairwell",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "verdict": "yes",
+     "words": "obsidian stairwell"
+    },
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1203occ2",
+     "verdict": "yes",
+     "words": "infinite darkness"
+    }
+   ],
+   "subject": "obsidian stairwell",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 80,
+     "ref": "the_ragnarok/highland_giants#w259occ3",
+     "text": "Akashic Records",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "akashic records",
+   "types": [
+    "region"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "surroundings",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w1203occ2",
+     "words": "infinite darkness"
+    },
+    {
+     "kind": "appearance",
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "words": "obsidian stairwell"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w12238",
+     "text": "stairwell",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "stairwell",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [
+    {
+     "kind": "appearance",
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w27occ96",
+     "words": "a towering archway carved from glacial ice"
+    }
+   ],
+   "occurrences": [
+    {
+     "line": 76,
+     "ref": "the_ragnarok/highland_giants#w11597",
+     "text": "archway",
+     "usage": "place"
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "archway",
+   "types": [
+    "structure"
+   ]
+  },
+  {
+   "facts": [],
+   "occurrences": [
+    {
+     "line": 86,
+     "ref": "the_ragnarok/highland_giants#w4603occ8",
+     "text": "obsidian",
+     "usage": null
+    }
+   ],
+   "pass2_verdicts": [],
+   "subject": "obsidian",
+   "types": [
+    "material"
+   ]
+  }
+ ],
+ "scene_id": "scene.codex_heartpeak",
+ "source": {
+  "path": "book_06_the_ragnarok/036_highland_giants.md",
+  "sha256": "b6a73f83204c0984f8b9ec0eff466477aef296d425cc01adafc4478033c8c634"
+ }
+}

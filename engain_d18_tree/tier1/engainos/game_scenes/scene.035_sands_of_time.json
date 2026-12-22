@@ -1,0 +1,330 @@
+{
+  "scene_id": "scene.035_sands_of_time",
+  "description": "book 6",
+  "entities": [
+    {
+      "id": "celly",
+      "name": "Celly",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kaelen",
+      "name": "Kaelen",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 59,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"My purpose?\"",
+        "line": 65
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 61,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"To *understand* it,\"",
+        "line": 68
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 63,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"How?\"",
+        "line": 71
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 83,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Not erased,\"",
+        "line": 93
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 95,
+      "actor": "Kaelen",
+      "action": "speak",
+      "data": {
+        "text": "\"A chroniton sinkhole,\"",
+        "line": 107
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "Kaelen",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely,\"",
+        "line": 109
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 97,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"For Mika,\"",
+        "line": 111
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 189,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 209
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 460,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your symbiosis grows,\"",
+        "line": 494
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 625,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not lost,\"",
+        "line": 669
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 724,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Commander?\"",
+        "line": 777
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 732,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt! By the stones... you're alive!\"",
+        "line": 788
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 753,
+      "actor": "Celly",
+      "action": "speak",
+      "data": {
+        "text": "\"A couple of others who were on the ship,\"",
+        "line": 815
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 759,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Mika,\"",
+        "line": 824
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 771,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Understood,\"",
+        "line": 840
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 856,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*\"",
+        "line": 935
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 890,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Show it,\"",
+        "line": 973
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "celly": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kaelen": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "celly": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "geralt": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "kaelen": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_035_sands_of_time",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "The cavern",
+        "the Queen\u2019s corrupted Spire"
+      ],
+      "boundaries": [
+        "elf against the ice wall."
+      ],
+      "hazards": [
+        ", humming with unstable energy.",
+        "pening invites collapse."
+      ],
+      "points_of_interest": [
+        "uster of fist-sized crystals \u2013 raw chroniton nodes, hum"
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "The cavern",
+      "the Queen\u2019s corrupted Spire"
+    ],
+    "boundaries": [
+      "elf against the ice wall."
+    ],
+    "hazards": [
+      ", humming with unstable energy.",
+      "pening invites collapse."
+    ],
+    "points_of_interest": [
+      "uster of fist-sized crystals \u2013 raw chroniton nodes, hum"
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

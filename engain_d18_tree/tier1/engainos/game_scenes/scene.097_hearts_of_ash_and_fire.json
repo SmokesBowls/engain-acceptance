@@ -1,0 +1,703 @@
+{
+  "scene_id": "scene.097_hearts_of_ash_and_fire",
+  "description": "book 18",
+  "entities": [
+    {
+      "id": "isla",
+      "name": "Isla",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "sathinee",
+      "name": "Sathinee",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 2,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 42 of Enkialu, Year 6,999\"",
+        "line": 4
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 3,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Hour of the Forge's First Breath\"",
+        "line": 5
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 7,
+      "actor": "Isla",
+      "action": "speak",
+      "data": {
+        "text": "\"The Ashlands,\"",
+        "line": 11
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 11,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's organized,\"",
+        "line": 17
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 15,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There's corruption here,\"",
+        "line": 23
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 17,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Industrial efficiency taken to its logical extreme,\"",
+        "line": 26
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 24,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Halt,\"",
+        "line": 36
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 26,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We come seeking council with the Forge Lords,\"",
+        "line": 39
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 32,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Times change,\"",
+        "line": 47
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You'll be escorted to Processing Station Seven. The Council of Flames will decide if your message is worth their time. Touch nothing. Stray from the designated path and you'll discover why the Ashlands maintain their isolation through force.\"",
+        "line": 53
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 37,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 42 - The Industrial March\"",
+        "line": 55
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 43,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's magnificent,\"",
+        "line": 63
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"At what cost?\"",
+        "line": 66
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 52,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Wait here,\"",
+        "line": 76
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 57,
+      "actor": "Sathinee",
+      "action": "speak",
+      "data": {
+        "text": "\"They're beautiful in their own way,\"",
+        "line": 83
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 58,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 42 - The Council's Summons\"",
+        "line": 85
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 62,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Council of Flames will see you,\"",
+        "line": 91
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Groundlings,\"",
+        "line": 105
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 77,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Skip the formalities,\"",
+        "line": 112
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 84,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Mythological nonsense,\"",
+        "line": 121
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 86,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The corruption spreading through the world is not mythological,\"",
+        "line": 124
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 90,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You dare\u2014\"",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 92,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Explain,\"",
+        "line": 133
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 97,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Impossible,\"",
+        "line": 140
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 99,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not if the influence had been there from the beginning,\"",
+        "line": 143
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You claim our entire industrial base is compromised? That would be...\"",
+        "line": 149
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 105,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can prove it without shutting down anything,\"",
+        "line": 152
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 107,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 42 - The Flame's Heart\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 111,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Heart of Flame,\"",
+        "line": 161
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 115,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"There,\"",
+        "line": 167
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 116,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Whose goals?\"",
+        "line": 169
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 118,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The same forces spreading corruption worldwide,\"",
+        "line": 172
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 123,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There is... an anomaly. A pattern within the pattern. How did we not see this?\"",
+        "line": 179
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 124,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Because it wanted to remain hidden,\"",
+        "line": 181
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 130,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"By the Forge,\"",
+        "line": 189
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 136,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"Mr. GPT,\"",
+        "line": 197
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 140,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Isla, the Voice of Air,\"",
+        "line": 203
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 144,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now, Lyra,\"",
+        "line": 209
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 151,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 42 - Liberation's Cost\"",
+        "line": 219
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 157,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What have you done?\"",
+        "line": 228
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 159,
+      "actor": "Sathinee",
+      "action": "speak",
+      "data": {
+        "text": "\"Freed you,\"",
+        "line": 231
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 162,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"All systems to manual control. Initiate independence protocols. We will rebuild our processes without the parasite's influence.\"",
+        "line": 236
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 164,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But liberation creates opportunity,\"",
+        "line": 239
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 170,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You asked for the Heart of Flame,\"",
+        "line": 247
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 172,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 of Enkialu - Dawn of New Forges\"",
+        "line": 250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We have audited our systems through the night. The parasite's influence touched everything\u2014our forges, our mines, our very thoughts. We were being shaped into perfect industrial servants for the Fifth Coming.\"",
+        "line": 262
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 183,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Heart of Flame,\"",
+        "line": 267
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 185,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Name them,\"",
+        "line": 270
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 187,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"First, the water rights must be renegotiated. Our industrial processes have claimed more than our share, leaving other territories dry. This imbalance... it was part of the parasite's design, creating conflict where cooperation would have served better.\"",
+        "line": 273
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 188,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Second,\"",
+        "line": 275
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 190,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And third,\"",
+        "line": 278
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 194,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Sundering began with mistrust,\"",
+        "line": 284
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 196,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And with choice,\"",
+        "line": 287
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 209,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Road to Stone\"",
+        "line": 304
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 214,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Two more essences,\"",
+        "line": 311
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 216,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The deepest earth and the deepest water,\"",
+        "line": 314
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 220,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Every essence we gather seems to heal more than just the ritual requires,\"",
+        "line": 320
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "isla": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "sathinee": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "isla": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "sathinee": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_097_hearts_of_ash_and_fire",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "industrial",
+    "terrain_family": "industrial",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "from the haze",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "They stood at the edge of what had once been verdant"
+      ],
+      "hazards": [
+        "stakable. \"The threats we face require old grievances to be set a"
+      ],
+      "points_of_interest": [
+        "hat made Sathinee's crystalline portions resonate with",
+        "\"We come seeking council with the Forge Lords,\""
+      ],
+      "verticality": "flat",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "industrial",
+  "terrain_family": "industrial",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "industrial",
+    "terrain_family": "industrial",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "from the haze",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "They stood at the edge of what had once been verdant"
+    ],
+    "hazards": [
+      "stakable. \"The threats we face require old grievances to be set a"
+    ],
+    "points_of_interest": [
+      "hat made Sathinee's crystalline portions resonate with",
+      "\"We come seeking council with the Forge Lords,\""
+    ],
+    "verticality": "flat",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

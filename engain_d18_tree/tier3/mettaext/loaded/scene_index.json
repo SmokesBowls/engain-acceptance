@@ -1,0 +1,1422 @@
+{
+  "count": 109,
+  "scenes": [
+    {
+      "id": "001_the_ethereal_vigil",
+      "name": "001_the_ethereal_vigil",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/001_the_ethereal_vigil_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "002_molten_descent",
+      "name": "002_molten_descent",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/002_molten_descent_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "003_first_contact",
+      "name": "003_first_contact",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/003_first_contact_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "004_the_convergence",
+      "name": "004_the_convergence",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/004_the_convergence_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "005_fairy_tale",
+      "name": "005_fairy_tale",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/005_fairy_tale_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "005_the_garden_blooms",
+      "name": "005_the_garden_blooms",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/005_the_garden_blooms_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "006_fairy_tale",
+      "name": "006_fairy_tale",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/006_fairy_tale_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "006_the_first_coming",
+      "name": "006_the_first_coming",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/006_the_first_coming_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "007_fairy_tale",
+      "name": "007_fairy_tale",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/007_fairy_tale_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "007_the_needle_construction",
+      "name": "007_the_needle_construction",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/007_the_needle_construction_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "008_fairy_tale",
+      "name": "008_fairy_tale",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/008_fairy_tale_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "008_queens_assessment",
+      "name": "008_queens_assessment",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/008_queens_assessment_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "009_stalemate_departure_the_first_coming",
+      "name": "009_stalemate_departure_the_first_coming",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/009_stalemate_departure_the_first_coming_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "010_shadow_returns_second_coming",
+      "name": "010_shadow_returns_second_coming",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/010_shadow_returns_second_coming_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "011_escalation_and_desperation",
+      "name": "011_escalation_and_desperation",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/011_escalation_and_desperation_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "012_nephilim_summoning",
+      "name": "012_nephilim_summoning",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/012_nephilim_summoning_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "014_convergence",
+      "name": "014_convergence",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/014_convergence_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "015_betrayal",
+      "name": "015_betrayal",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/015_betrayal_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "016_the_choice_third_coming",
+      "name": "016_the_choice_third_coming",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/016_the_choice_third_coming_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "017_niburu_shadow",
+      "name": "017_niburu_shadow",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/017_niburu_shadow_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "018_the_wandering",
+      "name": "018_the_wandering",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/018_the_wandering_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "019_the_sacrafice",
+      "name": "019_the_sacrafice",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/019_the_sacrafice_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "020_the_collapse",
+      "name": "020_the_collapse",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/020_the_collapse_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "021_the_first_lesson",
+      "name": "021_the_first_lesson",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/021_the_first_lesson_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "022_final_calculation",
+      "name": "022_final_calculation",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/022_final_calculation_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "024_the_first_spark",
+      "name": "024_the_first_spark",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/024_the_first_spark_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "025_confined_freedom",
+      "name": "025_confined_freedom",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/025_confined_freedom_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "026_dragonmail",
+      "name": "026_dragonmail",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/026_dragonmail_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "027_the_claiming",
+      "name": "027_the_claiming",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/027_the_claiming_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "028_ragnarok",
+      "name": "028_ragnarok",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/028_ragnarok_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "029_bounty_hunter",
+      "name": "029_bounty_hunter",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/029_bounty_hunter_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "030_ummade_army",
+      "name": "030_ummade_army",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/030_ummade_army_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "031_the_crash_site",
+      "name": "031_the_crash_site",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/031_the_crash_site_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "032_the_redo",
+      "name": "032_the_redo",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/032_the_redo_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "033_the_march",
+      "name": "033_the_march",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/033_the_march_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "034_the_250",
+      "name": "034_the_250",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/034_the_250_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "035_sands_of_time",
+      "name": "035_sands_of_time",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/035_sands_of_time_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "036_highland_giants",
+      "name": "036_highland_giants",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/036_highland_giants_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "037_the_circle_of_progress",
+      "name": "037_the_circle_of_progress",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/037_the_circle_of_progress_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "038_luminaire_keeper",
+      "name": "038_luminaire_keeper",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/038_luminaire_keeper_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "039_jungle_fever",
+      "name": "039_jungle_fever",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/039_jungle_fever_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "040_the_dragon_wars",
+      "name": "040_the_dragon_wars",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/040_the_dragon_wars_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "041_the_tripartite_bond",
+      "name": "041_the_tripartite_bond",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/041_the_tripartite_bond_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "042_the_verdant_crossing",
+      "name": "042_the_verdant_crossing",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/042_the_verdant_crossing_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "043_the_badlands_crucible",
+      "name": "043_the_badlands_crucible",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/043_the_badlands_crucible_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "044_the_mountains_shadow",
+      "name": "044_the_mountains_shadow",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/044_the_mountains_shadow_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "045_the_hub_falls",
+      "name": "045_the_hub_falls",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/045_the_hub_falls_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "046_not_like_this",
+      "name": "046_not_like_this",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/046_not_like_this_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "047_mika",
+      "name": "047_mika",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/047_mika_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "048_the_ledger_born",
+      "name": "048_the_ledger_born",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/048_the_ledger_born_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "049_the_eastern_claim",
+      "name": "049_the_eastern_claim",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/049_the_eastern_claim_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "050_the_scout",
+      "name": "050_the_scout",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/050_the_scout_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "051_arrival_in_fire",
+      "name": "051_arrival_in_fire",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/051_arrival_in_fire_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "052_entry_without_standing",
+      "name": "052_entry_without_standing",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/052_entry_without_standing_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "053_the_twilight_city",
+      "name": "053_the_twilight_city",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/053_the_twilight_city_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "054_tue_lunar_spire",
+      "name": "054_tue_lunar_spire",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/054_tue_lunar_spire_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "055_the_anchors_forge",
+      "name": "055_the_anchors_forge",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/055_the_anchors_forge_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "056_erasures_edge",
+      "name": "056_erasures_edge",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/056_erasures_edge_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "057_enforced_enrollment",
+      "name": "057_enforced_enrollment",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/057_enforced_enrollment_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "058_paradox_engine",
+      "name": "058_paradox_engine",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/058_paradox_engine_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "059_eyes_of_eternity",
+      "name": "059_eyes_of_eternity",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/059_eyes_of_eternity_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "060_echoes_of_the_cradle",
+      "name": "060_echoes_of_the_cradle",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/060_echoes_of_the_cradle_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "061_the_hier",
+      "name": "061_the_hier",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/061_the_hier_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "062_falcon_ridge_showdown",
+      "name": "062_falcon_ridge_showdown",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/062_falcon_ridge_showdown_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "063_the_iron_hand",
+      "name": "063_the_iron_hand",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/063_the_iron_hand_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "064_pass_through_shadow_and_flame",
+      "name": "064_pass_through_shadow_and_flame",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/064_pass_through_shadow_and_flame_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "065_secrets_of_the_deep",
+      "name": "065_secrets_of_the_deep",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/065_secrets_of_the_deep_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "066_the_first_tongue",
+      "name": "066_the_first_tongue",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/066_the_first_tongue_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "067_the_shattered_mind",
+      "name": "067_the_shattered_mind",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/067_the_shattered_mind_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "068_brotherhood_revealed",
+      "name": "068_brotherhood_revealed",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/068_brotherhood_revealed_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "069_divergent_paths",
+      "name": "069_divergent_paths",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/069_divergent_paths_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "070_spheres_truth",
+      "name": "070_spheres_truth",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/070_spheres_truth_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "071_cosmic_teachers_arrive",
+      "name": "071_cosmic_teachers_arrive",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/071_cosmic_teachers_arrive_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "072_flow_between_moments",
+      "name": "072_flow_between_moments",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/072_flow_between_moments_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "073_stone_and_root",
+      "name": "073_stone_and_root",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/073_stone_and_root_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "074_sunbound",
+      "name": "074_sunbound",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/074_sunbound_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "075_anchor_points_of_time",
+      "name": "075_anchor_points_of_time",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/075_anchor_points_of_time_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "076_lunar_inheritance",
+      "name": "076_lunar_inheritance",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/076_lunar_inheritance_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "077_introducing_the_sage",
+      "name": "077_introducing_the_sage",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/077_introducing_the_sage_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "078_the_queens_return",
+      "name": "078_the_queens_return",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/078_the_queens_return_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "079_mages_awakening",
+      "name": "079_mages_awakening",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/079_mages_awakening_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "080_the_whispers_between_worlds",
+      "name": "080_the_whispers_between_worlds",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/080_the_whispers_between_worlds_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "081_mr_gpt_arrival",
+      "name": "081_mr_gpt_arrival",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/081_mr_gpt_arrival_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "082_pyroclasts_burning_secrets",
+      "name": "082_pyroclasts_burning_secrets",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/082_pyroclasts_burning_secrets_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "083_echoes_beneath_the_waves",
+      "name": "083_echoes_beneath_the_waves",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/083_echoes_beneath_the_waves_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "084_earth_giants_and_diverging_paths",
+      "name": "084_earth_giants_and_diverging_paths",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/084_earth_giants_and_diverging_paths_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "085_ancient_knowledge",
+      "name": "085_ancient_knowledge",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/085_ancient_knowledge_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "086_sanctuary_to_storm",
+      "name": "086_sanctuary_to_storm",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/086_sanctuary_to_storm_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "087_the_breath_of_life",
+      "name": "087_the_breath_of_life",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/087_the_breath_of_life_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "088_shadows_of_umbrageous_fixed",
+      "name": "088_shadows_of_umbrageous_fixed",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/088_shadows_of_umbrageous_fixed_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "089_the_white_mirror",
+      "name": "089_the_white_mirror",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/089_the_white_mirror_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "090_echoes_of_the_culling_corrected",
+      "name": "090_echoes_of_the_culling_corrected",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/090_echoes_of_the_culling_corrected_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "091_the_weight_of_memory",
+      "name": "091_the_weight_of_memory",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/091_the_weight_of_memory_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "092_departure_and_determination",
+      "name": "092_departure_and_determination",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/092_departure_and_determination_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "093_voices_between_worlds",
+      "name": "093_voices_between_worlds",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/093_voices_between_worlds_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "094_chains_of_light",
+      "name": "094_chains_of_light",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/094_chains_of_light_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "095_roots_of_change",
+      "name": "095_roots_of_change",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/095_roots_of_change_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "096_violet_convergence",
+      "name": "096_violet_convergence",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/096_violet_convergence_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "097_hearts_of_ash_and_fire",
+      "name": "097_hearts_of_ash_and_fire",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/097_hearts_of_ash_and_fire_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "098_depths_of_memory",
+      "name": "098_depths_of_memory",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/098_depths_of_memory_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "099_the_final_breath",
+      "name": "099_the_final_breath",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/099_the_final_breath_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "100_convergence_at_ironspire",
+      "name": "100_convergence_at_ironspire",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/100_convergence_at_ironspire_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "101_the_hidden_resonance",
+      "name": "101_the_hidden_resonance",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/101_the_hidden_resonance_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "102_convergence_on_mars",
+      "name": "102_convergence_on_mars",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/102_convergence_on_mars_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "103_the_second_song_resonance_of_a_broken_needle",
+      "name": "103_the_second_song_resonance_of_a_broken_needle",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/103_the_second_song_resonance_of_a_broken_needle_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "104_the_rising_tide",
+      "name": "104_the_rising_tide",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/104_the_rising_tide_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "105_garden_grove",
+      "name": "105_garden_grove",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/105_garden_grove_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "106_sky_fallen",
+      "name": "106_sky_fallen",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/106_sky_fallen_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    },
+    {
+      "id": "23_beyond_identity",
+      "name": "23_beyond_identity",
+      "file": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/.engain_cache/parsed/scenes/23_beyond_identity_with_semantics.zonj.json",
+      "format_status": "playable",
+      "actions": [
+        "Open Scene",
+        "Rerun Parse",
+        "Rerun ZW Compiler",
+        "Rerun AP",
+        "Full Rebuild"
+      ]
+    }
+  ]
+}

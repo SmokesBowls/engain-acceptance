@@ -1,0 +1,617 @@
+--- a/tier1/engainos/authority/local_signed_transport.py
++++ b/tier1/engainos/authority/local_signed_transport.py
+@@ -34,6 +34,9 @@
+                  one-time grant bound to this client id.
+   observe  8080  the presentation observer: reports what Godot is presenting,
+                  as testimony.
++  load     8080  loads a scene into the runtime (POST /scene/load). Carries an
++                 actor_id and tier like build: the load is a mutation and the
++                 policy, never the request body, supplies its authority.
+ 
+ Each server provisions secrets only for the clients holding its roles, in its
+ own subdirectory (TRANSPORT_DIR/<server>/), so one policy serves both
+@@ -67,8 +70,8 @@
+ MAX_SKEW_S = 30
+ MAX_PENDING_NONCES = 100_000
+ MAX_SIGNED_BODY_BYTES = 16 * 1024 * 1024
+-KNOWN_ROUTES = frozenset({"build", "consume", "observe"})
+-ACTOR_ROUTES = frozenset({"build"})  # roles whose requests are recorded as authority evidence
++KNOWN_ROUTES = frozenset({"build", "consume", "observe", "load"})
++ACTOR_ROUTES = frozenset({"build", "load"})  # roles whose requests are recorded as authority evidence
+ 
+ _REPO_ROOT = Path(__file__).resolve().parents[3]
+ DEFAULT_POLICY_PATH = _REPO_ROOT / "tier1" / "engainos" / "authority" / "TRIXEL32D_LIVE_CLIENT_POLICY_V1.json"
+--- a/tier2/godotsim/http_handlers.py
++++ b/tier2/godotsim/http_handlers.py
+@@ -92,6 +92,7 @@
+ 
+     runtime: 'EngAInRuntime' = None  # Injected at server startup
+     presentation_intake = None  # PresentationObservationIntake when composed (flag on + observer policy)
++    scene_load_authorizer = None  # SceneLoadAuthorizer when the client policy names a loader; None refuses every load
+ 
+     def _send_json(self, status_code: int, data: Dict[str, Any]):
+         try:
+@@ -174,8 +175,15 @@
+     def do_POST(self):
+         if self.path == "/presentation/observation":
+             return self._handle_presentation_observation()
+-        content_length = int(self.headers.get("Content-Length", 0))
+-        body_raw = self.rfile.read(content_length)
++        scene_load_principal = None
++        if self.path == "/scene/load":
++            # D18: the signed request is verified before its body is parsed or anything runs.
++            scene_load_principal, body_raw = self._authenticate_scene_load()
++            if scene_load_principal is None:
++                return None
++        else:
++            content_length = int(self.headers.get("Content-Length", 0))
++            body_raw = self.rfile.read(content_length)
+         print(f"[HTTP POST] {self.path} ({len(body_raw)} bytes)")
+ 
+         try:
+@@ -191,7 +199,7 @@
+                 if self.path == "/command":
+                     return self._handle_command(body)
+                 elif self.path == "/scene/load":
+-                    return self._handle_scene_load(body)
++                    return self._handle_scene_load(body, scene_load_principal)
+                 elif self.path == "/vault/link":
+                     return self._handle_vault_link(body)
+                 elif self.path == "/world/sync":
+@@ -371,7 +379,27 @@
+ 
+         return self._send_json(200, result)
+ 
+-    def _handle_scene_load(self, body: Dict[str, Any]):
++    def _authenticate_scene_load(self):
++        """(LoadPrincipal, body bytes) for a signed request from a policy loader, else (None, b"") after refusing."""
++        from tier1.engainos.authority.local_signed_transport import (
++            HEADER_CLIENT, TransportAuthError, bounded_content_length,
++        )
++        from tier1.engainos.core.intent_shadow import record_intent as _record_intent
++        try:
++            body_raw = self.rfile.read(bounded_content_length(self.headers))
++            if self.scene_load_authorizer is None:
++                raise TransportAuthError(403, "scene load refused: no client policy assigns the 'load' route (deny-all)")
++            return self.scene_load_authorizer.authenticate(self.headers, body_raw), body_raw
++        except TransportAuthError as e:
++            _record_intent(issuer=f"unauthenticated:{self.headers.get(HEADER_CLIENT) or '-'}",
++                           command={"route": "/scene/load"}, reason_rejected=e.message, source="http")
++            self._send_json(e.status, {"type": "error", "error": "governance_rejected", "reason": e.message})
++            return None, b""
++
++    def _handle_scene_load(self, body: Dict[str, Any], principal=None):
++        if principal is None:  # only reachable by calling the handler without authentication
++            return self._send_json(403, {"type": "error", "error": "governance_rejected",
++                                         "reason": "scene load requires an authenticated loader"})
+         if not isinstance(body, dict):
+             return self._send_json(400, {"type": "error", "error": "body_not_object"})
+ 
+@@ -446,15 +474,23 @@
+         # Governance: identity required; REPLAY blocks scene load; FINALIZED requires Tier 3.
+         from .runtime_gateway import (
+             _extract_request_context, _get_global_context,
+-            _missing_identity_fields,
+         )
+         from tier1.engainos.core.intent_shadow import record_intent as _record_intent
+         from tier1.engainos.aproom.canon import can_edit as _can_edit
+ 
+-        _req_ctx, _tier, _issuer, _source = _extract_request_context(body)
++        from .scene_load_authorization import SELF_DECLARED_FIELDS
++
++        # Mode and source still come from the request; actor and tier only from the client policy.
++        _req_ctx, _, _, _source = _extract_request_context(body)
++        _issuer, _tier = principal.actor_id, principal.actor_authority_tier
+         _target_scene_id = target_scene_id
+ 
+-        _identity_error = _missing_identity_fields(body)
++        _declared = [k for k in SELF_DECLARED_FIELDS if k in body]
++        _identity_error = (
++            f"Request must not declare {', '.join(_declared)}: the client policy supplies the actor and tier"
++            if _declared else
++            ("Missing required field: reality_mode" if body.get("reality_mode") is None else None)
++        )
+         if _identity_error:
+             _record_intent(issuer=_issuer, command=body, reason_rejected=_identity_error,
+                            scene_id=_target_scene_id, source=_source)
+@@ -522,6 +558,8 @@
+             "action": "scene/load",
+             "scene_id": scene_id,
+             "status": "loaded",
++            "loaded_by": {"client_id": principal.client_id, "actor_id": principal.actor_id,
++                          "actor_authority_tier": principal.actor_authority_tier, "source": "client_policy"},
+         }
+         print(f"[TRACE_SCENE030][HTTP_RESPONSE] scene_id={scene_id} status=loaded runtime_active={getattr(self.runtime, '_active_scene_id', None)} snapshot_scene={(getattr(self.runtime, 'snapshot', {}) or {}).get('scene_id') if isinstance(getattr(self.runtime, 'snapshot', {}), dict) else None}")
+         return self._send_json(200, response_payload)
+--- a/tier2/godotsim/sim_runtime.py
++++ b/tier2/godotsim/sim_runtime.py
+@@ -100,6 +100,11 @@
+     RuntimeHTTPHandler.presentation_intake, _intake_reason = _compose_observation_intake()
+     print(f"  [Presentation] observation intake: {_intake_reason}")
+ 
++    # Scene loads (D18): signed by a client the policy assigns 'load'; otherwise every load is refused.
++    from .scene_load_authorization import compose as _compose_scene_load_authorizer
++    RuntimeHTTPHandler.scene_load_authorizer, _load_reason = _compose_scene_load_authorizer()
++    print(f"  [SceneLoad] authorization: {_load_reason}")
++
+     # EngAInRuntime already owns its simulation loop.
+     # Do not start a second drain/tick pump here.
+ 
+--- /dev/null
++++ b/tier2/godotsim/scene_load_authorization.py
+@@ -0,0 +1,71 @@
++"""Who may load a scene into the 8080 runtime (D18 repair for POST /scene/load).
++
++The request body used to declare its own actor_id and actor_authority_tier, and the
++runtime believed it. Now the request is signed with EngAIn's local signed transport
++(tier1/engainos/authority/local_signed_transport.py) and the server-owned client
++policy is the only source of the actor and tier: a client needs the `load` route.
++
++Fail-closed: no policy, an empty policy or a policy naming no loader means every
++scene load is refused. Secrets are minted at each start under
++TRANSPORT_DIR/8080-load/ (separate from the observer's 8080/ so composing one never
++rotates the other's keys).
++"""
++
++from __future__ import annotations
++
++from dataclasses import dataclass
++from pathlib import Path
++from typing import Mapping
++
++from tier1.engainos.authority.local_signed_transport import (
++    DEFAULT_POLICY_PATH,
++    DEFAULT_TRANSPORT_DIR,
++    ClientAssignment,
++    SignedRequestVerifier,
++    TransportAuthError,
++    compose_verifier,
++    load_client_policy,
++)
++
++SCENE_LOAD_PATH = "/scene/load"
++SERVER_NAME = "8080-load"
++SERVER_ROUTES = frozenset({"load"})
++# Identity the body may no longer declare: it comes from the policy.
++SELF_DECLARED_FIELDS = ("actor_id", "actor_authority_tier")
++
++
++@dataclass(frozen=True)
++class LoadPrincipal:
++    client_id: str
++    actor_id: str
++    actor_authority_tier: int
++
++
++class SceneLoadAuthorizer:
++    def __init__(self, verifier: SignedRequestVerifier, loaders: Mapping[str, ClientAssignment]) -> None:
++        if verifier is None or not loaders:
++            raise ValueError("scene-load authorization requires a verifier and at least one loader")
++        self._verifier = verifier
++        self._loaders = dict(loaders)
++
++    def authenticate(self, headers: Mapping[str, str], body: bytes) -> LoadPrincipal:
++        """Return the policy principal for a verified request, or raise TransportAuthError (401/403)."""
++        client_id = self._verifier.verify("POST", SCENE_LOAD_PATH, headers, body)
++        assignment = self._loaders.get(client_id)
++        if assignment is None or "load" not in assignment.routes:
++            raise TransportAuthError(403, f"client '{client_id}' is not assigned the 'load' route")
++        return LoadPrincipal(client_id, assignment.actor_id, assignment.actor_authority_tier)
++
++
++def compose(
++    *, policy_path: Path | None = None, transport_dir: Path | None = None,
++) -> tuple[SceneLoadAuthorizer | None, str]:
++    """Build the authorizer, or (None, reason) with no credentials written."""
++    try:
++        policy = load_client_policy(policy_path or DEFAULT_POLICY_PATH)
++    except (OSError, ValueError) as exc:
++        return None, f"client policy is invalid: {exc}"
++    if not any(a.routes & SERVER_ROUTES for a in policy.values()):
++        return None, "client policy assigns no scene loader (deny-all)"
++    verifier, loaders = compose_verifier(policy, SERVER_ROUTES, (transport_dir or DEFAULT_TRANSPORT_DIR) / SERVER_NAME)
++    return SceneLoadAuthorizer(verifier, loaders), "composed"
+--- /dev/null
++++ b/tier2/godotsim/scene_load_test_support.py
+@@ -0,0 +1,27 @@
++"""Test-only signed scene loader for runtime HTTP tests (D18).
++
++Installs a SceneLoadAuthorizer built from an in-memory policy on RuntimeHTTPHandler and
++returns a function that signs /scene/load bodies. Never reads or writes a policy file.
++"""
++
++from __future__ import annotations
++
++import secrets
++from typing import Callable
++
++from tier1.engainos.authority.local_signed_transport import (
++    ClientAssignment, SignedRequestVerifier, signed_headers,
++)
++from tier2.godotsim.scene_load_authorization import SCENE_LOAD_PATH, SceneLoadAuthorizer
++
++TEST_LOADER = "test-scene-loader"
++
++
++def install_test_loader(handler_cls, *, actor_authority_tier: int = 1,
++                        actor_id: str = "test.scene_loader") -> Callable[[bytes], dict[str, str]]:
++    secret = secrets.token_bytes(32)
++    handler_cls.scene_load_authorizer = SceneLoadAuthorizer(
++        SignedRequestVerifier({TEST_LOADER: secret}),
++        {TEST_LOADER: ClientAssignment(actor_id, actor_authority_tier, frozenset({"load"}))},
++    )
++    return lambda body: signed_headers(TEST_LOADER, secret, "POST", SCENE_LOAD_PATH, body)
+--- /dev/null
++++ b/tier2/godotsim/test_scene_load_authorization.py
+@@ -0,0 +1,196 @@
++"""D18: POST /scene/load is authorized by a signed client the server policy assigns 'load'.
++
++The actor and tier come only from that policy. Unsigned, forged, replayed, stale,
++unassigned and self-escalating requests are refused and leave the runtime unchanged.
++"""
++
++from __future__ import annotations
++
++import contextlib
++import io
++import json
++import os
++import secrets
++import tempfile
++import threading
++import time
++import unittest
++import urllib.error
++import urllib.request
++from http.server import ThreadingHTTPServer
++from pathlib import Path
++
++from tier1.engainos.aproom import canon
++from tier1.engainos.authority.local_signed_transport import (
++    DEFAULT_POLICY_PATH, ClientAssignment, SignedRequestVerifier, load_client_policy, signed_headers,
++)
++from tier2.godotsim import scene_load_authorization as sla
++from tier2.godotsim.http_handlers import RuntimeHTTPHandler
++from tier2.godotsim.runtime_core import EngAInRuntime
++
++LOADER, FINALIZER, OBSERVER = "acceptance-scene-loader", "acceptance-finalizer", "acceptance-observer"
++POLICY = {"contract": "engainos.local_client_policy.v1", "clients": {
++    LOADER: {"actor_id": "acceptance.test.scene_loader", "actor_authority_tier": 1, "routes": ["load"]},
++    FINALIZER: {"actor_id": "acceptance.test.finalizer", "actor_authority_tier": 3, "routes": ["load"]},
++    OBSERVER: {"routes": ["observe"]},
++}}
++SCENE_ID = "scene.901_d18_draft"
++FINAL_ID = "scene.902_d18_finalized"
++
++
++def _doc(scene_id: str = SCENE_ID, **extra) -> bytes:
++    return json.dumps({"scene_id": scene_id, "segments": [{"text": "The tide came in."}],
++                       "entities": [], "reality_mode": "DRAFT", "source_system": "test", **extra}).encode()
++
++
++class TestSceneLoadAuthorization(unittest.TestCase):
++    @classmethod
++    def setUpClass(cls):
++        cls.tmp = tempfile.TemporaryDirectory()
++        cls.policy_path = Path(cls.tmp.name) / "policy.json"
++        cls.policy_path.write_text(json.dumps(POLICY))
++        cls.secrets = {cid: secrets.token_bytes(32) for cid in POLICY["clients"]}
++        # The verifier knows the observer too, so the 403 (authenticated but not a loader) path is reachable.
++        cls.authorizer = sla.SceneLoadAuthorizer(SignedRequestVerifier(cls.secrets),
++                                                 load_client_policy(cls.policy_path))
++        with contextlib.redirect_stdout(io.StringIO()):
++            cls.runtime = EngAInRuntime()
++        RuntimeHTTPHandler.runtime = cls.runtime
++        cls.server = ThreadingHTTPServer(("127.0.0.1", 0), RuntimeHTTPHandler)
++        threading.Thread(target=cls.server.serve_forever, daemon=True).start()
++        cls.url = f"http://127.0.0.1:{cls.server.server_address[1]}/scene/load"
++
++    @classmethod
++    def tearDownClass(cls):
++        cls.server.shutdown()
++        cls.server.server_close()
++        RuntimeHTTPHandler.scene_load_authorizer = None
++        with contextlib.redirect_stdout(io.StringIO()):
++            cls.runtime.shutdown()
++        cls.tmp.cleanup()
++
++    def setUp(self):
++        RuntimeHTTPHandler.scene_load_authorizer = self.authorizer
++
++    def _post(self, body: bytes, headers: dict[str, str] | None = None) -> tuple[int, dict]:
++        req = urllib.request.Request(self.url, data=body, method="POST",
++                                     headers={"Content-Type": "application/json", **(headers or {})})
++        try:
++            with contextlib.redirect_stdout(io.StringIO()), urllib.request.urlopen(req, timeout=10) as r:
++                return r.status, json.loads(r.read())
++        except urllib.error.HTTPError as e:
++            return e.code, json.loads(e.read())
++
++    def _signed(self, client: str, body: bytes, **kw) -> dict[str, str]:
++        return signed_headers(client, self.secrets[client], "POST", sla.SCENE_LOAD_PATH, body, **kw)
++
++    def _state(self):
++        snap = self.runtime.snapshot
++        return (snap.get("scene_id"), json.dumps(snap.get("scene_activation"), sort_keys=True),
++                self.runtime.scene_load_seq, len(snap.get("entities") or {}))
++
++    def assertRefused(self, status: int, body: bytes, headers=None) -> dict:
++        before = self._state()
++        code, response = self._post(body, headers)
++        self.assertEqual(code, status, response)
++        self.assertEqual(response.get("error"), "governance_rejected")
++        self.assertEqual(self._state(), before, "a refused load must not change runtime state")
++        return response
++
++    # ── refused ──
++    def test_unsigned_is_refused(self):
++        self.assertRefused(401, _doc())
++
++    def test_wrong_secret_is_refused(self):
++        body = _doc()
++        forged = signed_headers(LOADER, secrets.token_bytes(32), "POST", sla.SCENE_LOAD_PATH, body)
++        self.assertRefused(401, body, forged)
++
++    def test_body_altered_after_signing_is_refused(self):
++        headers = self._signed(LOADER, _doc())
++        self.assertRefused(401, _doc(scene_id="scene.903_d18_swapped"), headers)
++
++    def test_stale_timestamp_is_refused(self):
++        body = _doc()
++        self.assertRefused(401, body, self._signed(LOADER, body, now=time.time() - 120))
++
++    def test_replayed_request_is_refused(self):
++        body = _doc()
++        headers = self._signed(LOADER, body)
++        self.assertEqual(self._post(body, headers)[0], 200)
++        self.assertIn("already used", self.assertRefused(401, body, headers)["reason"])
++
++    def test_authenticated_client_without_load_route_is_refused(self):
++        body = _doc()
++        self.assertRefused(403, body, self._signed(OBSERVER, body))
++
++    def test_no_composed_policy_refuses_everything(self):
++        RuntimeHTTPHandler.scene_load_authorizer = None
++        body = _doc()
++        self.assertIn("deny-all", self.assertRefused(403, body, self._signed(LOADER, body))["reason"])
++
++    def test_self_declared_tier_is_refused_not_believed(self):
++        body = _doc(actor_authority_tier=3)
++        self.assertRefused(400, body, self._signed(LOADER, body))
++
++    def test_self_declared_actor_is_refused(self):
++        body = _doc(actor_id="someone.else")
++        self.assertRefused(400, body, self._signed(LOADER, body))
++
++    def test_finalized_scene_needs_policy_tier_3(self):
++        canon.create_scene(FINAL_ID)
++        canon.imbue_scene(FINAL_ID)
++        canon.finalize_scene(FINAL_ID, violations_ok=True)
++        self.addCleanup(canon._global_canon.scenes.pop, FINAL_ID, None)
++        body = _doc(scene_id=FINAL_ID)
++        self.assertIn("FINALIZED", self.assertRefused(403, body, self._signed(LOADER, body))["reason"])
++        code, response = self._post(body, self._signed(FINALIZER, body))
++        self.assertEqual((code, response["loaded_by"]["actor_authority_tier"]), (200, 3), response)
++
++    # ── authorized ──
++    def test_policy_loader_loads_a_draft_scene_at_tier_1(self):
++        body = _doc()
++        before_seq = self.runtime.scene_load_seq
++        code, response = self._post(body, self._signed(LOADER, body))
++        self.assertEqual(code, 200, response)
++        self.assertEqual(response["loaded_by"], {"client_id": LOADER, "actor_id": "acceptance.test.scene_loader",
++                                                 "actor_authority_tier": 1, "source": "client_policy"})
++        self.assertEqual(self.runtime.snapshot["scene_id"], SCENE_ID)
++        self.assertEqual(self.runtime.scene_load_seq, before_seq + 1)
++
++
++class TestComposition(unittest.TestCase):
++    def test_production_policy_composes_no_loader(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            authorizer, reason = sla.compose(policy_path=DEFAULT_POLICY_PATH, transport_dir=Path(tmp))
++            self.assertIsNone(authorizer)
++            self.assertIn("deny-all", reason)
++            self.assertEqual(os.listdir(tmp), [], "a deny-all composition writes no credentials")
++
++    def test_missing_policy_is_deny_all(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            self.assertIsNone(sla.compose(policy_path=Path(tmp) / "absent.json", transport_dir=Path(tmp))[0])
++
++    def test_loader_keys_are_minted_owner_only_beside_not_over_the_observer(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            policy = Path(tmp) / "policy.json"
++            policy.write_text(json.dumps(POLICY))
++            authorizer, reason = sla.compose(policy_path=policy, transport_dir=Path(tmp) / "t")
++            self.assertEqual(reason, "composed")
++            key_dir = Path(tmp) / "t" / sla.SERVER_NAME
++            self.assertEqual(sorted(p.name for p in key_dir.iterdir()), [f"{FINALIZER}.key", f"{LOADER}.key"])
++            self.assertEqual(os.stat(key_dir / f"{LOADER}.key").st_mode & 0o777, 0o600)
++            self.assertFalse((Path(tmp) / "t" / "8080").exists(), "the observer's key directory is untouched")
++
++    def test_tier_0_and_actorless_loaders_are_rejected_by_the_policy(self):
++        with tempfile.TemporaryDirectory() as tmp:
++            for entry in ({"actor_id": "x", "actor_authority_tier": 0, "routes": ["load"]}, {"routes": ["load"]}):
++                policy = Path(tmp) / "p.json"
++                policy.write_text(json.dumps({"contract": POLICY["contract"], "clients": {"bad-loader": entry}}))
++                authorizer, reason = sla.compose(policy_path=policy, transport_dir=Path(tmp) / "t")
++                self.assertIsNone(authorizer)
++                self.assertIn("invalid", reason)
++
++
++if __name__ == "__main__":
++    unittest.main()
+--- a/tier2/godotsim/test_scene_load_handshake.py
++++ b/tier2/godotsim/test_scene_load_handshake.py
+@@ -25,12 +25,12 @@
+ 
+ from tier2.godotsim import sim_runtime
+ from tier2.godotsim.http_handlers import RuntimeHTTPHandler
++from tier2.godotsim.scene_load_test_support import install_test_loader
+ from tier2.godotsim.runtime_core import EngAInRuntime
+ 
+ SCENE_ID = "scene.900_handshake_test_scene001"
+ IDENTITY = {
+     "reality_mode": "LIVE",
+-    "actor_authority_tier": 3,
+     "issuer": "godot_semantic_runtime",
+     "source": "godot_semantic_runtime",
+ }
+@@ -60,6 +60,8 @@
+     def setUpClass(cls):
+         cls.runtime = EngAInRuntime()
+         RuntimeHTTPHandler.runtime = cls.runtime
++        # D18: scene loads are signed by a policy loader; the body no longer declares a tier.
++        cls.load_headers = staticmethod(install_test_loader(RuntimeHTTPHandler))
+         sim_runtime._install_live_edit_shims(RuntimeHTTPHandler, cls.runtime)
+         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), RuntimeHTTPHandler)
+         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+@@ -69,14 +71,17 @@
+     def tearDownClass(cls):
+         cls.server.shutdown()
+         cls.server.server_close()
++        RuntimeHTTPHandler.scene_load_authorizer = None
+ 
+     def setUp(self):
+         self.runtime.vault_scenes.clear()
+ 
+     def _call(self, method, path, body=None):
+         data = json.dumps(body).encode() if body is not None else None
+-        req = urllib.request.Request(self.base + path, data=data, method=method,
+-                                     headers={"Content-Type": "application/json"})
++        headers = {"Content-Type": "application/json"}
++        if path == "/scene/load" and data is not None:
++            headers.update(self.load_headers(data))
++        req = urllib.request.Request(self.base + path, data=data, method=method, headers=headers)
+         try:
+             with urllib.request.urlopen(req, timeout=30) as resp:
+                 return resp.status, json.loads(resp.read() or b"{}")
+--- a/tier2/godotsim/test_snapshot_peek.py
++++ b/tier2/godotsim/test_snapshot_peek.py
+@@ -14,6 +14,7 @@
+ 
+ from tier2.godotsim import sim_runtime
+ from tier2.godotsim.http_handlers import RuntimeHTTPHandler
++from tier2.godotsim.scene_load_test_support import install_test_loader
+ from tier2.godotsim.runtime_core import EngAInRuntime
+ 
+ SCENE_ID = "scene.905_snapshot_peek"
+@@ -24,7 +25,6 @@
+     "events": [{"type": "narration", "data": {"text": "Still water."}}],
+     "segments": [{"text": "Still water."}],
+     "reality_mode": "LIVE",
+-    "actor_authority_tier": 3,
+     "issuer": "godot_semantic_runtime",
+     "source": "godot_semantic_runtime",
+ }
+@@ -36,6 +36,8 @@
+     def setUpClass(cls):
+         cls.runtime = EngAInRuntime()
+         RuntimeHTTPHandler.runtime = cls.runtime
++        # D18: scene loads are signed by a policy loader; the body no longer declares a tier.
++        cls.load_headers = staticmethod(install_test_loader(RuntimeHTTPHandler))
+         sim_runtime._install_live_edit_shims(RuntimeHTTPHandler, cls.runtime)
+         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), RuntimeHTTPHandler)
+         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+@@ -45,11 +47,14 @@
+     def tearDownClass(cls):
+         cls.server.shutdown()
+         cls.server.server_close()
++        RuntimeHTTPHandler.scene_load_authorizer = None
+ 
+     def _call(self, method, path, body=None):
+         data = json.dumps(body).encode() if body is not None else None
+-        req = urllib.request.Request(self.base + path, data=data, method=method,
+-                                     headers={"Content-Type": "application/json"})
++        headers = {"Content-Type": "application/json"}
++        if path == "/scene/load" and data is not None:
++            headers.update(self.load_headers(data))
++        req = urllib.request.Request(self.base + path, data=data, method=method, headers=headers)
+         with urllib.request.urlopen(req, timeout=30) as resp:
+             return json.loads(resp.read() or b"{}")
+ 
+--- a/tier2/godotsim/test_presentation_observation.py
++++ b/tier2/godotsim/test_presentation_observation.py
+@@ -19,6 +19,7 @@
+ from tier2.godotsim import presentation_observation as po
+ from tier2.godotsim import sim_runtime
+ from tier2.godotsim.http_handlers import RuntimeHTTPHandler
++from tier2.godotsim.scene_load_test_support import install_test_loader
+ from tier2.godotsim.runtime_core import EngAInRuntime
+ 
+ OBSERVER, OTHER = "test-observer", "test-builder"
+@@ -29,7 +30,7 @@
+     "scene_id": SCENE_ID, "@id": SCENE_ID, "entities": [],
+     "events": [{"type": "narration", "data": {"text": "Observed."}}],
+     "segments": [{"text": "Observed."}],
+-    "reality_mode": "LIVE", "actor_authority_tier": 3,
++    "reality_mode": "LIVE",
+     "issuer": "godot_semantic_runtime", "source": "godot_semantic_runtime",
+ }
+ 
+@@ -39,6 +40,8 @@
+     def setUpClass(cls):
+         cls.runtime = EngAInRuntime()
+         RuntimeHTTPHandler.runtime = cls.runtime
++        # D18: scene loads are signed by a policy loader; the body no longer declares a tier.
++        cls.load_headers = staticmethod(install_test_loader(RuntimeHTTPHandler))
+         sim_runtime._install_live_edit_shims(RuntimeHTTPHandler, cls.runtime)
+         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), RuntimeHTTPHandler)
+         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+@@ -48,6 +51,7 @@
+     def tearDownClass(cls):
+         cls.server.shutdown()
+         cls.server.server_close()
++        RuntimeHTTPHandler.scene_load_authorizer = None
+         RuntimeHTTPHandler.presentation_intake = None
+ 
+     def setUp(self):
+@@ -64,6 +68,8 @@
+ 
+     # ── helpers ──
+     def _request(self, method, path, raw=None, headers=None):
++        if path == "/scene/load" and raw is not None:
++            headers = {**self.load_headers(raw), **(headers or {})}
+         req = urllib.request.Request(self.base + path, data=raw, method=method,
+                                      headers={"Content-Type": "application/json", **(headers or {})})
+         try:
+--- a/tier2/godotsim/test_snapshot_ownership.py
++++ b/tier2/godotsim/test_snapshot_ownership.py
+@@ -23,11 +23,11 @@
+ 
+ from tier2.godotsim import sim_runtime
+ from tier2.godotsim.http_handlers import RuntimeHTTPHandler
++from tier2.godotsim.scene_load_test_support import install_test_loader
+ from tier2.godotsim.runtime_core import EngAInRuntime
+ 
+ IDENTITY = {
+     "reality_mode": "LIVE",
+-    "actor_authority_tier": 3,
+     "issuer": "godot_semantic_runtime",
+     "source": "godot_semantic_runtime",
+ }
+@@ -77,6 +77,8 @@
+     def setUpClass(cls):
+         cls.runtime = EngAInRuntime()
+         RuntimeHTTPHandler.runtime = cls.runtime
++        # D18: scene loads are signed by a policy loader; the body no longer declares a tier.
++        cls.load_headers = staticmethod(install_test_loader(RuntimeHTTPHandler))
+         sim_runtime._install_live_edit_shims(RuntimeHTTPHandler, cls.runtime)
+         cls.server = ThreadingHTTPServer(("127.0.0.1", 0), RuntimeHTTPHandler)
+         threading.Thread(target=cls.server.serve_forever, daemon=True).start()
+@@ -86,11 +88,14 @@
+     def tearDownClass(cls):
+         cls.server.shutdown()
+         cls.server.server_close()
++        RuntimeHTTPHandler.scene_load_authorizer = None
+ 
+     def _call(self, method, path, body=None):
+         data = json.dumps(body).encode() if body is not None else None
+-        req = urllib.request.Request(self.base + path, data=data, method=method,
+-                                     headers={"Content-Type": "application/json"})
++        headers = {"Content-Type": "application/json"}
++        if path == "/scene/load" and data is not None:
++            headers.update(self.load_headers(data))
++        req = urllib.request.Request(self.base + path, data=data, method=method, headers=headers)
+         try:
+             with urllib.request.urlopen(req, timeout=30) as resp:
+                 return resp.status, json.loads(resp.read() or b"{}")

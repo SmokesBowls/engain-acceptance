@@ -1,0 +1,144 @@
+{
+  "scene_id": "scene.038_luminaire_keeper",
+  "description": "book 7",
+  "entities": [],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 231,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*The Cavern of Nammus - Atmospheric Entry*\"",
+        "line": 246
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 255,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*Resonant Chamber - Cavern One*\"",
+        "line": 273
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 280,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*Erosion Galleries - Cavern Two*\"",
+        "line": 301
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 301,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*Heart Chamber - Cavern Three*\"",
+        "line": 325
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 343,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*ASCEND OR ANCHOR.*\"",
+        "line": 371
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 456,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"*ASCEND OR ANCHOR.*\"",
+        "line": 493
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {}
+    },
+    "spatial": {
+      "entities": {}
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_038_luminaire_keeper",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [],
+      "hazards": [
+        "d instantly\u2014an attack vector slicing through his vulnerable rear.",
+        "ng to imminent threat."
+      ],
+      "points_of_interest": [
+        "sh didn\u2019t tear; it *crystallized*."
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [],
+    "hazards": [
+      "d instantly\u2014an attack vector slicing through his vulnerable rear.",
+      "ng to imminent threat."
+    ],
+    "points_of_interest": [
+      "sh didn\u2019t tear; it *crystallized*."
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

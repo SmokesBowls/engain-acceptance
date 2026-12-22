@@ -1,0 +1,8 @@
+{
+  "authority_url": "http://127.0.0.1:8775",
+  "client_id": "acceptance-ca793ca4-proposer",
+  "key_file": "/mnt/data-drive/engain_acceptance/authority/transport/acceptance-ca793ca4-proposer.key",
+  "installation_id": "ca793ca4-aaf5-5570-bd94-024f5b732438",
+  "project_id": "godot_semantic_acceptance",
+  "workspace_root": "/mnt/data-drive/engain_acceptance/semantic_copy"
+}

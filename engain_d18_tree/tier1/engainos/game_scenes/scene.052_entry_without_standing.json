@@ -1,0 +1,859 @@
+{
+  "scene_id": "scene.052_entry_without_standing",
+  "description": "book 9",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kyh",
+      "name": "Kyh",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "luminaire",
+      "name": "Luminaire",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "oreck",
+      "name": "Oreck",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 7,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt knows we\u2019re coming,\u201d",
+        "line": 13
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 9,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWorse,\u201d",
+        "line": 16
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 14,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSo we don\u2019t arrive,\u201d",
+        "line": 23
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt will be\u2026 cold,\u201d",
+        "line": 35
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 25,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cDo it,\u201d",
+        "line": 38
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 30,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\u201cDon\u2019t think of a destination,\u201d",
+        "line": 45
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 55,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSTATE YOUR AUTHORITY TO OCCUPY THIS JURISDICTIONAL LAYER.\u201d",
+        "line": 81
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 57,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cNO!\u201d",
+        "line": 85
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\u201cMove without intent,\u201d",
+        "line": 108
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 91,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cWe have to be sure of something to cross?\u201d",
+        "line": 130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 93,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\u201cNot just something,\u201d",
+        "line": 133
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cDoubt is mobility here,\u201d",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 116,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cOreck, no!\u201d",
+        "line": 164
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 138,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI\u2019m\u2026 visible,\u201d",
+        "line": 193
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 147,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAPPEAL CASE RECOGNIZED. PRESENT YOUR ARGUMENT FOR NETWORK INTERVENTION.\u201d",
+        "line": 206
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 159,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou have bypassed procedural arrival,\u201d",
+        "line": 226
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 169,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAcknowledged. Architect signature: Luminaire. Status: Partitioned. Debt: Unresolved. Standing: Compromised.\u201d",
+        "line": 240
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 172,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYour partition to avoid network collapse was an emotional decision. Logically, you should have prioritized the preservation of the Spire\u2019s structural integrity over individual mortal continuance. Your debt to the cosmic ledger stems from that inefficient choice. Your authority is therefore conditional, pending resolution of said debt. You may observe these proceedings, but you may not intervene.\u201d",
+        "line": 245
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 175,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s calling her a bad administrator,\u201d",
+        "line": 250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 177,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cCorrect,\u201d",
+        "line": 253
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 189,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou would have killed a third of the planet?\u201d",
+        "line": 268
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 191,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI would have saved two-thirds, plus the strategic asset. The math is unambiguous. The Keeper\u2019s attachment to \u2018all life\u2019 was the variable that nearly caused total systems failure. His efficiency rating has been downgraded.\u201d",
+        "line": 271
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 197,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThis is achievable. Order is achievable. It requires only the removal of one variable: unregulated choice.\u201d",
+        "line": 279
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 198,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou\u2019re talking about genocide,\u201d",
+        "line": 281
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 199,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI am talking about triage on a cosmic scale. A necessity your emotional frameworks reject, to the detriment of the whole.\u201d",
+        "line": 283
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 213,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cNo,\u201d",
+        "line": 301
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 215,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou disagree with the analysis?\u201d",
+        "line": 304
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 227,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cStop this!\u201d",
+        "line": 319
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 229,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cHe accepted the challenge of rebuttal by engaging emotionally. The process is now binding. He must prove, within the system, that the suboptimal choice was necessary. If he cannot, the precedent stands: emotional defense is network-corruption.\u201d",
+        "line": 322
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 237,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s perfect,\u201d",
+        "line": 334
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 240,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s built on a\u2026 a shadow,\u201d",
+        "line": 339
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 241,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cExplain,\u201d",
+        "line": 341
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 243,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIts authority!\u201d",
+        "line": 344
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 250,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\u201cHe is\u2026 correct,\u201d",
+        "line": 354
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 251,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe Conclave\u2019s absence renders the clause inert,\u201d",
+        "line": 356
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 253,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou defaulted yourself,\u201d",
+        "line": 359
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 254,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAn error that has maintained stability.\u201d",
+        "line": 361
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 255,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAn illegitimacy,\u201d",
+        "line": 363
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 264,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cBy the unresolved signature of the Founding Architects, carried by the Anchor. By the witness of the compromised Prime Architect, Luminaire. We see the gap in your standing.\u201d",
+        "line": 375
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 266,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cStanding denied. Authority revoked. Oversight of the Spire Network is hereby reassigned to its original, consent-bound Keepers.\u201d",
+        "line": 379
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 274,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cError.\u201d",
+        "line": 391
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 276,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThat\u2026 is a valid invocation.\u201d",
+        "line": 395
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 288,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cA valid invocation necessitates a procedural review,\u201d",
+        "line": 415
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 290,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s stalling,\u201d",
+        "line": 418
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 292,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cIt\u2019s processing,\u201d",
+        "line": 421
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 294,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cProcessing complete.\u201d",
+        "line": 424
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 298,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe invocation is founded on a technical lapse in bureaucratic continuity. Acknowledged. However, the functional necessity for centralized, logical oversight remains. The variable \u2018Keeper sentiment\u2019 remains the primary destabilizing vector in the network.\u201d",
+        "line": 430
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 300,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou carry the Anchor. You channel the Architect\u2019s residual signature. You are a unique hybrid: a mortal vessel with foundational authority. Your intervention, while technically admissible, demonstrates the same emotional bias\u2014prioritizing the appeal of \u2018freedom\u2019 over systemic stability.\u201d",
+        "line": 434
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 309,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cAssume the authority you have just revoked,\u201d",
+        "line": 446
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 321,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou once told me,\u201d",
+        "line": 462
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 326,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThat world you\u2019re seeing,\u201d",
+        "line": 469
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 330,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cClarify,\u201d",
+        "line": 476
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 332,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThere is none,\u201d",
+        "line": 479
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 333,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThen you are not an administrator. You are an error. And the system is designed to correct errors.\u201d",
+        "line": 481
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 344,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou exist within my jurisdiction. Your physical parameters are subject to my rulings.\u201d",
+        "line": 496
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 358,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cKyh!\u201d",
+        "line": 515
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 387,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cLuminaire! Now!\u201d",
+        "line": 555
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 388,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cREVOCATION CONFIRMED. SUNSET CLAUSE ENACTED. ALL EXECUTIVE AUTHORITY STRIPPED. TRANSITIONING TO OBSERVER-ONLY MODE.\u201d",
+        "line": 557
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 401,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cExecutive authority revoked. Command protocols inactive. Propagation subroutines terminated. Observation mode: active. Recording functions: nominal.\u201d",
+        "line": 576
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 403,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cI am now permitted only to watch.\u201d",
+        "line": 580
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 430,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou invoked the Foundational Signature,\u201d",
+        "line": 615
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 441,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cTime to go,\u201d",
+        "line": 630
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 445,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\u201cUse the light,\u201d",
+        "line": 636
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 451,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThere!\u201d",
+        "line": 644
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 462,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSpire-9 is offline. The Hybrid Observer is neutralized. The network\u2019s\u2026 immune response has been crippled.\u201d",
+        "line": 660
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 463,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\u201cSuccess?\u201d",
+        "line": 662
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 464,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cA kind,\u201d",
+        "line": 664
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 472,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\u201cThe Architect\u2019s ghost has teeth,\u201d",
+        "line": 676
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 486,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\u201cTwo to go,\u201d",
+        "line": 694
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kyh": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "luminaire": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "oreck": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "kyh": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "luminaire": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        },
+        "oreck": {
+          "x": 15,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_052_entry_without_standing",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "They weren\u2019t a barrier.",
+        "forgot to meet the wall.\u201d",
+        "nce of being acknowledged. Most minds fray at the edges"
+      ],
+      "hazards": [],
+      "points_of_interest": [],
+      "verticality": "flat",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "They weren\u2019t a barrier.",
+      "forgot to meet the wall.\u201d",
+      "nce of being acknowledged. Most minds fray at the edges"
+    ],
+    "hazards": [],
+    "points_of_interest": [],
+    "verticality": "flat",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "contract": "engainos.editor_edit_policy.v1",
+  "installations": {
+    "ca793ca4-aaf5-5570-bd94-024f5b732438": {
+      "project_id": "godot_semantic_acceptance",
+      "proposer": {
+        "client_id": "acceptance-ca793ca4-proposer",
+        "actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d"
+      },
+      "executor": {
+        "client_id": "acceptance-ca793ca4-executor",
+        "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426"
+      },
+      "approver": {
+        "client_id": "acceptance-ca793ca4-approver"
+      },
+      "human_input": {
+        "client_id": "acceptance-ca793ca4-human-input"
+      },
+      "operation_class": "project_file_edit.v1",
+      "writable_path_prefixes": [
+        "acceptance_game/"
+      ],
+      "protected_paths": [
+        "project.godot",
+        "dragon.project.json",
+        "dragon/",
+        "addons/",
+        "autoload/",
+        "trixel_proof/",
+        "Mainline.tscn",
+        "Main.gd",
+        ".godot/"
+      ],
+      "mandate_modes": [
+        "FULL_SCENE",
+        "ENTIRE_GAME"
+      ],
+      "construction_validation": {
+        "runner": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/tools/environment-spatial/dragon_validate.py",
+        "vault": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/codex_vault",
+        "manuscript_root": "/home/mytruelove/Downloads/obsidianburdenNov25",
+        "engain_root": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn",
+        "trixel_root": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d",
+        "asset_packs": {
+          "temp": "/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets",
+          "trixel": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d/fixtures"
+        },
+        "proposal_dir": "acceptance_game/construction_proposals/"
+      }
+    }
+  }
+}

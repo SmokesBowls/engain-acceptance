@@ -1,0 +1,429 @@
+{
+  "scene_id": "scene.006_the_first_coming",
+  "description": "book 2",
+  "entities": [
+    {
+      "id": "ishara",
+      "name": "Ishara",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "pazuzu",
+      "name": "Pazuzu",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 6,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Analysis,\"",
+        "line": 11
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 9,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Primary Dominion designation confirmed,\"",
+        "line": 16
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 18,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Indigenous capability assessment,\"",
+        "line": 28
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 28,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Threat level?\"",
+        "line": 40
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 30,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Minimal. The stone-entities possess significant physical strength and apparent vrill-conductivity, but lack coordinated military structure. The luminescent forms show sophisticated consciousness-crafting abilities but minimal defensive applications. Neither species demonstrates awareness of our presence. Recommended containment protocols: standard biological management with optional selective harvesting for vrill-extraction purposes.\"",
+        "line": 43
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 34,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Deployment authorization,\"",
+        "line": 49
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Acknowledged. Dispatching Overseer Council for ground coordination. Initiating manufacturing protocol authorization. Preparing Igigi transport vessels and Reptilian genesis facilities.\"",
+        "line": 52
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 39,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Standard protocol: monitor, assess, contain if interference occurs. Harvest if vrill-extraction becomes necessary. Eliminate only if direct threat to construction objectives is confirmed.\"",
+        "line": 57
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 40,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Efficient,\"",
+        "line": 59
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 62,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Foundation assessment,\"",
+        "line": 90
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 66,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Bedrock stable to depth of four hundred meters. Vrill-flow optimal for energy extraction. Geological composition compatible with Reptilian genesis requirements. No indigenous presence within fifty kilometers. Atmospheric composition within acceptable parameters for extended Igigi habitation.\"",
+        "line": 96
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Commence Phase One construction,\"",
+        "line": 98
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 85,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Status report to Citadel command,\"",
+        "line": 125
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 112,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Calculations will not change our trajectory,\"",
+        "line": 162
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 114,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"Calculations are all we have,\"",
+        "line": 165
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 125,
+      "actor": "Ishara",
+      "action": "speak",
+      "data": {
+        "text": "\"I can see it,\"",
+        "line": 180
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 133,
+      "actor": "Ishara",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you think they'll fight?\"",
+        "line": 191
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 134,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The mathematics suggest they lack the capability,\"",
+        "line": 193
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 166,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Cognitive assessment,\"",
+        "line": 239
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 173,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Command structure integration,\"",
+        "line": 248
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 182,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Deploy first generation to security positions,\"",
+        "line": 261
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 210,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"She's beautiful,\"",
+        "line": 300
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 211,
+      "actor": "Ishara",
+      "action": "speak",
+      "data": {
+        "text": "\"Naming feels like hope,\"",
+        "line": 302
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 212,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Hope is all we have.\"",
+        "line": 304
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 218,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They're preparing work assignments,\"",
+        "line": 313
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 220,
+      "actor": "Ishara",
+      "action": "speak",
+      "data": {
+        "text": "\"What will they have us build?\"",
+        "line": 316
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 221,
+      "actor": "Pazuzu",
+      "action": "speak",
+      "data": {
+        "text": "\"Something that will break this world,\"",
+        "line": 318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 228,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Will they fight?\"",
+        "line": 327
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 229,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Mathematics suggests they will resist. Whether that resistance proves sufficient...\"",
+        "line": 329
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "ishara": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "pazuzu": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "ishara": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "pazuzu": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_006_the_first_coming",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "1  Crimson Citadel",
+        "for the Crimson Citadel"
+      ],
+      "boundaries": [
+        "\"Acknowledged. Dispatching Overseer Council"
+      ],
+      "hazards": [
+        "\"Threat level?\""
+      ],
+      "points_of_interest": [
+        "resonating through crystalline decks that had witnesse",
+        "ispatching Overseer Council for ground coordination. In"
+      ],
+      "verticality": "flat",
+      "navigation_style": "open",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "1  Crimson Citadel",
+      "for the Crimson Citadel"
+    ],
+    "boundaries": [
+      "\"Acknowledged. Dispatching Overseer Council"
+    ],
+    "hazards": [
+      "\"Threat level?\""
+    ],
+    "points_of_interest": [
+      "resonating through crystalline decks that had witnesse",
+      "ispatching Overseer Council for ground coordination. In"
+    ],
+    "verticality": "flat",
+    "navigation_style": "open",
+    "encounter_density": "low"
+  }
+}

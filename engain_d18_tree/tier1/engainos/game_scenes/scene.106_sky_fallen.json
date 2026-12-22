@@ -1,0 +1,1752 @@
+{
+  "scene_id": "scene.106_sky_fallen",
+  "description": "book 20",
+  "entities": [
+    {
+      "id": "darian",
+      "name": "Darian",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "elara",
+      "name": "Elara",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "enki",
+      "name": "Enki",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "nin",
+      "name": "Nin",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 20,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "renn",
+      "name": "Renn",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 25,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "sera",
+      "name": "Sera",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 30,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "teryn",
+      "name": "Teryn",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 35,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "theran",
+      "name": "Theran",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 40,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "vairis",
+      "name": "Vairis",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 45,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "vine",
+      "name": "Vine",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 50,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 25,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The sun is up,\"",
+        "line": 37
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 32,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Will it get better?\"",
+        "line": 47
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 44,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We're bringing in about two\u2011thirds of the usual yield,\"",
+        "line": 67
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "Teryn",
+      "action": "speak",
+      "data": {
+        "text": "\"We have stores,\"",
+        "line": 69
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 46,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"For now. If this continues into the planting season...\"",
+        "line": 71
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 50,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We wait,\"",
+        "line": 77
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"You're watching the Ma'at,\"",
+        "line": 104
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 68,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am watching the light.\"",
+        "line": 106
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Are they moving now?\"",
+        "line": 109
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 78,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Keeper is holding,\"",
+        "line": 120
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 79,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Keeper is holding,\"",
+        "line": 122
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 91,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"The pulse is steady,\"",
+        "line": 141
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 92,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Reinforcing it against what?\"",
+        "line": 143
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The scouts haven't seen anything,\"",
+        "line": 150
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 97,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The swamp giants don't need to move. Whatever is happening, they knew it was coming. They've been waiting for it.\"",
+        "line": 152
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 100,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"They knew,\"",
+        "line": 157
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "Teryn",
+      "action": "speak",
+      "data": {
+        "text": "\"This is not temporary,\"",
+        "line": 167
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 119,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"It's been four days,\"",
+        "line": 186
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 120,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It has.\"",
+        "line": 188
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 121,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The sun is still there. The scouts saw it yesterday, above the clouds. But the light doesn't reach us.\"",
+        "line": 190
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 125,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Do you know what it is?\"",
+        "line": 196
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 128,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The old songs speak of times when the light failed. When the sky darkened and the cold came early and the world waited for something to pass. The swamp giants remember those times. They built the Ma'at to watch for them.\"",
+        "line": 201
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 129,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"To watch for what?\"",
+        "line": 203
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 146,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"The pulse is steady,\"",
+        "line": 229
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 147,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What?\"",
+        "line": 231
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 148,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's not just holding. It's waiting. Like it's been waiting for something to happen.\"",
+        "line": 233
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 157,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\"The giants know,\"",
+        "line": 245
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 168,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What is that?\"",
+        "line": 263
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 207,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"What was that?\"",
+        "line": 320
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 230,
+      "actor": "Darian",
+      "action": "speak",
+      "data": {
+        "text": "\"The cliff giants are out there,\"",
+        "line": 355
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 231,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"They'll keep their distance,\"",
+        "line": 357
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 232,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Are they?\"",
+        "line": 359
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 252,
+      "actor": "Elara",
+      "action": "speak",
+      "data": {
+        "text": "\"What is it?\"",
+        "line": 388
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 257,
+      "actor": "Darian",
+      "action": "speak",
+      "data": {
+        "text": "\"The cliff giants,\"",
+        "line": 395
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 266,
+      "actor": "Theran",
+      "action": "speak",
+      "data": {
+        "text": "\"We should go,\"",
+        "line": 408
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 267,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"The crash is in the marsh,\"",
+        "line": 410
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 268,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It belongs to whatever fell out of the sky.\"",
+        "line": 412
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 274,
+      "actor": "Elara",
+      "action": "speak",
+      "data": {
+        "text": "\"There's something else,\"",
+        "line": 420
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 280,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Go,\"",
+        "line": 429
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 295,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I see something! Off the main channel\u2014\"",
+        "line": 453
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 296,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"Keep moving!\"",
+        "line": 455
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 297,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There's something in the reeds\u2014\"",
+        "line": 457
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 301,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Elara, come on!\"",
+        "line": 463
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 313,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Elara!\"",
+        "line": 480
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 318,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She's\u2014\"",
+        "line": 487
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 319,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"She's gone. And if we stay, we'll be gone too.\"",
+        "line": 489
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 331,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"She was right behind me,\"",
+        "line": 508
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 332,
+      "actor": "Teryn",
+      "action": "speak",
+      "data": {
+        "text": "\"Something took her,\"",
+        "line": 510
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 333,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I saw a ripple. A movement. It was fast. Too fast.\"",
+        "line": 512
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 334,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The cliff giants saw it too. They warned you.\"",
+        "line": 514
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 341,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"She's not dead,\"",
+        "line": 524
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 344,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The pulse carried her. Faint, but there. East. Beyond the boundary.\"",
+        "line": 529
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 357,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The cliff giants were watching something in the deep marsh,\"",
+        "line": 546
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 371,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"And if we find something else?\"",
+        "line": 563
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 384,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"\u1eca na-am\u1ee5 anya.\"",
+        "line": 583
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 399,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"What?\"",
+        "line": 602
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 407,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"I'm sorry, I don't understand. The crash,\"",
+        "line": 613
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 411,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Any\u1ecb dara. Eluigwe gbawara, any\u1ecb daa. Any\u1ecb ebugh\u1ecb n'obi \u1ecbb\u1ecba ebe a. Any\u1ecb ebugh\u1ecb n'obi \u1ecbdaba n'ime mmiri ha.\"",
+        "line": 619
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 419,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Any\u1ecb b\u1ee5 igigi, mana \u1ecd nagh\u1ecb agh\u1ecdta any\u1ecb. \u1ecc gagh\u1ecb ama any\u1ecb,\"",
+        "line": 630
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 422,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Friends?\"",
+        "line": 635
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 424,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"My people will come,\"",
+        "line": 638
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 429,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Nephoretti. We live at the needle. The pulse\u2014you must have felt it,\"",
+        "line": 645
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 436,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We're not the only ones,\"",
+        "line": 655
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 454,
+      "actor": "Elara",
+      "action": "speak",
+      "data": {
+        "text": "\"Renn,\"",
+        "line": 683
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 461,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"They're like us,\"",
+        "line": 693
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 464,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"We will take you,\"",
+        "line": 698
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 473,
+      "actor": "Renn",
+      "action": "speak",
+      "data": {
+        "text": "\"You're not alone,\"",
+        "line": 710
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 478,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Ee, \u1ecd b\u1ee5 ezigbo \u1ee5l\u1ecd elu efu,\"",
+        "line": 718
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 482,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"They seem to know it,\"",
+        "line": 724
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 506,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Close the gate,\"",
+        "line": 761
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 538,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They know the needle. They have felt something like it before.\"",
+        "line": 808
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 541,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Are they dangerous?\"",
+        "line": 813
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 544,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The old songs speak of beings who built worlds with their minds. Who shaped reality with thought and pattern. They were not giants. They were not Nephoretti. They were something else, something that came before.\"",
+        "line": 818
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 553,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They stay. Not near the needle\u2014not yet. The old workshops in the outer complex, the ones facing west. They'll have space, shelter, food. And they'll be watched.\"",
+        "line": 833
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 556,
+      "actor": "Vine",
+      "action": "speak",
+      "data": {
+        "text": "\"The grove will watch,\"",
+        "line": 838
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 559,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"They were prisoners,\"",
+        "line": 843
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 560,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Escaped to where?\"",
+        "line": 845
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 564,
+      "actor": "it",
+      "action": "speak",
+      "data": {
+        "text": "\"This is not escape,\"",
+        "line": 851
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 568,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Take them to the workshops,\"",
+        "line": 857
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 584,
+      "actor": "Enki",
+      "action": "speak",
+      "data": {
+        "text": "\"You have been kind to us,\"",
+        "line": 882
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 585,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"You fell from the sky,\"",
+        "line": 884
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 588,
+      "actor": "Enki",
+      "action": "speak",
+      "data": {
+        "text": "\"You think we escaped,\"",
+        "line": 889
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 591,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We were cargo.\"",
+        "line": 894
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 593,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Test what?\"",
+        "line": 897
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 596,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The sky is wrong. You know this. The light is thin. The cold comes early. Something is pressing against your world.\"",
+        "line": 902
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 610,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Many times. Many worlds.\"",
+        "line": 920
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 622,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"So you were just data,\"",
+        "line": 934
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 623,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"To see if the signal returned.\"",
+        "line": 936
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 628,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Why are you telling me this?\"",
+        "line": 943
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 632,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Because your world is not like the others,\"",
+        "line": 949
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 633,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"Ours woke,\"",
+        "line": 951
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 634,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes.\"",
+        "line": 953
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 639,
+      "actor": "Enki",
+      "action": "speak",
+      "data": {
+        "text": "\"Master Pazu always told the story of the fragmented soul\u2014the one who broke other worlds trying to save his. Once the keeper is online, travel is safe. Two\u2011way communication is stable. It's able to receive or reject. If there is no keeper, then the Temporal frequency can get sucked through. The fragmented soul forced a tower open with his signature zaryonic key to a location where the keeper was offline. His people mostly were saved in the first connection. But the second time the world was lost to a black hole that found its way.\"",
+        "line": 960
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 642,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Keeper is not dangerous,\"",
+        "line": 965
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 645,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We do not think your Keeper is the danger. But the fact that it woke\u2014that is the danger, as there is no sign of an alpha keeper to signal them into active mode. Something woke it. Something wants it active. And we do not know what that something is. But if the spire is on, then any other tower is a one\u2011way portal to wherever the keeper dwells.\"",
+        "line": 970
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 647,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It is unclear if they know about the tower. Their ships are not entirely built to survive the atmosphere of this planet. By all calculations, our vessel should not have burned up the way it did. But the energy this needle gives is not entirely compatible with the aerial technology they possess. If they follow traditions, as we speak, elsewhere on this planet our brothers and sisters are being called to the surface to erect the very signatures to make it capable to land here. And that would mean your world is being prepared.\"",
+        "line": 974
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 648,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Prepared for what?\"",
+        "line": 976
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 657,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"We will not be broken,\"",
+        "line": 988
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 662,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Your Keeper holds,\"",
+        "line": 995
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 670,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"It is active,\"",
+        "line": 1009
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 671,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"You have seen one before,\"",
+        "line": 1011
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 672,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We have seen the shells. The dormant towers on a hundred worlds. They are dead. Cold. Empty.\"",
+        "line": 1013
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 676,
+      "actor": "Enki",
+      "action": "speak",
+      "data": {
+        "text": "\"May I?\"",
+        "line": 1019
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 690,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"It knows us,\"",
+        "line": 1039
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 695,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There were two forces in the beginning. Two energies that built the worlds. One made the towers. They created a harmony in the chaos. And one made the beings created from its source essence. Yet fundamentally these energies oppose each other, and the creators\u2014they were enemies, not entirely partners, or something in between\u2014the old songs do not agree. But they were both there. And then they are both gone.\"",
+        "line": 1047
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 697,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Your people were made from the enemy energy. The energy that opposed the towers. That is why you can sing to the Keeper, can shape stone, can live in this world the way you do. You are not from the towers. You are from the other.\"",
+        "line": 1051
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 700,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We are not from the towers.\"",
+        "line": 1056
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 703,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But we cannot touch them the way you can. You sing. You harmonize. You belong to the world. We\u2014\"",
+        "line": 1061
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 707,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You said the towers and the beings who tended them were made from two energies. Enemies. But here\u2014\"",
+        "line": 1067
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 711,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes. It knows us. But we do not know it. We know the technology. We know the patterns. But this Keeper\u2014\"",
+        "line": 1073
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 713,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Something that woke it?\"",
+        "line": 1076
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 721,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Your world is an anomaly,\"",
+        "line": 1087
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 723,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We do not know what is happening here. But we know it is not natural. And we know that the Annunaki would not have sent the darkness unless they were afraid of what they found.\"",
+        "line": 1091
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 726,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"What are they afraid of?\"",
+        "line": 1096
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 728,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"They are afraid of what wakes,\"",
+        "line": 1100
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 735,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\"The Annunaki,\"",
+        "line": 1113
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 742,
+      "actor": "Vairis",
+      "action": "speak",
+      "data": {
+        "text": "\"Ready for what?\"",
+        "line": 1122
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 743,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"For taking. For use. For the same thing that happened to our world, and a hundred others.\"",
+        "line": 1124
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 747,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"They will find a world that has held for a hundred years,\"",
+        "line": 1130
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 752,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes,\"",
+        "line": 1137
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 755,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"You know how to live in the dark,\"",
+        "line": 1142
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 761,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"Then teach us,\"",
+        "line": 1150
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 765,
+      "actor": "Enki",
+      "action": "speak",
+      "data": {
+        "text": "\"We will,\"",
+        "line": 1156
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 773,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Stay,\"",
+        "line": 1167
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 791,
+      "actor": "Nin",
+      "action": "speak",
+      "data": {
+        "text": "\"The fields will fail in seven years,\"",
+        "line": 1194
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 797,
+      "actor": "Sera",
+      "action": "speak",
+      "data": {
+        "text": "\"Seven years,\"",
+        "line": 1202
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 804,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You mean it will feed us.\"",
+        "line": 1211
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 822,
+      "actor": "Vine",
+      "action": "speak",
+      "data": {
+        "text": "\"They are not like us,\"",
+        "line": 1236
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 823,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 1238
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 824,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They touch the world differently. They do not sing to it. They do not feel it. They calculate it.\"",
+        "line": 1240
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 829,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It frightens me because they are right. The fields will fail. The channels will silt. The cold will deepen. We have been holding for a hundred years, but we have not been planning. We have been surviving. They are teaching us to do more than survive.\"",
+        "line": 1248
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 830,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Is that bad?\"",
+        "line": 1250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 832,
+      "actor": "it",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 1254
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 840,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Keeper feels different,\"",
+        "line": 1268
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 846,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Keeper?\"",
+        "line": 1276
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 847,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Perhaps.\"",
+        "line": 1278
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 853,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We do not know. But we can feel it, the same way you can feel it. The tower is waiting. Not for us. Not for the giants. For something that has not arrived yet.\"",
+        "line": 1287
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 854,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Something that woke it?\"",
+        "line": 1289
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 855,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Something that is still coming.\"",
+        "line": 1291
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 869,
+      "actor": "Vairis",
+      "action": "speak",
+      "data": {
+        "text": "\"They are strange,\"",
+        "line": 1311
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 872,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Sixty years,\"",
+        "line": 1316
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 873,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Sixty\u2011one in the spring.\"",
+        "line": 1318
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 878,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The sun will return,\"",
+        "line": 1325
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 880,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Will we?\"",
+        "line": 1329
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "darian": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "elara": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "enki": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kael": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "nin": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "renn": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "sera": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "teryn": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "theran": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "vairis": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "vine": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "darian": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "elara": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "enki": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        },
+        "kael": {
+          "x": 15,
+          "y": 0,
+          "z": 0
+        },
+        "nin": {
+          "x": 20,
+          "y": 0,
+          "z": 0
+        },
+        "renn": {
+          "x": 25,
+          "y": 0,
+          "z": 0
+        },
+        "sera": {
+          "x": 30,
+          "y": 0,
+          "z": 0
+        },
+        "teryn": {
+          "x": 35,
+          "y": 0,
+          "z": 0
+        },
+        "theran": {
+          "x": 40,
+          "y": 0,
+          "z": 0
+        },
+        "vairis": {
+          "x": 45,
+          "y": 0,
+          "z": 0
+        },
+        "vine": {
+          "x": 50,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_106_sky_fallen",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "urban",
+    "terrain_family": "urban",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [],
+      "hazards": [],
+      "points_of_interest": [
+        "ts eyes closed, its crystal patterns dim."
+      ],
+      "verticality": "flat",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "urban",
+  "terrain_family": "urban",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "urban",
+    "terrain_family": "urban",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [],
+    "hazards": [],
+    "points_of_interest": [
+      "ts eyes closed, its crystal patterns dim."
+    ],
+    "verticality": "flat",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

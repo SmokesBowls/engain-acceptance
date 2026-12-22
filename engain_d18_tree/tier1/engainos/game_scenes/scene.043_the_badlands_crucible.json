@@ -1,0 +1,544 @@
+{
+  "scene_id": "scene.043_the_badlands_crucible",
+  "description": "book 8",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kessa",
+      "name": "Kessa",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 10,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "luminaire",
+      "name": "Luminaire",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 15,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "lyra",
+      "name": "Lyra",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 20,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 11,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Corruption spread is exponential here,\"",
+        "line": 17
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 19,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We rest for three days, the Plains die,\"",
+        "line": 27
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 20,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The mathematics are cruel, Geralt,\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 32,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We push,\"",
+        "line": 44
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 83,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\"Proto-Dregan,\"",
+        "line": 113
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 96,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"TOGETHER OR WE ALL DIE!\"",
+        "line": 131
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"NOW!\"",
+        "line": 146
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 128,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely,\"",
+        "line": 174
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 140,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\"We tried for the Needle three months back,\"",
+        "line": 193
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 151,
+      "actor": "Kael",
+      "action": "speak",
+      "data": {
+        "text": "\"Now I'm tired of surviving,\"",
+        "line": 208
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 152,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"The cost?\"",
+        "line": 210
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 187,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"We hit them from three sides at once,\"",
+        "line": 255
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 208,
+      "actor": "Lyra",
+      "action": "speak",
+      "data": {
+        "text": "\"Water,\"",
+        "line": 281
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 209,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Or immense blunt force trauma,\"",
+        "line": 283
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 234,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"The Forest Needle burned pieces of me, Geralt,\"",
+        "line": 317
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 235,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we stop. We find another way.\"",
+        "line": 319
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 236,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"There is no other way. Only a faster death, or a slower one. I can protect the soldiers. Create harmonic shields against the sonic attacks. Disrupt the construct\u2019s coordination. But each act\u2026 fragments me further.\"",
+        "line": 321
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 239,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I have learned what caring means,\"",
+        "line": 326
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 241,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That's not a choice. That's suicide.\"",
+        "line": 329
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 242,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No,\"",
+        "line": 331
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 282,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt, they are dying too fast,\"",
+        "line": 384
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 284,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Can you help him? Just him?\"",
+        "line": 387
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 285,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It will cost.\"",
+        "line": 389
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 286,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Do it.\"",
+        "line": 391
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 302,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Focus fire! Break them!\"",
+        "line": 415
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 315,
+      "actor": "Kessa",
+      "action": "speak",
+      "data": {
+        "text": "\"Layered! Reinforced!\"",
+        "line": 432
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 326,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\"Geralt, the shield harmonics\u2026 I can disrupt them,\"",
+        "line": 446
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 327,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You're already fading.\"",
+        "line": 448
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 328,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They are dying NOW. Decide.\"",
+        "line": 450
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 401,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It has adapted!\"",
+        "line": 550
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 414,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"TOGETHER! NOW!\"",
+        "line": 567
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 430,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Next time,\"",
+        "line": 590
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 440,
+      "actor": "Luminaire",
+      "action": "speak",
+      "data": {
+        "text": "\"The protocols are interwoven,\"",
+        "line": 605
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 483,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"One more Needle,\"",
+        "line": 663
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 492,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Day 9 - The Burning Tower",
+        "line": 676
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kael": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kessa": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "luminaire": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "lyra": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "kael": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "kessa": {
+          "x": 10,
+          "y": 0,
+          "z": 0
+        },
+        "luminaire": {
+          "x": 15,
+          "y": 0,
+          "z": 0
+        },
+        "lyra": {
+          "x": 20,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_043_the_badlands_crucible",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "volcanic",
+    "terrain_family": "volcanic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "from the shimmer, his face covered by a damp cloth",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "ees of the forest's edge; the next, an ocean of ash."
+      ],
+      "hazards": [
+        "d whispered of collapse.",
+        "ad is volcanic unstable.",
+        "vals, blasting toxic plumes hundred of feet into the stagnant air"
+      ],
+      "points_of_interest": [],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "volcanic",
+  "terrain_family": "volcanic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "volcanic",
+    "terrain_family": "volcanic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "from the shimmer, his face covered by a damp cloth",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "ees of the forest's edge; the next, an ocean of ash."
+    ],
+    "hazards": [
+      "d whispered of collapse.",
+      "ad is volcanic unstable.",
+      "vals, blasting toxic plumes hundred of feet into the stagnant air"
+    ],
+    "points_of_interest": [],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

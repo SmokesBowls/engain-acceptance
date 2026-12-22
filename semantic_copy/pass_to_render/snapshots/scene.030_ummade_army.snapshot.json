@@ -1,0 +1,71 @@
+{
+  "payload": {
+    "scene_id": "scene.030_ummade_army",
+    "bridge_entities_scene_id": "scene.030_ummade_army",
+    "bridge_entities": [
+      {
+        "id": "geralt",
+        "entity_id": "geralt",
+        "name": "geralt",
+        "type": "character",
+        "render_mode": "capsule",
+        "color": "#4a90d9",
+        "position": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "mika",
+        "entity_id": "mika",
+        "name": "mika",
+        "type": "character",
+        "render_mode": "capsule",
+        "color": "#e67e22",
+        "position": [
+          3.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "oreck",
+        "entity_id": "oreck",
+        "name": "oreck",
+        "type": "character",
+        "render_mode": "capsule",
+        "color": "#27ae60",
+        "position": [
+          -3.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "id": "zaron",
+        "entity_id": "zaron",
+        "name": "zaron",
+        "type": "character",
+        "render_mode": "capsule",
+        "color": "#8e44ad",
+        "position": [
+          0.0,
+          0.0,
+          3.0
+        ]
+      }
+    ],
+    "world": {
+      "environment": "cosmic",
+      "terrain_family": "cosmic"
+    },
+    "events": [],
+    "_meta": {
+      "declared_count": 4,
+      "accepted_count": 4,
+      "dropped_count": 0,
+      "dropped_ids": []
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "body": "Add one controllable Oreck character to the current Godot project using the available asset temp:characters/oreck/oreck.png. First inspect the image dimensions and determine the correct sprite-sheet frame layout; do not guess or crop destructively. Integrate Oreck through the project’s existing controllable-character/player-control pathway where feasible, reusing existing movement, collision, camera, input, and spawning conventions rather than introducing a parallel architecture. Preserve the existing controllable character and current controls unless a clearly documented, minimal selection or handoff mechanism is required; if control-switching is not already supported, stop and report the smallest viable implementation options rather than inventing a new input architecture. Keep the asset’s pixel-art filtering appropriate, ensure Oreck is visibly rendered and collision-safe in the current runtime, and validate in the actual Mainline scene if possible. Do not modify Codex records, construction proposals, manuscript data, unrelated scenes, or the existing environment layout. Report changed files, the sprite-frame configuration used, how Oreck becomes controllable, and validation evidence.",
+  "created_at": 1797952172.3811338,
+  "destination": "editor",
+  "message_id": "dragonreq_20261222_150932_7a49d815",
+  "parent_message_id": "dragon3d_d10b06f9e185de8ce0310b289342a6c2_2",
+  "schema": "engain.dragon_request.v1",
+  "source": "dragon_semantic_acceptance"
+}

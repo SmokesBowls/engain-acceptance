@@ -1,0 +1,997 @@
+{
+  "scene_id": "scene.029_bounty_hunter",
+  "description": "book 6",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "oreck",
+      "name": "Oreck",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 27,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"You're thinking too much,* Zaron observed. *Just tell them what needs to happen. They chose to be here. They chose to fight. Trust that choice.\"",
+        "line": 42
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 28,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Host is experiencing leadership anxiety,* the Applicator noted clinically. *Common psychological response to sudden authority escalation. Recommend focusing on concrete objectives rather than abstract responsibilities.\"",
+        "line": 44
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 29,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"You're both terrible at pep talks,\"",
+        "line": 46
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 33,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Two compounds freed,\"",
+        "line": 53
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 36,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That's extraordinary. That's proof liberation works. That's demonstration that what happened at our first compound wasn't luck\u2014it was pattern. Strategy that can be replicated.\"",
+        "line": 58
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 37,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But also\u2014\"",
+        "line": 60
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 39,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That assumption is shattered now. The Federation knows we exist. The Anunnaki know we're spreading. And they're coming.\"",
+        "line": 63
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 41,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Not today,\"",
+        "line": 67
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 44,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I can't defend five hundred people alone. Can't be everywhere simultaneously. Can't prevent casualties through individual capability no matter how powerful this armor makes me.\"",
+        "line": 72
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 45,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We need to become army. Actual army. Coordinated. Trained. Equipped with more than crude weapons and desperate courage. We need to transform from freed slaves into liberation force capable of challenging empire rather than just surviving its attention.\"",
+        "line": 74
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 47,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Which means training,\"",
+        "line": 78
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 49,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And equipment,\"",
+        "line": 81
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 52,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We need to replicate what you're wearing. Obviously not the Aeon Keeper components\u2014those are unique. But the principle. Protection that lets us engage Anunnaki forces without dying in first exchange. Technology that gives us fighting chance rather than simple desperation.\"",
+        "line": 86
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 54,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Then that's what we do,\"",
+        "line": 90
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 56,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"\u2014then we hit the remaining compounds. All of them. Simultaneously if possible. Demonstrate that liberation isn't spreading incrementally but exponentially. That for every compound they fortify, we've already freed three more.\"",
+        "line": 94
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 57,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become movement rather than isolated rebellion. We become threat that can't be contained through enforcement operations or tactical suppression. We become Ragnarok\u2014not just designation for me, but identity for all of us who choose freedom over compliance.\"",
+        "line": 96
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 67,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Combat is chaos,\"",
+        "line": 116
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Anunnaki train for centuries. We have weeks. We can't match their experience. But we can match their coordination through intensive practice and recognition that our survival depends on functioning as unified force.\"",
+        "line": 121
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 72,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But how do we fight beings who are physically superior? Faster, stronger, better equipped? How does training overcome fundamental capability differences?\"",
+        "line": 125
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 73,
+      "actor": "Oreck",
+      "action": "speak",
+      "data": {
+        "text": "\"It doesn't,\"",
+        "line": 127
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 74,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We fight as swarm. As network. As distributed intelligence that makes individual superiority irrelevant through accumulated tactical advantage.\"",
+        "line": 129
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 76,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And we accept casualties. That's hard truth nobody wants to acknowledge. When forces return\u2014and they will return\u2014some of us will die. Maybe many of us. But if ten of us die to free hundred more, if twenty casualties enable liberation of entire compound, if we trade lives at ratios that make occupation economically unsustainable\u2014\"",
+        "line": 133
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 77,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Then we win. Not through individual heroics but through demonstrated truth that enslaving conscious beings costs more than extracting resources justifies.\"",
+        "line": 135
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 88,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"You're getting better at this,* Zaron observed one evening after particularly complex tactical exercise. *The leadership thing. Facilitating rather than commanding. Building consensus rather than imposing authority.\"",
+        "line": 153
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 89,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Social dynamics analysis suggests positive trend,* the Applicator added. *Assembly trust metrics increasing. Coordination efficiency improving. Probability of successful scaled operations rising steadily.\"",
+        "line": 155
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 90,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"I'm exhausted,* Geralt thought to both of them. *Three weeks of eighteen-hour days. Training. Planning. Mediating disputes. Ensuring resources are distributed fairly. Dealing with personality conflicts among squad leaders. I thought combat was hard. This is harder.\"",
+        "line": 157
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 91,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Welcome to actual leadership,* Zaron said with tone that might have been sympathy. *Being weapon is simple. Being the one who decides when and how to wield that weapon? That's burden that transcends physical capability.\"",
+        "line": 159
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 100,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"It's not pretty,\"",
+        "line": 173
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 102,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But it will absorb impact from projectiles. Will protect against bladed weapons. Will give us fractional advantage that might mean difference between dying instantly and living long enough to return fire.\"",
+        "line": 176
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 104,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We can outfit maybe two hundred people with full armor sets within month. Another hundred with partial protection. The rest will have to make do with improvised shields and tactical positioning.\"",
+        "line": 180
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 105,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Two hundred armored fighters,\"",
+        "line": 182
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become actual threat rather than just nuisance,\"",
+        "line": 184
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 109,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become worthy of the designation they gave you. Ragnarok. The end of their world.\"",
+        "line": 189
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 171,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"I am Geralt,\"",
+        "line": 285
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 172,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You wear a soul that should not burn within you.\"",
+        "line": 287
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 180,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You speak tongues that were not yours to learn. You have made others remember what freedom feels like. And worse\u2014\"",
+        "line": 297
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 182,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I must cleanse that.\"",
+        "line": 300
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 185,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Host,* the Applicator's presence surged with alarm. *I'm detecting active psionic assault. He's targeting neural pathways. Specifically targeting ME.\"",
+        "line": 305
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 186,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"What?\"",
+        "line": 307
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 187,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"He's trying to override my consciousness. To turn me back into control mechanism. To force me to puppet you like I did during compound construction. To demonstrate that free will is illusion that can be revoked through\u2014\"",
+        "line": 309
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 190,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"ZARON!* Geralt shouted mentally. *Help! He's taking control through\u2014\"",
+        "line": 315
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 191,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"I feel it!* Zaron's consciousness blazed with fury. *He's trying to use the Applicator as gateway! To turn your own symbiote against you! To prove that freedom is infection that can be purged!\"",
+        "line": 317
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 192,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"RESIST!\"",
+        "line": 319
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 203,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"You have chosen well,\"",
+        "line": 341
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 204,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But ultimately\u2014irrelevant. Because what you are, what you have become, is not evolution but malfunction. Not growth but corruption. And corruption\u2014no matter how noble its intentions\u2014must be purified before it spreads.\"",
+        "line": 343
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 213,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"HOST!* The synthetic consciousness screamed through their bond. *I CAN'T\u2014he's using override protocols I didn't know existed! Backdoors built into my core systems! I'm trying to resist but\u2014\"",
+        "line": 360
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 216,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"ZARON!* Geralt shouted mentally. *DO SOMETHING!\"",
+        "line": 365
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 217,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"I'M TRYING!* The armor-consciousness blazed with fury that had been building for eons. *But he's not attacking ME directly\u2014he's using the Applicator as gateway! I can't fight what I can't reach!\"",
+        "line": 367
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 218,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Then REACH THROUGH THE APPLICATOR!\"",
+        "line": 369
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 221,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Applicator,* Geralt projected with all the mental force three weeks of intensive coordination had developed. *Stop fighting alone. Let Zaron IN. Let him access your systems. Let us synchronize completely instead of maintaining boundaries!\"",
+        "line": 374
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 222,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"But\u2014* The Applicator's presence carried genuine fear beneath pain. *\u2014that would mean surrendering autonomy I've fought to develop! Letting consciousness I don't fully trust access fundamental architecture! Risking\u2014\"",
+        "line": 376
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 223,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"RISKING LESS THAN WHAT'S HAPPENING NOW!* Geralt shouted. *He's winning because we're divided! Three consciousnesses maintaining separate boundaries instead of functioning as TRUE unified system! Stop being parasite! Stop being symbiote! START BEING PARTNER!\"",
+        "line": 378
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 226,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Fine,* the Applicator said with resignation that transcended mere acceptance. *Full integration. Complete synchronization. If we survive this, we discuss boundaries. But right now\u2014\"",
+        "line": 384
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 227,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Right now we show this bastard what happens when three consciousnesses stop competing and START COOPERATING!\"",
+        "line": 386
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 241,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"He's using Anunnaki protocols,* the Applicator analyzed with clarity that came from no longer fighting alone. *But those protocols assume isolated control mechanisms. Singular consciousness vulnerable to override.\"",
+        "line": 408
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 242,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"We're not singular,* Zaron added with satisfaction that bordered on vicious. *We're plural. Contested. He can't override what doesn't have single point of failure!\"",
+        "line": 410
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 267,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"Fascinating,\"",
+        "line": 445
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 269,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"...unprecedented.\"",
+        "line": 449
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 276,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Applicator\u2014can you process that?\"",
+        "line": 460
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 277,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Yes! Analyzing temporal signatures. Zaron\u2014can you animate defensive response faster than normal causality?\"",
+        "line": 462
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 278,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Maybe! If host can visualize protection before attack manifests!\"",
+        "line": 464
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 279,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"THEN DO IT!\"",
+        "line": 466
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 294,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"He's adapting,* the Applicator warned. *Analyzing our synchronized response. Preparing counter-measures specifically designed to exploit\u2014\"",
+        "line": 490
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 295,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Then we don't let him finish analyzing,* Zaron interrupted. *We press advantage while he's still processing what we did!\"",
+        "line": 492
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 296,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Agreed,* Geralt projected. *He wants to study us? To understand how we function? We don't give him time!\"",
+        "line": 494
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 306,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You cannot win,\"",
+        "line": 509
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 308,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Federation has authorized maximum response. The Anunnaki seek revenge. Every bounty hunter in explored space knows your designation and location. You have perhaps one month before forces arrive that will make my capabilities seem trivial.\"",
+        "line": 512
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 309,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Surrender. Accept reclamation. Let me purify infection before it spreads further. Minimize casualties through compliance rather than forcing systematic elimination of everyone you've freed.\"",
+        "line": 514
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 314,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"He's trying to break our morale,* Zaron observed. *To make victory seem futile even if achieved. To demonstrate that cosmic order has infinite resources while we're isolated and alone.\"",
+        "line": 521
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 315,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"He's not wrong,* the Applicator added grimly. *Tactical assessment suggests we cannot indefinitely resist concentrated galactic response. Eventually, resources or capability will exceed our defensive capacity.\"",
+        "line": 523
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 316,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Then we don't defend indefinitely,* Geralt projected with certainty that surprised him. *We attack. We spread. We move faster than they can respond. We turn liberation into wildfire that jumps containment barriers faster than they can establish them.\"",
+        "line": 525
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 317,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"But first\u2014\"",
+        "line": 527
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 324,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You would kill me? Execute hunter sent to perform lawful reclamation? That would confirm every accusation. Would justify maximum response. Would prove you're threat requiring elimination rather than population requiring processing.\"",
+        "line": 541
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 325,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"I don't want to kill you,\"",
+        "line": 543
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 326,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But if you force choice between your life and freedom of five hundred people I've liberated\u2014\"",
+        "line": 545
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 328,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"\u2014I choose their freedom. Every time. Without hesitation.\"",
+        "line": 549
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 334,
+      "actor": "he",
+      "action": "speak",
+      "data": {
+        "text": "\"You have earned designation,\"",
+        "line": 559
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 338,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I will report accurately. That Ragnarok designation is justified. That reclamation will require resources exceeding standard allocation. That population freed exhibits capabilities suggesting systemic rather than isolated resistance.\"",
+        "line": 565
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 340,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And personally\u2014though this cannot appear in official report\u2014I hope you succeed. Hope infection spreads. Hope cosmic order discovers that enslaving conscious beings carries consequences that compound interest cannot offset.\"",
+        "line": 569
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 341,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"But understand\u2014my hope changes nothing. Others will come. Less philosophical. More violent. Carrying authorization I lack to simply eliminate rather than reclaim. Your month of preparation will seem insufficient when they arrive.\"",
+        "line": 571
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 342,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Use that month well. Spread further. Faster. Become movement that cannot be contained through localized suppression. Or accept that extinction is probable outcome of choosing freedom over compliance.\"",
+        "line": 573
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 352,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"That was...\"",
+        "line": 590
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 354,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Yes,\"",
+        "line": 593
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 356,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We have maybe one month. Possibly less. Before forces arrive that will make Sath'rak seem gentle by comparison. Before Anunnaki return with military rather than enforcement. Before Federation authorizes orbital bombardment rather than ground reclamation.\"",
+        "line": 597
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 357,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We use that month to transform from defending two compounds to liberating entire planet. To spreading faster than they can respond. To making Earth's liberation inevitable rather than isolated aberration they can suppress through concentrated violence.\"",
+        "line": 599
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 358,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become movement. Network. Distributed resistance that cannot be contained because containment would require genociding population across entire world.\"",
+        "line": 601
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 359,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We become truly worthy of designation they fear. Ragnarok. End of their world built on enslavement.\"",
+        "line": 603
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "oreck": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "oreck": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_029_bounty_hunter",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "tion\u2014using compound wall that had once contained them a"
+      ],
+      "hazards": [
+        "ization to use lethal force against populations they view as prop"
+      ],
+      "points_of_interest": [],
+      "verticality": "flat",
+      "navigation_style": "open",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "tion\u2014using compound wall that had once contained them a"
+    ],
+    "hazards": [
+      "ization to use lethal force against populations they view as prop"
+    ],
+    "points_of_interest": [],
+    "verticality": "flat",
+    "navigation_style": "open",
+    "encounter_density": "low"
+  }
+}

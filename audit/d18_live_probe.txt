@@ -1,0 +1,11 @@
+unsigned               401 unchanged=True reason='request is not signed'
+unknown_client         401 unchanged=True reason='request client is not a provisioned transport client'
+wrong_secret           401 unchanged=True reason='request signature does not verify'
+stale_timestamp        401 unchanged=True reason='request timestamp is outside the freshness window'
+self_declared_tier_3   400 unchanged=True reason='Request must not declare actor_authority_tier: the client policy supplies the actor and tier'
+self_declared_actor    400 unchanged=True reason='Request must not declare actor_id: the client policy supplies the actor and tier'
+state: ('scene.book001_003_first_contact_scene001', 'scene.book001.003_first_contact.scene001', '{"load_seq": 2, "runtime_instance_id": "9ca5ebe1b95946a0a1ff81719f44c25c", "scene_id": "scene.book001_003_first_contact_scene001"}')
+exit 0
+first    200 loaded {'client_id': 'acceptance-scene-loader', 'actor_id': 'acceptance-test:scene-loader', 'actor_authority_tier': 1, 'source': 'client_policy'}
+replayed 401 unchanged=True 'request nonce was already used'
+exit 0

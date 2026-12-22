@@ -1,0 +1,218 @@
+{
+  "scene_id": "scene.039_jungle_fever",
+  "description": "book 7",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 99,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Cut the root,\"",
+        "line": 107
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 387,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Worse,\"",
+        "line": 423
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 413,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 459
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 450,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Stand fast,\"",
+        "line": 503
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 452,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Let it listen closer.\"",
+        "line": 505
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 479,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Now.\"",
+        "line": 534
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 495,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Cease fire!\"",
+        "line": 555
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 503,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"Wait longer,\"",
+        "line": 567
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 510,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Hold!\"",
+        "line": 577
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 661,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\u201cYou wanted our resonance?\u201d",
+        "line": 776
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_039_jungle_fever",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "forest",
+    "terrain_family": "forest",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "to isolate each spire",
+        "Gate"
+      ],
+      "boundaries": [
+        "d through Reptilian spines before they turned.",
+        "locking overlapping barriers as Igigi scattered in conf",
+        "Gate destabilizing!\" Geralt ripped",
+        "ergy fraying at the edges."
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "Crystal shrieked."
+      ],
+      "verticality": "flat",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "forest",
+  "terrain_family": "forest",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "forest",
+    "terrain_family": "forest",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "to isolate each spire",
+      "Gate"
+    ],
+    "boundaries": [
+      "d through Reptilian spines before they turned.",
+      "locking overlapping barriers as Igigi scattered in conf",
+      "Gate destabilizing!\" Geralt ripped",
+      "ergy fraying at the edges."
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "Crystal shrieked."
+    ],
+    "verticality": "flat",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema": "engain.dragon_installation.v1",
+  "actor_id": "18db34cf-09e9-5cbf-af02-82c6a44b7e5d",
+  "project_id": "godot_semantic",
+  "installation_id": "e810b272-f15e-50f4-9d22-64f647998e08",
+  "project_root": "/home/mytruelove/Downloads/godotnew/semantic",
+  "scene_path": "res://Mainline.tscn",
+  "dragon_scene_path": "res://dragon/scenes/DragonAvatar3D.tscn",
+  "dragon_node_path": "World/DragonAvatar3D",
+  "transcript_node_path": "ControlHUD/Output",
+  "conversation_input_node_path": "ControlHUD/CollaborationInput",
+  "bridge_script_path": "res://dragon/scripts/EngAInBridge3D.gd",
+  "capture_root_res": "res://snapshots",
+  "caller_id": "dragon_semantic",
+  "mailbox_root": "/mnt/data-drive/engain-runtime-mailboxes",
+  "audit_dir": "/home/mytruelove/.local/state/engain/dragon_semantic/audit",
+  "continuity_mode": "CONTINUE_DRAGON",
+  "permissions": [
+    "VERIFY_ONLY"
+  ],
+  "presence": {
+    "url": "http://127.0.0.1:8767",
+    "mode": "attach"
+  },
+  "foundry": {
+    "enabled": false
+  }
+}

@@ -1,0 +1,67 @@
+--- a/SimClient.gd
++++ b/SimClient.gd
+@@ -12,7 +12,6 @@
+ enum SceneLoadDispatch { DISPATCHED, LOCALLY_REJECTED, HTTP_SLOT_OCCUPIED }
+ 
+ @export var sim_base: String = "http://127.0.0.1:8790"  # acceptance copy: isolated runtime, never production 8080
+-@export var scene_load_operator_id: String = ""
+ 
+ var _http: HTTPRequest
+ var _kind: String = ""
+@@ -28,11 +27,13 @@
+ var _observation_in_flight: bool = false
+ var _pending_observation: Dictionary = {}
+ var _report_seq: int = 0
++var _loader_credential: Dictionary = {}
+ 
+ func _ready() -> void:
+ 	# Optional launch-process configuration; never persisted as project identity.
+-	if scene_load_operator_id.strip_edges().is_empty():
+-		scene_load_operator_id = OS.get_environment("ENGAIN_OPERATOR_ID").strip_edges()
++	# D18: scene loads are signed with a launch-provided loader credential; EngAIn's
++	# client policy, not this process, decides the actor and tier.
++	_loader_credential = SignedRequest.load_credential("ENGAIN_SCENE_LOADER_CLIENT_ID", "ENGAIN_SCENE_LOADER_KEY_FILE")
+ 	_http = HTTPRequest.new()
+ 	add_child(_http)
+ 	_http.request_completed.connect(_on_done)
+@@ -44,6 +45,11 @@
+ 	_observation_http.request_completed.connect(_on_observation_done)
+ 
+ 
++## Loader credentials rotate whenever the runtime restarts, like the observer's.
++func reload_loader_credential() -> void:
++	_loader_credential = SignedRequest.load_credential("ENGAIN_SCENE_LOADER_CLIENT_ID", "ENGAIN_SCENE_LOADER_KEY_FILE")
++
++
+ ## Credentials rotate whenever the runtime restarts; reload after the launch channel delivers new ones.
+ func reload_observer_credential() -> void:
+ 	_observer_credential = SignedRequest.load_credential("ENGAIN_OBSERVER_CLIENT_ID", "ENGAIN_OBSERVER_KEY_FILE")
+@@ -94,17 +100,14 @@
+ 	presentation_observation_reported.emit(response_code, parsed if parsed is Dictionary else {})
+ 
+ func load_scene_doc(scene_doc: Dictionary, request_token: int = -1) -> SceneLoadDispatch:
+-	var operator_id := scene_load_operator_id.strip_edges()
+-	if operator_id.is_empty():
+-		_emit_failure("scene/load", "Scene load blocked: an explicitly approved operator identifier is required.", -1, request_token)
++	if _loader_credential.is_empty():
++		_emit_failure("scene/load", "Scene load blocked: no scene-loader credential (ENGAIN_SCENE_LOADER_CLIENT_ID / ENGAIN_SCENE_LOADER_KEY_FILE).", -1, request_token)
+ 		return SceneLoadDispatch.LOCALLY_REJECTED
+ 
+ 	var payload := scene_doc.duplicate(true)
+ 	var request: Dictionary = {
+ 		"scene": payload,
+ 		"reality_mode": "DRAFT",
+-		"actor_authority_tier": 2,
+-		"actor_id": operator_id,
+ 		"source_system": "godot_semantic_runtime"
+ 	}
+ 
+@@ -153,6 +156,8 @@
+ 	var url: String = "%s%s" % [sim_base, path]
+ 	var body: String = JSON.stringify(payload)
+ 	var headers: PackedStringArray = PackedStringArray(["Content-Type: application/json"])
++	if kind == "scene/load":
++		headers = SignedRequest.headers(_loader_credential, "POST", path, body)
+ 	var err: int = _http.request(url, headers, HTTPClient.METHOD_POST, body)
+ 
+ 	if err != OK:

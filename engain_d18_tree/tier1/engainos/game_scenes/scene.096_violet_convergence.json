@@ -1,0 +1,407 @@
+{
+  "scene_id": "scene.096_violet_convergence",
+  "description": "book 18",
+  "entities": [
+    {
+      "id": "thang",
+      "name": "Thang",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "tran",
+      "name": "Tran",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 3,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 of Enkialu, Year 6,999\"",
+        "line": 6
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 4,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Hour of Converging Paths\"",
+        "line": 7
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 9,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is the place,\"",
+        "line": 14
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 13,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Mikas spoke of this,\"",
+        "line": 20
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 15,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Unity through convergence,\"",
+        "line": 23
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 19,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We should\u2014\"",
+        "line": 29
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 24,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Fragment Bearer arrives,\"",
+        "line": 36
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 26,
+      "actor": "Tran",
+      "action": "speak",
+      "data": {
+        "text": "\"We seek the final fragment,\"",
+        "line": 39
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 27,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Seek?\"",
+        "line": 41
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 32,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Path of Infinite Selves\"",
+        "line": 48
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 38,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Every choice creates a branch,\"",
+        "line": 56
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 40,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This is worse than the Mirror trial,\"",
+        "line": 59
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 50,
+      "actor": "Tran",
+      "action": "speak",
+      "data": {
+        "text": "\"How do I choose?\"",
+        "line": 73
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 51,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"By understanding what each choice means,\"",
+        "line": 75
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 53,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Five Convergences\"",
+        "line": 78
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 65,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Each path has merit,\"",
+        "line": 97
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 70,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Rejected Paths\"",
+        "line": 104
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 86,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Choice of Unity\"",
+        "line": 126
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 92,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The safe choice or the bold one,\"",
+        "line": 135
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 98,
+      "actor": "Tran",
+      "action": "speak",
+      "data": {
+        "text": "\"We've come this far by taking risks,\"",
+        "line": 143
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 103,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - The Violet Awakening\"",
+        "line": 151
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 107,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"To claim this fragment,\"",
+        "line": 157
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 121,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am...\"",
+        "line": 175
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 123,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Day 43 - Return to the World\"",
+        "line": 178
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 126,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"Tran?\"",
+        "line": 183
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 127,
+      "actor": "they",
+      "action": "speak",
+      "data": {
+        "text": "\"It's us,\"",
+        "line": 185
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 132,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We're intact,\"",
+        "line": 192
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 139,
+      "actor": "Thang",
+      "action": "speak",
+      "data": {
+        "text": "\"What happens now?\"",
+        "line": 202
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "thang": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "tran": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "thang": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "tran": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_096_violet_convergence",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "a figure that made even Kronocht step back respectfully",
+      "primary_path": "",
+      "landmarks": [],
+      "boundaries": [
+        "reating a defensive perimeter against whatever trial aw"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "The Crystalline Convergence wasn't mark"
+      ],
+      "verticality": "flat",
+      "navigation_style": "open",
+      "encounter_density": "high"
+    }
+  },
+  "region": "Unknown",
+  "environment": "cosmic",
+  "terrain_family": "cosmic",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "cosmic",
+    "terrain_family": "cosmic",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "a figure that made even Kronocht step back respectfully",
+    "primary_path": "",
+    "landmarks": [],
+    "boundaries": [
+      "reating a defensive perimeter against whatever trial aw"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "The Crystalline Convergence wasn't mark"
+    ],
+    "verticality": "flat",
+    "navigation_style": "open",
+    "encounter_density": "high"
+  }
+}

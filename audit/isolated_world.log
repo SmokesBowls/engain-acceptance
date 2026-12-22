@@ -1,0 +1,17 @@
+[BOOT] SceneExtractor loaded (via SceneManager)
+[BOOT] SemanticBridge loaded (via SceneManager)
+Current working directory: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn
+Script location: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn/tier2/godotsim/runtime_core.py
+ROOT_DIR: /home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn
+
+[BOOT] Initializing EngAIn Runtime...
+  ✓ Protocol: EngAIn v1.0.1
+  ✓ Epoch: runtime_alpha
+  ✓ Spatial3D adapter loaded
+  ✓ Perception adapter loaded
+  ✓ Behavior adapter loaded
+  ✓ Combat3D adapter loaded
+  ✓ Inventory3D adapter loaded
+  ✓ Dialogue3D adapter loaded
+  → EngAIn Runtime: Initialized
+[isolated] scenes 127.0.0.1:8785 runtime 127.0.0.1:8790 stageroom=/mnt/data-drive/engain_acceptance/stageroom

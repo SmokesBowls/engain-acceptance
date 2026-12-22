@@ -1,0 +1,182 @@
+{
+  "scene_id": "scene.032_the_redo",
+  "description": "book 6",
+  "entities": [],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "thought",
+      "timestamp": 11,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Alive\"",
+        "line": 14
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 13,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Still kicking?\"",
+        "line": 17
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 43,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Kaelen,\"",
+        "line": 51
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 91,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Temporal instability detected! Extreme chroniton flux! Withdraw immediately!\"",
+        "line": 104
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 147,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You aren\u2019t meant to,\"",
+        "line": 165
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 194,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Reinforce the anchor points,\"",
+        "line": 217
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 206,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Now yourself,\"",
+        "line": 231
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 230,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Good,\"",
+        "line": 258
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 362,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Enough,\"",
+        "line": 399
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {}
+    },
+    "spatial": {
+      "entities": {}
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_032_the_redo",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "stood a slender spire",
+        "unnaturally around the spire"
+      ],
+      "boundaries": [
+        "as they clipped the mountainside, the horrifying silenc",
+        "ide his head, sharp-edged and metallic. The applicator\u2019",
+        "awled below him \u2013 a canyon gouged by the airship\u2019s carc"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "gritted his teeth, leveraging the conflicting energies"
+      ],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "stood a slender spire",
+      "unnaturally around the spire"
+    ],
+    "boundaries": [
+      "as they clipped the mountainside, the horrifying silenc",
+      "ide his head, sharp-edged and metallic. The applicator\u2019",
+      "awled below him \u2013 a canyon gouged by the airship\u2019s carc"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "gritted his teeth, leveraging the conflicting energies"
+    ],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

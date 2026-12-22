@@ -1,0 +1,152 @@
+{
+  "scene_id": "scene.036_highland_giants",
+  "description": "book 6",
+  "entities": [],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 230,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Commander?\"",
+        "line": 250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 279,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"They won't welcome you,\"",
+        "line": 304
+      }
+    },
+    {
+      "type": "thought",
+      "timestamp": 394,
+      "actor": "unknown",
+      "action": "think",
+      "data": {
+        "text": "\"Ice Drakes\"",
+        "line": 425
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 634,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Commander!\"",
+        "line": 683
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 680,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"I am... incomplete still.\"",
+        "line": 734
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 702,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Free my material anchor, Geralt. Purge what prevents",
+        "line": 760
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 719,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The way down,\"",
+        "line": 782
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {}
+    },
+    "spatial": {
+      "entities": {}
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_036_highland_giants",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "The Tower",
+        "march to the Tower",
+        "gestured at the Tower"
+      ],
+      "boundaries": [],
+      "hazards": [],
+      "points_of_interest": [],
+      "verticality": "variable",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "The Tower",
+      "march to the Tower",
+      "gestured at the Tower"
+    ],
+    "boundaries": [],
+    "hazards": [],
+    "points_of_interest": [],
+    "verticality": "variable",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

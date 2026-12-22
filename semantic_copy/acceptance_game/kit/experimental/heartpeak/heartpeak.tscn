@@ -1,0 +1,1643 @@
+[gd_scene load_steps=172 format=3]
+
+[ext_resource type="PackedScene" path="res://acceptance_game/kit/codex_player.tscn" id="1_player"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_1"]
+resource_name = "Cloud stone placeholder"
+albedo_color = Color(0.58, 0.7, 0.82, 1)
+metallic = 0
+roughness = 0.72
+emission_enabled = true
+emission = Color(0.03, 0.08, 0.14, 1)
+emission_energy_multiplier = 0.25
+
+[sub_resource type="StandardMaterial3D" id="Mat_2"]
+resource_name = "Transparent glacial ice placeholder"
+albedo_color = Color(0.22, 0.7, 0.94, 0.56)
+metallic = 0
+roughness = 0.16
+emission_enabled = true
+emission = Color(0.04, 0.31, 0.6, 1)
+emission_energy_multiplier = 0.35
+transparency = 1
+cull_mode = 2
+depth_draw_mode = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_3"]
+resource_name = "Blue ice placeholder"
+albedo_color = Color(0.12, 0.46, 0.72, 1)
+metallic = 0.05
+roughness = 0.2
+emission_enabled = true
+emission = Color(0.03, 0.22, 0.42, 1)
+emission_energy_multiplier = 0.45
+
+[sub_resource type="StandardMaterial3D" id="Mat_4"]
+resource_name = "Harmonic sigil placeholder"
+albedo_color = Color(0.22, 0.85, 1, 1)
+metallic = 0.1
+roughness = 0.1
+emission_enabled = true
+emission = Color(0.06, 0.72, 1, 1)
+emission_energy_multiplier = 2.2
+
+[sub_resource type="StandardMaterial3D" id="Mat_5"]
+resource_name = "Captured storm light placeholder"
+albedo_color = Color(0.36, 0.42, 1, 0.78)
+metallic = 0.1
+roughness = 0.05
+emission_enabled = true
+emission = Color(0.2, 0.3, 1, 1)
+emission_energy_multiplier = 4.0
+transparency = 1
+cull_mode = 2
+depth_draw_mode = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_6"]
+resource_name = "Contained ordered light placeholder"
+albedo_color = Color(0.65, 0.93, 1, 0.58)
+metallic = 0.05
+roughness = 0.05
+emission_enabled = true
+emission = Color(0.4, 0.85, 1, 1)
+emission_energy_multiplier = 2.6
+transparency = 1
+cull_mode = 2
+depth_draw_mode = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_7"]
+resource_name = "Mountain core placeholder"
+albedo_color = Color(0.055, 0.075, 0.11, 1)
+metallic = 0
+roughness = 0.92
+
+[sub_resource type="StandardMaterial3D" id="Mat_8"]
+resource_name = "Cold dark metal placeholder"
+albedo_color = Color(0.018, 0.028, 0.045, 1)
+metallic = 0.82
+roughness = 0.34
+emission_enabled = true
+emission = Color(0.02, 0.08, 0.14, 1)
+emission_energy_multiplier = 0.25
+
+[sub_resource type="StandardMaterial3D" id="Mat_9"]
+resource_name = "Contained resonance lattice"
+albedo_color = Color(0.1, 0.6, 0.93, 1)
+metallic = 0.28
+roughness = 0.12
+emission_enabled = true
+emission = Color(0.02, 0.66, 1, 1)
+emission_energy_multiplier = 3.0
+
+[sub_resource type="StandardMaterial3D" id="Mat_10"]
+resource_name = "Shimmering reality fold placeholder"
+albedo_color = Color(0.45, 0.68, 1, 0.38)
+metallic = 0.08
+roughness = 0.06
+emission_enabled = true
+emission = Color(0.4, 0.5, 1, 1)
+emission_energy_multiplier = 2.8
+transparency = 1
+cull_mode = 2
+depth_draw_mode = 1
+
+[sub_resource type="StandardMaterial3D" id="Mat_11"]
+resource_name = "Obsidian stair placeholder"
+albedo_color = Color(0.012, 0.008, 0.025, 1)
+metallic = 0.48
+roughness = 0.28
+emission_enabled = true
+emission = Color(0.04, 0.01, 0.09, 1)
+emission_energy_multiplier = 0.18
+
+[sub_resource type="StandardMaterial3D" id="Mat_12"]
+resource_name = "Infinite darkness terminus"
+albedo_color = Color(0, 0, 0, 1)
+metallic = 0
+roughness = 1
+
+[sub_resource type="Animation" id="Animation_13"]
+resource_name = "RESET"
+length = 0.1
+
+[sub_resource type="Animation" id="Animation_14"]
+resource_name = "environmental_storm_cycle"
+length = 8.0
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("heartpeak__ground/Dais/CapturedStormLight/ChronitonRingA:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0.55, 0, 0.25), Vector3(0.55, 6.28319, 0.25)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("heartpeak__ground/Dais/CapturedStormLight/ChronitonRingB:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(1.2, 0.5, 0.85), Vector3(1.2, -5.78319, 0.85)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("heartpeak__ground/Dais/CapturedStormLight/ContainedCore:scale")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector3(0.82, 0.82, 0.82), Vector3(1.08, 1.08, 1.08), Vector3(0.9, 0.9, 0.9), Vector3(1.02, 1.02, 1.02), Vector3(0.82, 0.82, 0.82)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("heartpeak__ground/Dais/CapturedStormLight/StormLight:light_energy")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 2, 4, 6, 8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [3.5, 7.0, 4.0, 6.0, 3.5]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("heartpeak__spire_fold:rotation")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 4, 8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector3(0, -0.04, 0), Vector3(0, 0.04, 0), Vector3(0, -0.04, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_15"]
+_data = {&"RESET": SubResource("Animation_13"), &"environmental_storm_cycle": SubResource("Animation_14")}
+
+[sub_resource type="Environment" id="Environment_16"]
+background_mode = 1
+background_color = Color(0.008, 0.015, 0.04, 1)
+ambient_light_source = 3
+ambient_light_color = Color(0.28, 0.45, 0.68, 1)
+ambient_light_energy = 0.58
+fog_enabled = true
+fog_light_color = Color(0.10, 0.22, 0.38, 1)
+fog_light_energy = 0.7
+fog_density = 0.008
+fog_height = -8.0
+fog_height_density = 0.055
+
+[sub_resource type="BoxMesh" id="BoxMesh_17"]
+material = SubResource("Mat_1")
+size = Vector3(12, 1, 22)
+
+[sub_resource type="BoxShape3D" id="BoxShape_18"]
+size = Vector3(12, 1, 22)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_19"]
+material = SubResource("Mat_1")
+top_radius = 14
+bottom_radius = 14
+height = 1
+radial_segments = 64
+
+[sub_resource type="CylinderShape3D" id="CylinderShape_20"]
+radius = 14
+height = 1
+
+[sub_resource type="TorusMesh" id="TorusMesh_21"]
+material = SubResource("Mat_4")
+inner_radius = 11.7
+outer_radius = 11.86
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_22"]
+material = SubResource("Mat_4")
+inner_radius = 8.2
+outer_radius = 8.32
+rings = 64
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="BoxMesh_23"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_24"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_25"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_26"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_27"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_28"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_29"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_30"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_31"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_32"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_33"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_34"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_35"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_36"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_37"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_38"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_39"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_40"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_41"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="BoxMesh" id="BoxMesh_42"]
+material = SubResource("Mat_4")
+size = Vector3(2, 0.045, 0.22)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_43"]
+material = SubResource("Mat_3")
+top_radius = 2.15
+bottom_radius = 2.15
+height = 3
+radial_segments = 64
+
+[sub_resource type="CylinderShape3D" id="CylinderShape_44"]
+radius = 2.15
+height = 3
+
+[sub_resource type="TorusMesh" id="TorusMesh_45"]
+material = SubResource("Mat_5")
+inner_radius = 1.45
+outer_radius = 1.62
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_46"]
+material = SubResource("Mat_5")
+inner_radius = 1.72
+outer_radius = 1.88
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_47"]
+material = SubResource("Mat_5")
+inner_radius = 1.25
+outer_radius = 1.39
+rings = 64
+ring_segments = 12
+
+[sub_resource type="SphereMesh" id="SphereMesh_48"]
+material = SubResource("Mat_6")
+radius = 1.12
+height = 2.24
+radial_segments = 48
+rings = 24
+
+[sub_resource type="BoxMesh" id="BoxMesh_49"]
+material = SubResource("Mat_3")
+size = Vector3(3.6, 13, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_50"]
+size = Vector3(3.6, 13, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_51"]
+material = SubResource("Mat_3")
+size = Vector3(3.6, 13, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_52"]
+size = Vector3(3.6, 13, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_53"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_54"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_55"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_56"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_57"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_58"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_59"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_60"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_61"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_62"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_63"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_64"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_65"]
+material = SubResource("Mat_3")
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape_66"]
+size = Vector3(3, 2, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_67"]
+material = SubResource("Mat_2")
+size = Vector3(4.4, 0.42, 48)
+
+[sub_resource type="BoxShape3D" id="BoxShape_68"]
+size = Vector3(4.4, 0.42, 48)
+
+[sub_resource type="BoxShape3D" id="BoxShape_69"]
+size = Vector3(0.4, 2.8, 48)
+
+[sub_resource type="BoxShape3D" id="BoxShape_70"]
+size = Vector3(0.4, 2.8, 48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_71"]
+material = SubResource("Mat_4")
+size = Vector3(4.3, 0.035, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_72"]
+material = SubResource("Mat_4")
+size = Vector3(4.3, 0.035, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_73"]
+material = SubResource("Mat_4")
+size = Vector3(4.3, 0.035, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_74"]
+material = SubResource("Mat_4")
+size = Vector3(4.3, 0.035, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_75"]
+material = SubResource("Mat_4")
+size = Vector3(4.3, 0.035, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_76"]
+material = SubResource("Mat_7")
+size = Vector3(14, 24, 35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_77"]
+material = SubResource("Mat_7")
+size = Vector3(14, 27, 42)
+
+[sub_resource type="BoxMesh" id="BoxMesh_78"]
+material = SubResource("Mat_7")
+size = Vector3(18, 30, 30)
+
+[sub_resource type="BoxMesh" id="BoxMesh_79"]
+material = SubResource("Mat_7")
+size = Vector3(16, 28, 34)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_80"]
+material = SubResource("Mat_8")
+top_radius = 0.18
+bottom_radius = 3.8
+height = 18
+radial_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_81"]
+material = SubResource("Mat_9")
+inner_radius = 2.4
+outer_radius = 2.52
+rings = 64
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="BoxMesh_82"]
+material = SubResource("Mat_3")
+size = Vector3(5.2, 0.55, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape_83"]
+size = Vector3(5.2, 0.55, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape_84"]
+size = Vector3(0.35, 2.4, 36)
+
+[sub_resource type="BoxShape3D" id="BoxShape_85"]
+size = Vector3(0.35, 2.4, 36)
+
+[sub_resource type="BoxMesh" id="BoxMesh_86"]
+material = SubResource("Mat_10")
+size = Vector3(4.4, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_87"]
+material = SubResource("Mat_10")
+size = Vector3(4.12, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_88"]
+material = SubResource("Mat_10")
+size = Vector3(3.84, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_89"]
+material = SubResource("Mat_10")
+size = Vector3(3.56, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_90"]
+material = SubResource("Mat_10")
+size = Vector3(3.28, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_91"]
+material = SubResource("Mat_10")
+size = Vector3(3, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_92"]
+material = SubResource("Mat_10")
+size = Vector3(2.72, 0.035, 2.2)
+
+[sub_resource type="BoxMesh" id="BoxMesh_93"]
+material = SubResource("Mat_3")
+size = Vector3(44, 1, 48)
+
+[sub_resource type="BoxShape3D" id="BoxShape_94"]
+size = Vector3(44, 1, 48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_95"]
+material = SubResource("Mat_7")
+size = Vector3(46, 22, 5)
+
+[sub_resource type="BoxShape3D" id="BoxShape_96"]
+size = Vector3(46, 22, 5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_97"]
+material = SubResource("Mat_7")
+size = Vector3(5, 20, 48)
+
+[sub_resource type="BoxShape3D" id="BoxShape_98"]
+size = Vector3(5, 20, 48)
+
+[sub_resource type="BoxMesh" id="BoxMesh_99"]
+material = SubResource("Mat_7")
+size = Vector3(5, 20, 32)
+
+[sub_resource type="BoxShape3D" id="BoxShape_100"]
+size = Vector3(5, 20, 32)
+
+[sub_resource type="BoxMesh" id="BoxMesh_101"]
+material = SubResource("Mat_7")
+size = Vector3(13, 5, 12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_102"]
+material = SubResource("Mat_7")
+size = Vector3(13, 5, 12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_103"]
+material = SubResource("Mat_7")
+size = Vector3(13, 5, 12)
+
+[sub_resource type="BoxMesh" id="BoxMesh_104"]
+material = SubResource("Mat_7")
+size = Vector3(13, 5, 12)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_105"]
+material = SubResource("Mat_8")
+top_radius = 0.25
+bottom_radius = 5.2
+height = 15
+radial_segments = 12
+
+[sub_resource type="CylinderShape3D" id="CylinderShape_106"]
+radius = 4.2
+height = 15
+
+[sub_resource type="TorusMesh" id="TorusMesh_107"]
+material = SubResource("Mat_9")
+inner_radius = 3.9999999999999996
+outer_radius = 4.199999999999999
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_108"]
+material = SubResource("Mat_9")
+inner_radius = 3.3799999999999994
+outer_radius = 3.5799999999999996
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_109"]
+material = SubResource("Mat_9")
+inner_radius = 2.7599999999999993
+outer_radius = 2.9599999999999995
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_110"]
+material = SubResource("Mat_9")
+inner_radius = 2.1399999999999997
+outer_radius = 2.34
+rings = 64
+ring_segments = 12
+
+[sub_resource type="TorusMesh" id="TorusMesh_111"]
+material = SubResource("Mat_9")
+inner_radius = 1.5199999999999996
+outer_radius = 1.7199999999999998
+rings = 64
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="BoxMesh_112"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_113"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_114"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_115"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_116"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_117"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_118"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_119"]
+material = SubResource("Mat_9")
+size = Vector3(0.1, 10, 0.1)
+
+[sub_resource type="TorusMesh" id="TorusMesh_120"]
+material = SubResource("Mat_9")
+inner_radius = 7.0
+outer_radius = 7.09
+rings = 64
+ring_segments = 12
+
+[sub_resource type="BoxMesh" id="BoxMesh_121"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 7, 5.8)
+
+[sub_resource type="BoxMesh" id="BoxMesh_122"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 6.5, 5.35)
+
+[sub_resource type="BoxMesh" id="BoxMesh_123"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 6, 4.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_124"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 5.5, 4.45)
+
+[sub_resource type="BoxMesh" id="BoxMesh_125"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 5, 4)
+
+[sub_resource type="BoxMesh" id="BoxMesh_126"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 4.5, 3.55)
+
+[sub_resource type="BoxMesh" id="BoxMesh_127"]
+material = SubResource("Mat_10")
+size = Vector3(0.045, 4, 3.1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_128"]
+material = SubResource("Mat_3")
+size = Vector3(12, 1, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_129"]
+size = Vector3(12, 1, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_130"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_131"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_132"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_133"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_134"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_135"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_136"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_137"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_138"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_139"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_140"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_141"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_142"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_143"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_144"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_145"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_146"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_147"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_148"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_149"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_150"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_151"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_152"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_153"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_154"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_155"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_156"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_157"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_158"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_159"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_160"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_161"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_162"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_163"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_164"]
+material = SubResource("Mat_11")
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxShape3D" id="BoxShape_165"]
+size = Vector3(1.25, 0.6, 6)
+
+[sub_resource type="BoxMesh" id="BoxMesh_166"]
+material = SubResource("Mat_11")
+size = Vector3(23, 12, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape_167"]
+size = Vector3(23, 12, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_168"]
+material = SubResource("Mat_11")
+size = Vector3(23, 12, 1)
+
+[sub_resource type="BoxShape3D" id="BoxShape_169"]
+size = Vector3(23, 12, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_170"]
+material = SubResource("Mat_12")
+size = Vector3(1, 12, 7)
+
+
+[node name="HeartpeakProvisionalStudy" type="Node3D"]
+metadata/_codex_record = "proposed.loc.heartpeak#environment"
+metadata/_codex_scene = "scene.codex_heartpeak"
+metadata/_codex_export_sha256 = "ca97c7e201c7e8b4fdb1bbc76c86bcef4ca79ec160123eeb15ef1f3f39d61b72"
+metadata/_status = "provisional; non-canonical spatial study"
+
+[node name="FrozenAir" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_16")
+
+[node name="FrozenMoonlight" type="DirectionalLight3D" parent="."]
+rotation = Vector3(-1.0, -0.55, 0)
+light_color = Color(0.58, 0.78, 1, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="char__jorik" parent="." instance=ExtResource("1_player")]
+position = Vector3(0, 0.55, 18)
+metadata/_role = "existing Codex player instance; temporary F6 explorer"
+
+[node name="heartpeak__ground" type="Node3D" parent="."]
+
+[node name="CloudPlazaApproach" type="StaticBody3D" parent="heartpeak__ground"]
+position = Vector3(0, 0, 11)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__ground/CloudPlazaApproach"]
+mesh = SubResource("BoxMesh_17")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__ground/CloudPlazaApproach"]
+shape = SubResource("BoxShape_18")
+
+[node name="Dais" type="StaticBody3D" parent="heartpeak__ground"]
+position = Vector3(0, 0, -5)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+mesh = SubResource("CylinderMesh_19")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__ground/Dais"]
+shape = SubResource("CylinderShape_20")
+
+[node name="HarmonicSigilOuter" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(0, 0.53, 0)
+mesh = SubResource("TorusMesh_21")
+
+[node name="HarmonicSigilInner" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(0, 0.54, 0)
+mesh = SubResource("TorusMesh_22")
+
+[node name="HarmonicRune_00" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(10, 0.55, 0)
+rotation = Vector3(0, -0, 0)
+mesh = SubResource("BoxMesh_23")
+
+[node name="HarmonicRune_01" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(9.51057, 0.55, 3.09017)
+rotation = Vector3(0, -0.314159, 0)
+mesh = SubResource("BoxMesh_24")
+
+[node name="HarmonicRune_02" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(8.09017, 0.55, 5.87785)
+rotation = Vector3(0, -0.628319, 0)
+mesh = SubResource("BoxMesh_25")
+
+[node name="HarmonicRune_03" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(5.87785, 0.55, 8.09017)
+rotation = Vector3(0, -0.942478, 0)
+mesh = SubResource("BoxMesh_26")
+
+[node name="HarmonicRune_04" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(3.09017, 0.55, 9.51057)
+rotation = Vector3(0, -1.25664, 0)
+mesh = SubResource("BoxMesh_27")
+
+[node name="HarmonicRune_05" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(6.12323e-16, 0.55, 10)
+rotation = Vector3(0, -1.5708, 0)
+mesh = SubResource("BoxMesh_28")
+
+[node name="HarmonicRune_06" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-3.09017, 0.55, 9.51057)
+rotation = Vector3(0, -1.88496, 0)
+mesh = SubResource("BoxMesh_29")
+
+[node name="HarmonicRune_07" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-5.87785, 0.55, 8.09017)
+rotation = Vector3(0, -2.19911, 0)
+mesh = SubResource("BoxMesh_30")
+
+[node name="HarmonicRune_08" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-8.09017, 0.55, 5.87785)
+rotation = Vector3(0, -2.51327, 0)
+mesh = SubResource("BoxMesh_31")
+
+[node name="HarmonicRune_09" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-9.51057, 0.55, 3.09017)
+rotation = Vector3(0, -2.82743, 0)
+mesh = SubResource("BoxMesh_32")
+
+[node name="HarmonicRune_10" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-10, 0.55, 1.22465e-15)
+rotation = Vector3(0, -3.14159, 0)
+mesh = SubResource("BoxMesh_33")
+
+[node name="HarmonicRune_11" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-9.51057, 0.55, -3.09017)
+rotation = Vector3(0, -3.45575, 0)
+mesh = SubResource("BoxMesh_34")
+
+[node name="HarmonicRune_12" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-8.09017, 0.55, -5.87785)
+rotation = Vector3(0, -3.76991, 0)
+mesh = SubResource("BoxMesh_35")
+
+[node name="HarmonicRune_13" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-5.87785, 0.55, -8.09017)
+rotation = Vector3(0, -4.08407, 0)
+mesh = SubResource("BoxMesh_36")
+
+[node name="HarmonicRune_14" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-3.09017, 0.55, -9.51057)
+rotation = Vector3(0, -4.39823, 0)
+mesh = SubResource("BoxMesh_37")
+
+[node name="HarmonicRune_15" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(-1.83697e-15, 0.55, -10)
+rotation = Vector3(0, -4.71239, 0)
+mesh = SubResource("BoxMesh_38")
+
+[node name="HarmonicRune_16" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(3.09017, 0.55, -9.51057)
+rotation = Vector3(0, -5.02655, 0)
+mesh = SubResource("BoxMesh_39")
+
+[node name="HarmonicRune_17" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(5.87785, 0.55, -8.09017)
+rotation = Vector3(0, -5.34071, 0)
+mesh = SubResource("BoxMesh_40")
+
+[node name="HarmonicRune_18" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(8.09017, 0.55, -5.87785)
+rotation = Vector3(0, -5.65487, 0)
+mesh = SubResource("BoxMesh_41")
+
+[node name="HarmonicRune_19" type="MeshInstance3D" parent="heartpeak__ground/Dais"]
+position = Vector3(9.51057, 0.55, -3.09017)
+rotation = Vector3(0, -5.96903, 0)
+mesh = SubResource("BoxMesh_42")
+
+[node name="BlueIcePlinth" type="StaticBody3D" parent="heartpeak__ground/Dais"]
+position = Vector3(0, 2, -0)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__ground/Dais/BlueIcePlinth"]
+mesh = SubResource("CylinderMesh_43")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__ground/Dais/BlueIcePlinth"]
+shape = SubResource("CylinderShape_44")
+
+[node name="CapturedStormLight" type="Node3D" parent="heartpeak__ground/Dais"]
+position = Vector3(0, 5.4, 0)
+
+[node name="ChronitonRingA" type="MeshInstance3D" parent="heartpeak__ground/Dais/CapturedStormLight"]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0.55, 0, 0.25)
+mesh = SubResource("TorusMesh_45")
+
+[node name="ChronitonRingB" type="MeshInstance3D" parent="heartpeak__ground/Dais/CapturedStormLight"]
+position = Vector3(0, 0, 0)
+rotation = Vector3(1.2, 0.5, 0.85)
+mesh = SubResource("TorusMesh_46")
+
+[node name="ChronitonRingC" type="MeshInstance3D" parent="heartpeak__ground/Dais/CapturedStormLight"]
+position = Vector3(0, 0, 0)
+rotation = Vector3(2, 0.2, 1.1)
+mesh = SubResource("TorusMesh_47")
+
+[node name="ContainedCore" type="MeshInstance3D" parent="heartpeak__ground/Dais/CapturedStormLight"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("SphereMesh_48")
+
+[node name="StormLight" type="OmniLight3D" parent="heartpeak__ground/Dais/CapturedStormLight"]
+light_color = Color(0.26, 0.50, 1, 1)
+light_energy = 3.5
+omni_range = 18.0
+shadow_enabled = true
+
+[node name="heartpeak__glacial_arch" type="Node3D" parent="."]
+
+[node name="WestPier" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(-5.2, 6.5, -20)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/WestPier"]
+mesh = SubResource("BoxMesh_49")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/WestPier"]
+shape = SubResource("BoxShape_50")
+
+[node name="EastPier" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(5.2, 6.5, -20)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/EastPier"]
+mesh = SubResource("BoxMesh_51")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/EastPier"]
+shape = SubResource("BoxShape_52")
+
+[node name="Crown_0" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(5.2, 12.4, -20)
+rotation = Vector3(0, 0, -1.5708)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_0"]
+mesh = SubResource("BoxMesh_53")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_0"]
+shape = SubResource("BoxShape_54")
+
+[node name="Crown_1" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(4.50333, 14.8, -20)
+rotation = Vector3(0, 0, -1.0472)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_1"]
+mesh = SubResource("BoxMesh_55")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_1"]
+shape = SubResource("BoxShape_56")
+
+[node name="Crown_2" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(2.6, 16.5569, -20)
+rotation = Vector3(0, 0, -0.523599)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_2"]
+mesh = SubResource("BoxMesh_57")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_2"]
+shape = SubResource("BoxShape_58")
+
+[node name="Crown_3" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(3.18408e-16, 17.2, -20)
+rotation = Vector3(0, 0, 0)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_3"]
+mesh = SubResource("BoxMesh_59")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_3"]
+shape = SubResource("BoxShape_60")
+
+[node name="Crown_4" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(-2.6, 16.5569, -20)
+rotation = Vector3(0, 0, 0.523599)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_4"]
+mesh = SubResource("BoxMesh_61")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_4"]
+shape = SubResource("BoxShape_62")
+
+[node name="Crown_5" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(-4.50333, 14.8, -20)
+rotation = Vector3(0, 0, 1.0472)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_5"]
+mesh = SubResource("BoxMesh_63")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_5"]
+shape = SubResource("BoxShape_64")
+
+[node name="Crown_6" type="StaticBody3D" parent="heartpeak__glacial_arch"]
+position = Vector3(-5.2, 12.4, -20)
+rotation = Vector3(0, 0, 1.5708)
+
+[node name="Visual" type="MeshInstance3D" parent="heartpeak__glacial_arch/Crown_6"]
+mesh = SubResource("BoxMesh_65")
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__glacial_arch/Crown_6"]
+shape = SubResource("BoxShape_66")
+
+[node name="TransparentIceCauseway" type="Node3D" parent="."]
+
+[node name="PureTransparentIce" type="StaticBody3D" parent="TransparentIceCauseway"]
+position = Vector3(0, -0.21, -45)
+
+[node name="Visual" type="MeshInstance3D" parent="TransparentIceCauseway/PureTransparentIce"]
+mesh = SubResource("BoxMesh_67")
+
+[node name="Collision" type="CollisionShape3D" parent="TransparentIceCauseway/PureTransparentIce"]
+shape = SubResource("BoxShape_68")
+
+[node name="InvisibleSafetyWest" type="StaticBody3D" parent="TransparentIceCauseway"]
+position = Vector3(-2.4, 1.15, -45)
+
+[node name="Collision" type="CollisionShape3D" parent="TransparentIceCauseway/InvisibleSafetyWest"]
+shape = SubResource("BoxShape_69")
+
+[node name="InvisibleSafetyEast" type="StaticBody3D" parent="TransparentIceCauseway"]
+position = Vector3(2.4, 1.15, -45)
+
+[node name="Collision" type="CollisionShape3D" parent="TransparentIceCauseway/InvisibleSafetyEast"]
+shape = SubResource("BoxShape_70")
+
+[node name="FrozenSeam_27" type="MeshInstance3D" parent="TransparentIceCauseway"]
+position = Vector3(0, 0.035, -27)
+mesh = SubResource("BoxMesh_71")
+
+[node name="FrozenSeam_37" type="MeshInstance3D" parent="TransparentIceCauseway"]
+position = Vector3(0, 0.035, -37)
+mesh = SubResource("BoxMesh_72")
+
+[node name="FrozenSeam_47" type="MeshInstance3D" parent="TransparentIceCauseway"]
+position = Vector3(0, 0.035, -47)
+mesh = SubResource("BoxMesh_73")
+
+[node name="FrozenSeam_57" type="MeshInstance3D" parent="TransparentIceCauseway"]
+position = Vector3(0, 0.035, -57)
+mesh = SubResource("BoxMesh_74")
+
+[node name="FrozenSeam_67" type="MeshInstance3D" parent="TransparentIceCauseway"]
+position = Vector3(0, 0.035, -67)
+mesh = SubResource("BoxMesh_75")
+
+[node name="FathomlessChasm" type="Node3D" parent="."]
+
+[node name="MountainCoreMass_0" type="MeshInstance3D" parent="FathomlessChasm"]
+position = Vector3(-15, -18, -43)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_76")
+
+[node name="MountainCoreMass_1" type="MeshInstance3D" parent="FathomlessChasm"]
+position = Vector3(15, -18, -48)
+rotation = Vector3(0, 0.12, 0.08)
+mesh = SubResource("BoxMesh_77")
+
+[node name="MountainCoreMass_2" type="MeshInstance3D" parent="FathomlessChasm"]
+position = Vector3(-18, -18, -77)
+rotation = Vector3(0, 0.24, 0)
+mesh = SubResource("BoxMesh_78")
+
+[node name="MountainCoreMass_3" type="MeshInstance3D" parent="FathomlessChasm"]
+position = Vector3(17, -18, -84)
+rotation = Vector3(0, 0.36, 0.08)
+mesh = SubResource("BoxMesh_79")
+
+[node name="ProvisionalFrozenLightDescent_NON_CANON" type="Node3D" parent="."]
+
+[node name="WalkableDescentRamp" type="StaticBody3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -7, -84)
+rotation = Vector3(-0.4, 0, 0)
+
+[node name="Visual" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON/WalkableDescentRamp"]
+mesh = SubResource("BoxMesh_82")
+
+[node name="Collision" type="CollisionShape3D" parent="ProvisionalFrozenLightDescent_NON_CANON/WalkableDescentRamp"]
+shape = SubResource("BoxShape_83")
+
+[node name="RampSafetyWest" type="StaticBody3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(-2.75, -5.9, -84)
+rotation = Vector3(-0.4, 0, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="ProvisionalFrozenLightDescent_NON_CANON/RampSafetyWest"]
+shape = SubResource("BoxShape_84")
+
+[node name="RampSafetyEast" type="StaticBody3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(2.75, -5.9, -84)
+rotation = Vector3(-0.4, 0, 0)
+
+[node name="Collision" type="CollisionShape3D" parent="ProvisionalFrozenLightDescent_NON_CANON/RampSafetyEast"]
+shape = SubResource("BoxShape_85")
+
+[node name="FrozenLightLayer_0" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -0.4, -68.8)
+rotation = Vector3(-0.4, 0, 0)
+mesh = SubResource("BoxMesh_86")
+
+[node name="FrozenLightLayer_1" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -2.35, -73.25)
+rotation = Vector3(-0.4, 0.025, 0)
+mesh = SubResource("BoxMesh_87")
+
+[node name="FrozenLightLayer_2" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -4.3, -77.7)
+rotation = Vector3(-0.4, 0.05, 0)
+mesh = SubResource("BoxMesh_88")
+
+[node name="FrozenLightLayer_3" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -6.25, -82.15)
+rotation = Vector3(-0.4, 0.075, 0)
+mesh = SubResource("BoxMesh_89")
+
+[node name="FrozenLightLayer_4" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -8.2, -86.6)
+rotation = Vector3(-0.4, 0.1, 0)
+mesh = SubResource("BoxMesh_90")
+
+[node name="FrozenLightLayer_5" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -10.15, -91.05)
+rotation = Vector3(-0.4, 0.125, 0)
+mesh = SubResource("BoxMesh_91")
+
+[node name="FrozenLightLayer_6" type="MeshInstance3D" parent="ProvisionalFrozenLightDescent_NON_CANON"]
+position = Vector3(0, -12.1, -95.5)
+rotation = Vector3(-0.4, 0.15, 0)
+mesh = SubResource("BoxMesh_92")
+
+[node name="HeartpeakCavern" type="Node3D" parent="."]
+
+[node name="IcyCavernFloor" type="StaticBody3D" parent="HeartpeakCavern"]
+position = Vector3(0, -14.5, -122)
+
+[node name="Visual" type="MeshInstance3D" parent="HeartpeakCavern/IcyCavernFloor"]
+mesh = SubResource("BoxMesh_93")
+
+[node name="Collision" type="CollisionShape3D" parent="HeartpeakCavern/IcyCavernFloor"]
+shape = SubResource("BoxShape_94")
+
+[node name="heartpeak__cavern_wall_north" type="StaticBody3D" parent="HeartpeakCavern"]
+position = Vector3(0, -4, -147)
+
+[node name="Visual" type="MeshInstance3D" parent="HeartpeakCavern/heartpeak__cavern_wall_north"]
+mesh = SubResource("BoxMesh_95")
+
+[node name="Collision" type="CollisionShape3D" parent="HeartpeakCavern/heartpeak__cavern_wall_north"]
+shape = SubResource("BoxShape_96")
+
+[node name="CavernMountainWest" type="StaticBody3D" parent="HeartpeakCavern"]
+position = Vector3(-24, -5, -122)
+
+[node name="Visual" type="MeshInstance3D" parent="HeartpeakCavern/CavernMountainWest"]
+mesh = SubResource("BoxMesh_97")
+
+[node name="Collision" type="CollisionShape3D" parent="HeartpeakCavern/CavernMountainWest"]
+shape = SubResource("BoxShape_98")
+
+[node name="CavernMountainEast" type="StaticBody3D" parent="HeartpeakCavern"]
+position = Vector3(24, -5, -132)
+
+[node name="Visual" type="MeshInstance3D" parent="HeartpeakCavern/CavernMountainEast"]
+mesh = SubResource("BoxMesh_99")
+
+[node name="Collision" type="CollisionShape3D" parent="HeartpeakCavern/CavernMountainEast"]
+shape = SubResource("BoxShape_100")
+
+[node name="CavernVaultMass_0" type="MeshInstance3D" parent="HeartpeakCavern"]
+position = Vector3(-16, 7, -112)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_101")
+
+[node name="CavernVaultMass_1" type="MeshInstance3D" parent="HeartpeakCavern"]
+position = Vector3(17, 7, -124)
+rotation = Vector3(0, 0.13, 0.1)
+mesh = SubResource("BoxMesh_102")
+
+[node name="CavernVaultMass_2" type="MeshInstance3D" parent="HeartpeakCavern"]
+position = Vector3(-12, 7, -141)
+rotation = Vector3(0, 0.26, 0)
+mesh = SubResource("BoxMesh_103")
+
+[node name="CavernVaultMass_3" type="MeshInstance3D" parent="HeartpeakCavern"]
+position = Vector3(13, 7, -143)
+rotation = Vector3(0, 0.39, 0.1)
+mesh = SubResource("BoxMesh_104")
+
+[node name="heartpeak__heartpeak_spire" type="Node3D" parent="."]
+position = Vector3(0, -13.5, -123)
+
+[node name="ColdDarkMetalApex" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+mesh = SubResource("CylinderMesh_105")
+
+[node name="SpireCollision" type="StaticBody3D" parent="heartpeak__heartpeak_spire"]
+
+[node name="Collision" type="CollisionShape3D" parent="heartpeak__heartpeak_spire/SpireCollision"]
+shape = SubResource("CylinderShape_106")
+
+[node name="LatticeRing_0" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, -5.2, 0)
+mesh = SubResource("TorusMesh_107")
+
+[node name="LatticeRing_1" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, -2.7, 0)
+mesh = SubResource("TorusMesh_108")
+
+[node name="LatticeRing_2" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, -0.2, 0)
+mesh = SubResource("TorusMesh_109")
+
+[node name="LatticeRing_3" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, 2.3, 0)
+mesh = SubResource("TorusMesh_110")
+
+[node name="LatticeRing_4" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, 4.8, 0)
+mesh = SubResource("TorusMesh_111")
+
+[node name="LatticeStrand_0" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(2.8, -1.5, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_112")
+
+[node name="LatticeStrand_1" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(1.9799, -1.5, 1.9799)
+rotation = Vector3(0, 0, 0.0848528)
+mesh = SubResource("BoxMesh_113")
+
+[node name="LatticeStrand_2" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(1.71451e-16, -1.5, 2.8)
+rotation = Vector3(0, 0, 0.12)
+mesh = SubResource("BoxMesh_114")
+
+[node name="LatticeStrand_3" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(-1.9799, -1.5, 1.9799)
+rotation = Vector3(0, 0, 0.0848528)
+mesh = SubResource("BoxMesh_115")
+
+[node name="LatticeStrand_4" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(-2.8, -1.5, 3.42901e-16)
+rotation = Vector3(0, 0, 1.46958e-17)
+mesh = SubResource("BoxMesh_116")
+
+[node name="LatticeStrand_5" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(-1.9799, -1.5, -1.9799)
+rotation = Vector3(0, 0, -0.0848528)
+mesh = SubResource("BoxMesh_117")
+
+[node name="LatticeStrand_6" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(-5.14352e-16, -1.5, -2.8)
+rotation = Vector3(0, 0, -0.12)
+mesh = SubResource("BoxMesh_118")
+
+[node name="LatticeStrand_7" type="MeshInstance3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(1.9799, -1.5, -1.9799)
+rotation = Vector3(0, 0, -0.0848528)
+mesh = SubResource("BoxMesh_119")
+
+[node name="ContainedInternalResonance" type="OmniLight3D" parent="heartpeak__heartpeak_spire"]
+position = Vector3(0, 0, 0)
+light_color = Color(0.06, 0.58, 1, 1)
+light_energy = 4.5
+omni_range = 17.0
+shadow_enabled = true
+
+[node name="SpireReadabilityRing" type="MeshInstance3D" parent="HeartpeakCavern"]
+position = Vector3(0, -13.95, -123)
+mesh = SubResource("TorusMesh_120")
+
+[node name="heartpeak__spire_fold" type="Node3D" parent="."]
+position = Vector3(10, -9.6, -123)
+metadata/_effect = "non-interactive visual fold; physical connection is provisional"
+
+[node name="FoldLayer_0" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0, 0, 0)
+rotation = Vector3(0, 0, 0)
+mesh = SubResource("BoxMesh_121")
+
+[node name="FoldLayer_1" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.11, 0, 0)
+rotation = Vector3(0.025, 0, 0.018)
+mesh = SubResource("BoxMesh_122")
+
+[node name="FoldLayer_2" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.22, 0, 0)
+rotation = Vector3(0.05, 0, 0.036)
+mesh = SubResource("BoxMesh_123")
+
+[node name="FoldLayer_3" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.33, 0, 0)
+rotation = Vector3(0.075, 0, 0.054)
+mesh = SubResource("BoxMesh_124")
+
+[node name="FoldLayer_4" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.44, 0, 0)
+rotation = Vector3(0.1, 0, 0.072)
+mesh = SubResource("BoxMesh_125")
+
+[node name="FoldLayer_5" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.55, 0, 0)
+rotation = Vector3(0.125, 0, 0.09)
+mesh = SubResource("BoxMesh_126")
+
+[node name="FoldLayer_6" type="MeshInstance3D" parent="heartpeak__spire_fold"]
+position = Vector3(0.66, 0, 0)
+rotation = Vector3(0.15, 0, 0.108)
+mesh = SubResource("BoxMesh_127")
+
+[node name="FoldApproach" type="StaticBody3D" parent="HeartpeakCavern"]
+position = Vector3(12, -14.5, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="HeartpeakCavern/FoldApproach"]
+mesh = SubResource("BoxMesh_128")
+
+[node name="Collision" type="CollisionShape3D" parent="HeartpeakCavern/FoldApproach"]
+shape = SubResource("BoxShape_129")
+
+[node name="ObsidianStairwell" type="Node3D" parent="."]
+metadata/_connection = "exploratory traversal assumption, not manuscript canon"
+
+[node name="ObsidianStep_00" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(17, -14.3, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_00"]
+mesh = SubResource("BoxMesh_130")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_00"]
+shape = SubResource("BoxShape_131")
+
+[node name="ObsidianStep_01" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(18.15, -14.73, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_01"]
+mesh = SubResource("BoxMesh_132")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_01"]
+shape = SubResource("BoxShape_133")
+
+[node name="ObsidianStep_02" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(19.3, -15.16, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_02"]
+mesh = SubResource("BoxMesh_134")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_02"]
+shape = SubResource("BoxShape_135")
+
+[node name="ObsidianStep_03" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(20.45, -15.59, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_03"]
+mesh = SubResource("BoxMesh_136")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_03"]
+shape = SubResource("BoxShape_137")
+
+[node name="ObsidianStep_04" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(21.6, -16.02, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_04"]
+mesh = SubResource("BoxMesh_138")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_04"]
+shape = SubResource("BoxShape_139")
+
+[node name="ObsidianStep_05" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(22.75, -16.45, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_05"]
+mesh = SubResource("BoxMesh_140")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_05"]
+shape = SubResource("BoxShape_141")
+
+[node name="ObsidianStep_06" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(23.9, -16.88, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_06"]
+mesh = SubResource("BoxMesh_142")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_06"]
+shape = SubResource("BoxShape_143")
+
+[node name="ObsidianStep_07" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(25.05, -17.31, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_07"]
+mesh = SubResource("BoxMesh_144")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_07"]
+shape = SubResource("BoxShape_145")
+
+[node name="ObsidianStep_08" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(26.2, -17.74, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_08"]
+mesh = SubResource("BoxMesh_146")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_08"]
+shape = SubResource("BoxShape_147")
+
+[node name="ObsidianStep_09" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(27.35, -18.17, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_09"]
+mesh = SubResource("BoxMesh_148")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_09"]
+shape = SubResource("BoxShape_149")
+
+[node name="ObsidianStep_10" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(28.5, -18.6, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_10"]
+mesh = SubResource("BoxMesh_150")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_10"]
+shape = SubResource("BoxShape_151")
+
+[node name="ObsidianStep_11" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(29.65, -19.03, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_11"]
+mesh = SubResource("BoxMesh_152")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_11"]
+shape = SubResource("BoxShape_153")
+
+[node name="ObsidianStep_12" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(30.8, -19.46, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_12"]
+mesh = SubResource("BoxMesh_154")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_12"]
+shape = SubResource("BoxShape_155")
+
+[node name="ObsidianStep_13" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(31.95, -19.89, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_13"]
+mesh = SubResource("BoxMesh_156")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_13"]
+shape = SubResource("BoxShape_157")
+
+[node name="ObsidianStep_14" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(33.1, -20.32, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_14"]
+mesh = SubResource("BoxMesh_158")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_14"]
+shape = SubResource("BoxShape_159")
+
+[node name="ObsidianStep_15" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(34.25, -20.75, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_15"]
+mesh = SubResource("BoxMesh_160")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_15"]
+shape = SubResource("BoxShape_161")
+
+[node name="ObsidianStep_16" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(35.4, -21.18, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_16"]
+mesh = SubResource("BoxMesh_162")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_16"]
+shape = SubResource("BoxShape_163")
+
+[node name="ObsidianStep_17" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(36.55, -21.61, -123)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/ObsidianStep_17"]
+mesh = SubResource("BoxMesh_164")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/ObsidianStep_17"]
+shape = SubResource("BoxShape_165")
+
+[node name="StairwellNorthWall" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(27, -18, -126.6)
+rotation = Vector3(0, 0, -0.34)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/StairwellNorthWall"]
+mesh = SubResource("BoxMesh_166")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/StairwellNorthWall"]
+shape = SubResource("BoxShape_167")
+
+[node name="StairwellSouthWall" type="StaticBody3D" parent="ObsidianStairwell"]
+position = Vector3(27, -18, -119.4)
+rotation = Vector3(0, 0, -0.34)
+
+[node name="Visual" type="MeshInstance3D" parent="ObsidianStairwell/StairwellSouthWall"]
+mesh = SubResource("BoxMesh_168")
+
+[node name="Collision" type="CollisionShape3D" parent="ObsidianStairwell/StairwellSouthWall"]
+shape = SubResource("BoxShape_169")
+
+[node name="DescendingDarkness" type="MeshInstance3D" parent="ObsidianStairwell"]
+position = Vector3(38, -22, -123)
+mesh = SubResource("BoxMesh_170")
+
+[node name="StairwellGlow" type="OmniLight3D" parent="ObsidianStairwell"]
+position = Vector3(19, -12, -123)
+light_color = Color(0.25, 0.18, 0.62, 1)
+light_energy = 2.0
+omni_range = 13.0
+
+[node name="EnvironmentalAnimation" type="AnimationPlayer" parent="."]
+libraries = {&"": SubResource("AnimationLibrary_15")}
+autoplay = "environmental_storm_cycle"
+
+[node name="StudyLabel" type="Label3D" parent="."]
+position = Vector3(0, 3.5, 15)
+text = "HEARTPEAK — PROVISIONAL MANUSCRIPT STUDY"
+font_size = 18
+modulate = Color(0.72, 0.9, 1, 1)
+outline_size = 4
+outline_modulate = Color(0.01, 0.02, 0.06, 1)
+billboard = 1
+
+[node name="RampAssumptionLabel" type="Label3D" parent="."]
+position = Vector3(0, 3.0, -69)
+text = "NON-CANON TRAVERSAL ASSUMPTION\nwalkable frozen-light descent"
+font_size = 18
+modulate = Color(0.72, 0.9, 1, 1)
+outline_size = 4
+outline_modulate = Color(0.01, 0.02, 0.06, 1)
+billboard = 1
+
+[node name="FoldLabel" type="Label3D" parent="."]
+position = Vector3(10, -5.0, -123)
+text = "SHIMMERING FOLD — VISUAL ONLY\nwalk through to provisional connected stairwell"
+font_size = 18
+modulate = Color(0.72, 0.9, 1, 1)
+outline_size = 4
+outline_modulate = Color(0.01, 0.02, 0.06, 1)
+billboard = 1

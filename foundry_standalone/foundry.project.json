@@ -1,0 +1,9 @@
+{
+  "schema": "engain.foundry_installation.v1",
+  "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+  "project_id": "godot_foundry_standalone_acceptance",
+  "installation_id": "d64b6ff9-984d-5fd5-8d40-16c8bd3a7849",
+  "project_root": "/mnt/data-drive/engain_acceptance/foundry_standalone",
+  "hermes_profile": "foundry",
+  "dragon_cooperation": "none"
+}

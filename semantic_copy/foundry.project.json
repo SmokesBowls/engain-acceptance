@@ -1,0 +1,9 @@
+{
+  "schema": "engain.foundry_installation.v1",
+  "actor_id": "e7feb354-9f35-52de-a4e6-b394ee54e426",
+  "project_id": "godot_semantic_acceptance",
+  "installation_id": "079c1502-4313-51ce-9d6d-5357a7462e9e",
+  "project_root": "/mnt/data-drive/engain_acceptance/semantic_copy",
+  "hermes_profile": "foundry",
+  "dragon_cooperation": "dragon_manifest"
+}

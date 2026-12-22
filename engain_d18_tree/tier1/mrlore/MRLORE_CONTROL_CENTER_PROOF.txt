@@ -1,0 +1,39 @@
+required_fields.py
+  gate_contract_and_source_valid ........ TRUE - Contract, source, tier, and lane are valid
+  gate_scene_and_source_present ......... TRUE - scene_id and source_text_id are present and valid
+  gate_claims_array_present ............. TRUE - claims array is present and valid
+  gate_human_review_required_present .... TRUE - human_review_required is present and boolean
+required_fields.py RESULT: TRUE
+
+enum_values_valid.py
+  gate_review_status_valid .............. TRUE - review_status is valid
+  gate_canon_status_valid ............... TRUE - canon_status is valid
+enum_values_valid.py RESULT: TRUE
+
+claims_structure.py
+  gate_claims_structure_valid ........... TRUE - All claims have valid structure with required source_span
+claims_structure.py RESULT: TRUE
+
+contradictions_valid_if_present.py
+  gate_contradictions_valid_if_present .. SKIPPED - contradictions inspected: optional field absent, no claim made
+contradictions_valid_if_present.py RESULT: TRUE
+
+no_lane_theft_in_packet.py
+  gate_no_lane_theft_in_packet .......... TRUE - Packet is clean of spatial, affect, AP, quest, inventory, health, and render authority keys
+no_lane_theft_in_packet.py RESULT: TRUE
+
+no_auto_resolve_attempt.py
+  gate_no_auto_resolve_attempt .......... TRUE - No auto-resolve attempt detected
+no_auto_resolve_attempt.py RESULT: TRUE
+
+no_vault_path_dependency.py
+  gate_no_vault_path_dependency ......... TRUE - No local vault path dependencies found
+no_vault_path_dependency.py RESULT: TRUE
+
+contradiction_stop_proof.py
+  gate_medium_contradiction_positive_path . TRUE - Valid medium contradiction requires human review and passed
+  gate_medium_contradiction_rejection_path . TRUE - Invalid medium contradiction was correctly rejected
+  gate_medium_contradiction_review_status_rejection . TRUE - Medium contradiction with wrong review_status was correctly rejected
+contradiction_stop_proof.py RESULT: TRUE
+
+MRLORE_CONTROL_CENTER RESULT: TRUE

@@ -1,0 +1,19 @@
+{
+  "schema": "engain.dragon_retrieval_config.v1",
+  "manuscript": "/home/mytruelove/Downloads/obsidianburdenNov25",
+  "codex_vault": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/codex_vault",
+  "stage2_index": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/experiments/stage2/index",
+  "assets": {
+    "temp": "/mnt/data-drive/Ob-Scene-EngAIn/temporary-assets",
+    "trixel": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d/fixtures"
+  },
+  "contracts": {
+    "construction": "/mnt/data-drive/engain_acceptance/semantic_copy/dragon/dragon_instructions/reference/construction.md",
+    "spatial": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/tools/environment-spatial/README.md"
+  },
+  "validator": {
+    "runner": "/mnt/data-drive/Ob-Scene-EngAIn/unified-codex-prototype/tools/environment-spatial/dragon_validate.py",
+    "engain_root": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/EngAIn",
+    "trixel_root": "/home/mytruelove/Desktop/burdens_of_a_forgotten_past/trixel3.2d"
+  }
+}

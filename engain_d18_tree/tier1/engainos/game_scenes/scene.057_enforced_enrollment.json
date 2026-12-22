@@ -1,0 +1,211 @@
+{
+  "scene_id": "scene.057_enforced_enrollment",
+  "description": "book 10",
+  "entities": [
+    {
+      "id": "geralt",
+      "name": "Geralt",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    },
+    {
+      "id": "kyh",
+      "name": "Kyh",
+      "health": 100.0,
+      "max_health": 100.0,
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0
+      },
+      "type": "character"
+    }
+  ],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 23,
+      "actor": "Geralt",
+      "action": "speak",
+      "data": {
+        "text": "\"You've recorded storms,\"",
+        "line": 32
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 197,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Home,\"",
+        "line": 250
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 210,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Still with us?\"",
+        "line": 267
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 212,
+      "actor": "she",
+      "action": "speak",
+      "data": {
+        "text": "\"Of course,\"",
+        "line": 270
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 299,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Welcome back, Master.\"",
+        "line": 377
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 358,
+      "actor": "Kyh",
+      "action": "speak",
+      "data": {
+        "text": "\"Time to go,\"",
+        "line": 453
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 368,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No admission without clearance,\"",
+        "line": 467
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {
+        "geralt": {
+          "health": 100.0,
+          "max_health": 100.0
+        },
+        "kyh": {
+          "health": 100.0,
+          "max_health": 100.0
+        }
+      }
+    },
+    "spatial": {
+      "entities": {
+        "geralt": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "kyh": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        }
+      }
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_057_enforced_enrollment",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "Applicator in Geralt's spine",
+        "finality of a vault",
+        "any in the sanctum",
+        "across the guild's sanctum"
+      ],
+      "boundaries": [
+        "the threshold\u2014not a barrier, but a sieve, testing the h",
+        "ce was blank again, edges perfectly composed.",
+        "licator in Geralt's spine burned as he slammed his palm"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "h the finality of a vault door sealing."
+      ],
+      "verticality": "flat",
+      "navigation_style": "low_visibility",
+      "encounter_density": "low"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "Applicator in Geralt's spine",
+      "finality of a vault",
+      "any in the sanctum",
+      "across the guild's sanctum"
+    ],
+    "boundaries": [
+      "the threshold\u2014not a barrier, but a sieve, testing the h",
+      "ce was blank again, edges perfectly composed.",
+      "licator in Geralt's spine burned as he slammed his palm"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "h the finality of a vault door sealing."
+    ],
+    "verticality": "flat",
+    "navigation_style": "low_visibility",
+    "encounter_density": "low"
+  }
+}

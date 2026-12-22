@@ -1,0 +1,83 @@
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "POST /claim HTTP/1.1" 409 -
+[presence-authority] "POST /claim HTTP/1.1" 409 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] listening on 127.0.0.1:8777 journal_root=/mnt/data-drive/engain_acceptance/presence_journal
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "GET /health HTTP/1.1" 200 -
+[presence-authority] "POST /presence/register HTTP/1.1" 200 -

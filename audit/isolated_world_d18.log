@@ -1,0 +1,177 @@
+[BOOT] SceneExtractor loaded (via SceneManager)
+[BOOT] SemanticBridge loaded (via SceneManager)
+Current working directory: /mnt/data-drive/engain_acceptance/engain_d18_tree
+Script location: /mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py
+ROOT_DIR: /mnt/data-drive/engain_acceptance/engain_d18_tree
+
+[BOOT] Initializing EngAIn Runtime...
+  ✓ Protocol: EngAIn v1.0.1
+  ✓ Epoch: runtime_alpha
+  ✓ Spatial3D adapter loaded
+  ✓ Perception adapter loaded
+  ✓ Behavior adapter loaded
+  ✓ Combat3D adapter loaded
+  ✓ Inventory3D adapter loaded
+  ✓ Dialogue3D adapter loaded
+  → EngAIn Runtime: Initialized
+[isolated] code root /mnt/data-drive/engain_acceptance/engain_d18_tree; scene-load authorization: composed
+[isolated] scenes 127.0.0.1:8785 runtime 127.0.0.1:8790 stageroom=/mnt/data-drive/engain_acceptance/stageroom
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[HTTP POST] /scene/load (19777 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[HTTP POST] /scene/load (19772 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[HTTP POST] /scene/load (18641 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_BEFORE_SCENE_MANAGER] target_scene_id=scene.book001_003_first_contact_scene001 runtime_active_before=None snapshot_scene_before=None
+[SCENE_MANAGER_ID_AUDIT] load_scene target_scene_id=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][SCENE_MANAGER_LOAD_ENTER] raw_scene_id=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001 activate=True source_path=None input_entities=6 input_segments=69
+[TRACE_SCENE030][SCENE_MANAGER_REGISTERED] scene_id=scene.book001_003_first_contact_scene001 status=accepted_new norm_entities=6 norm_segments=69
+[TRACE_SCENE030][SELECT_ACTIVE_ENTER] requested=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 registered=True
+[EXTRACT] 6 entities: ['Senareth', 'Elyraen', 'Nephoretti', 'Torhh', 'Giants', 'Tomorrow']
+[BRIDGE_ENTITY_AUDIT] scene_id=scene.book001_003_first_contact_scene001
+[BRIDGE_ENTITY_AUDIT] scene_doc.entities count=6 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis']
+[BRIDGE_ENTITY_AUDIT] snapshot.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[BRIDGE_ENTITY_AUDIT] bridge_input.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_INTEGRATION_ENTER] scene_id=scene.book001_003_first_contact_scene001 raw_entities=8 entity_cards=6
+[bridge] scene_id: scene.book001_003_first_contact_scene001
+[bridge] event actors: []
+[BRIDGE] Loaded 17 concept profiles from concept_profiles.json
+[BRIDGE_POSITION_AUDIT] entity=Elyraen source=fallback_linear pos={'x': 0.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Olythae source=fallback_linear pos={'x': 5.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Pelagor source=fallback_linear pos={'x': 10.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Senareth source=fallback_linear pos={'x': 15.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Torhh source=fallback_linear pos={'x': 20.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Vairis source=fallback_linear pos={'x': 25.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Nephoretti source=fallback_grid pos={'x': -3.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE_POSITION_AUDIT] entity=Giants source=fallback_grid pos={'x': 0.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE] Resolved 8 entities for Godot rendering
+[TRACE_SCENE030][BRIDGE_INTEGRATION_RETURN] scene_id=scene.book001_003_first_contact_scene001 results=8 known_ids=8 event_actors=0
+[BRIDGE_ENTITY_AUDIT] snapshot.bridge_entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_READY] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_id=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE] Activated 'scene.book001_003_first_contact_scene001' with 8 total entities (including 6 extracted).
+[TRACE_SCENE030][HTTP_AFTER_SCENE_MANAGER] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_after=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE_SELECT_ID_AUDIT] active_scene_id=scene.book001_003_first_contact_scene001 doc_scene_id=scene.book001_003_first_contact_scene001 doc_at_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_RESPONSE] scene_id=scene.book001_003_first_contact_scene001 status=loaded runtime_active=scene.book001_003_first_contact_scene001 snapshot_scene=scene.book001_003_first_contact_scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[HTTP POST] /scene/load (19750 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_BEFORE_SCENE_MANAGER] target_scene_id=scene.book001_003_first_contact_scene001 runtime_active_before=scene.book001_003_first_contact_scene001 snapshot_scene_before=scene.book001_003_first_contact_scene001
+[SCENE_MANAGER_ID_AUDIT] load_scene target_scene_id=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][SCENE_MANAGER_LOAD_ENTER] raw_scene_id=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001 activate=True source_path=None input_entities=6 input_segments=69
+[TRACE_SCENE030][SCENE_MANAGER_REGISTERED] scene_id=scene.book001_003_first_contact_scene001 status=overwritten norm_entities=6 norm_segments=69
+[TRACE_SCENE030][SELECT_ACTIVE_ENTER] requested=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 registered=True
+[EXTRACT] 6 entities: ['Senareth', 'Elyraen', 'Nephoretti', 'Torhh', 'Giants', 'Tomorrow']
+[BRIDGE_ENTITY_AUDIT] scene_id=scene.book001_003_first_contact_scene001
+[BRIDGE_ENTITY_AUDIT] scene_doc.entities count=6 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis']
+[BRIDGE_ENTITY_AUDIT] snapshot.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[BRIDGE_ENTITY_AUDIT] bridge_input.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_INTEGRATION_ENTER] scene_id=scene.book001_003_first_contact_scene001 raw_entities=8 entity_cards=6
+[bridge] scene_id: scene.book001_003_first_contact_scene001
+[bridge] event actors: [][SIM] Simulation error: 0
+
+Traceback (most recent call last):
+[BRIDGE_POSITION_AUDIT] entity=Elyraen source=fallback_linear pos={'x': 0.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Olythae source=fallback_linear pos={'x': 5.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Pelagor source=fallback_linear pos={'x': 10.0, 'y': 0.0, 'z': 0.0}
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 360, in _simulation_loop
+    self.tick()
+    ~~~~~~~~~^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 345, in tick
+    self._process_tick(self._tick_counter)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 383, in _process_tick
+    self._process_lite_behaviors(tick)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 824, in _process_lite_behaviors
+    be["transform"]["position"] = {"x": e_pos[0], "y": e_pos[1], "z": e_pos[2]}
+                                        ~~~~~^^^
+KeyError: 0
+[BRIDGE_POSITION_AUDIT] entity=Senareth source=fallback_linear pos={'x': 15.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Torhh source=fallback_linear pos={'x': 20.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Vairis source=fallback_linear pos={'x': 25.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Nephoretti source=fallback_grid pos={'x': -3.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE_POSITION_AUDIT] entity=Giants source=fallback_grid pos={'x': 0.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE] Resolved 8 entities for Godot rendering
+[TRACE_SCENE030][BRIDGE_INTEGRATION_RETURN] scene_id=scene.book001_003_first_contact_scene001 results=8 known_ids=8 event_actors=0
+[BRIDGE_ENTITY_AUDIT] snapshot.bridge_entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_READY] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_id=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE] Activated 'scene.book001_003_first_contact_scene001' with 8 total entities (including 6 extracted).
+[TRACE_SCENE030][HTTP_AFTER_SCENE_MANAGER] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_after=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE_SELECT_ID_AUDIT] active_scene_id=scene.book001_003_first_contact_scene001 doc_scene_id=scene.book001_003_first_contact_scene001 doc_at_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_RESPONSE] scene_id=scene.book001_003_first_contact_scene001 status=loaded runtime_active=scene.book001_003_first_contact_scene001 snapshot_scene=scene.book001_003_first_contact_scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[HTTP POST] /scene/load (19777 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[HTTP POST] /scene/load (19772 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001
+[HTTP POST] /scene/load (19750 bytes)
+[TRACE_SCENE030][HTTP_SCENE_LOAD_ENTRY] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 body.scene_id=None body.@id=None body.id=None source_path=None body_entities=6 body_segments=0
+[TRACE_SCENE030][HTTP_DOC_RESOLVED] target_scene_id=scene.book001_003_first_contact_scene001 requested_id=scene.book001_003_first_contact_scene001 doc.@id=scene.book001_003_first_contact_scene001 doc.scene_id=scene.book001_003_first_contact_scene001 doc_entities=6 doc_segments=69
+[SCENE_LOAD_ID_AUDIT] requested_id_raw=scene.book001.003_first_contact.scene001 requested_id=scene.book001_003_first_contact_scene001 doc_id_raw=scene.book001.003_first_contact.scene001 target_scene_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_BEFORE_SCENE_MANAGER] target_scene_id=scene.book001_003_first_contact_scene001 runtime_active_before=scene.book001_003_first_contact_scene001 snapshot_scene_before=scene.book001_003_first_contact_scene001
+[SCENE_MANAGER_ID_AUDIT] load_scene target_scene_id=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][SCENE_MANAGER_LOAD_ENTER] raw_scene_id=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 override_id=scene.book001_003_first_contact_scene001 activate=True source_path=None input_entities=6 input_segments=69
+[TRACE_SCENE030][SCENE_MANAGER_REGISTERED] scene_id=scene.book001_003_first_contact_scene001 status=overwritten norm_entities=6 norm_segments=69
+[TRACE_SCENE030][SELECT_ACTIVE_ENTER] requested=scene.book001_003_first_contact_scene001 canonical=scene.book001_003_first_contact_scene001 registered=True
+[EXTRACT] 6 entities: ['Senareth', 'Elyraen', 'Nephoretti', 'Torhh', 'Giants', 'Tomorrow']
+[BRIDGE_ENTITY_AUDIT] scene_id=scene.book001_003_first_contact_scene001
+[BRIDGE_ENTITY_AUDIT] scene_doc.entities count=6 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis']
+[SIM] Simulation error: 0
+Traceback (most recent call last):
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 360, in _simulation_loop
+    self.tick()
+    ~~~~~~~~~^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 345, in tick
+    self._process_tick(self._tick_counter)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 383, in _process_tick
+    self._process_lite_behaviors(tick)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/mnt/data-drive/engain_acceptance/engain_d18_tree/tier2/godotsim/runtime_core.py", line 824, in _process_lite_behaviors
+    be["transform"]["position"] = {"x": e_pos[0], "y": e_pos[1], "z": e_pos[2]}
+                                        ~~~~~^^^
+KeyError: 0
+[BRIDGE_ENTITY_AUDIT] snapshot.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[BRIDGE_ENTITY_AUDIT] bridge_input.entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_INTEGRATION_ENTER] scene_id=scene.book001_003_first_contact_scene001 raw_entities=8 entity_cards=6
+[bridge] scene_id: scene.book001_003_first_contact_scene001
+[bridge] event actors: []
+[BRIDGE_POSITION_AUDIT] entity=Elyraen source=fallback_linear pos={'x': 0.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Olythae source=fallback_linear pos={'x': 5.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Pelagor source=fallback_linear pos={'x': 10.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Senareth source=fallback_linear pos={'x': 15.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Torhh source=fallback_linear pos={'x': 20.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Vairis source=fallback_linear pos={'x': 25.0, 'y': 0.0, 'z': 0.0}
+[BRIDGE_POSITION_AUDIT] entity=Nephoretti source=fallback_grid pos={'x': -3.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE_POSITION_AUDIT] entity=Giants source=fallback_grid pos={'x': 0.0, 'y': 0.0, 'z': -3.0}
+[BRIDGE] Resolved 8 entities for Godot rendering
+[TRACE_SCENE030][BRIDGE_INTEGRATION_RETURN] scene_id=scene.book001_003_first_contact_scene001 results=8 known_ids=8 event_actors=0
+[BRIDGE_ENTITY_AUDIT] snapshot.bridge_entities count=8 names=['Elyraen', 'Olythae', 'Pelagor', 'Senareth', 'Torhh', 'Vairis', 'Nephoretti', 'Giants']
+[TRACE_SCENE030][BRIDGE_READY] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_id=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE] Activated 'scene.book001_003_first_contact_scene001' with 8 total entities (including 6 extracted).
+[TRACE_SCENE030][HTTP_AFTER_SCENE_MANAGER] scene_id=scene.book001_003_first_contact_scene001 snapshot_scene_after=scene.book001_003_first_contact_scene001 bridge_entities_scene_id=scene.book001_003_first_contact_scene001 bridge_entities=8
+[SCENE_SELECT_ID_AUDIT] active_scene_id=scene.book001_003_first_contact_scene001 doc_scene_id=scene.book001_003_first_contact_scene001 doc_at_id=scene.book001_003_first_contact_scene001
+[TRACE_SCENE030][HTTP_RESPONSE] scene_id=scene.book001_003_first_contact_scene001 status=loaded runtime_active=scene.book001_003_first_contact_scene001 snapshot_scene=scene.book001_003_first_contact_scene001
+[SceneServer] Served scene compatibility route: scene.book001.003_first_contact.scene001

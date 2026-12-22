@@ -1,0 +1,386 @@
+{
+  "scene_id": "scene.024_the_first_spark",
+  "description": "book 5",
+  "entities": [],
+  "locations": [
+    {
+      "id": "unknown",
+      "name": "Unknown",
+      "description": "Location: Realm/Physical/Unknown",
+      "path": "Realm/Physical/Unknown",
+      "type": "area"
+    }
+  ],
+  "events": [
+    {
+      "type": "dialogue",
+      "timestamp": 106,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Prepare them.\"",
+        "line": 141
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 108,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Their telekinetic capabilities register below expected baseline.\"",
+        "line": 144
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 110,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No matter.\"",
+        "line": 147
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 138,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Rise. Move. Obey.\"",
+        "line": 184
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 160,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This one,\"",
+        "line": 213
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 417,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Flawed,\"",
+        "line": 573
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 427,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"No.\"",
+        "line": 587
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 430,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The specimen is flawed,\"",
+        "line": 592
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 432,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Social bonding is a defect in tools,\"",
+        "line": 595
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 434,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Precisely.\"",
+        "line": 598
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 438,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Correct. Let it live. Let it struggle. Let it draw other defective units into visibility so we may observe which genetic sequences correlate with rebellion tendency.\"",
+        "line": 604
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 440,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"And if it succeeds?\"",
+        "line": 607
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 451,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Minimal intervention. Allow natural consequences. If other units move to protect this one, note the behavior for analysis. If Overseers attempt unsanctioned termination, prevent it. This specimen is now classified as experimental asset. All data regarding its development is priority zero.\"",
+        "line": 622
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 452,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Acknowledged.\"",
+        "line": 624
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 453,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Acknowledged.\"",
+        "line": 626
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 457,
+      "actor": "it",
+      "action": "speak",
+      "data": {
+        "text": "\"Fascinating,\"",
+        "line": 633
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 653,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We can't just observe genocide!\"",
+        "line": 909
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 655,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Prime Directive protects all life. Even theirs.\"",
+        "line": 912
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 657,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Non-intervention is complicity!\"",
+        "line": 915
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 659,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"The Anunnaki claim proprietary rights over their creations. Galactic law upholds\u2014\"",
+        "line": 918
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 660,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Galactic law is a coward's excuse!\"",
+        "line": 920
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 662,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"We observe. We report. We do not interfere with indigenous development, no matter how... unpleasant the circumstances.\"",
+        "line": 923
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 715,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Masters,\"",
+        "line": 999
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 725,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Silence.\"",
+        "line": 1012
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 741,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Silence, worm.\"",
+        "line": 1033
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 744,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Know your place.\"",
+        "line": 1038
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 758,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"You serve,\"",
+        "line": 1056
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 1197,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"This planet is unclaimed. By dawn, all unauthorized forces must vacate. Leave behind only your dignitaries. Failure to comply will result in immediate action.\"",
+        "line": 1650
+      }
+    },
+    {
+      "type": "dialogue",
+      "timestamp": 1379,
+      "actor": "unknown",
+      "action": "speak",
+      "data": {
+        "text": "\"Quiet!\"",
+        "line": 1906
+      }
+    }
+  ],
+  "initial_state": {
+    "combat": {
+      "entities": {}
+    },
+    "spatial": {
+      "entities": {}
+    },
+    "locations": [
+      {
+        "id": "unknown",
+        "name": "Unknown",
+        "description": "Location: Realm/Physical/Unknown",
+        "path": "Realm/Physical/Unknown",
+        "type": "area"
+      }
+    ]
+  },
+  "metadata": {
+    "when": "Unknown.scene_024_the_first_spark",
+    "where": "Realm/Physical/Unknown",
+    "scope": "narrative",
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive",
+    "level_design": {
+      "entry_point": "",
+      "primary_path": "",
+      "landmarks": [
+        "The Chamber",
+        "darkness of the chamber",
+        "as though the chamber",
+        "across the vast chamber"
+      ],
+      "boundaries": [
+        "with condensation, walls sweating the accumulated mois",
+        "inctively, the knowledge settled: this place remembered"
+      ],
+      "hazards": [],
+      "points_of_interest": [
+        "The Chamber of Creation",
+        "h cracks in a vast, vaulted ceiling impossibly far abov"
+      ],
+      "verticality": "variable",
+      "navigation_style": "guided_low_visibility",
+      "encounter_density": "high"
+    }
+  },
+  "region": "Unknown",
+  "environment": "wasteland",
+  "terrain_family": "wasteland",
+  "spatial_scale_hint": "massive",
+  "terrain_metadata": {
+    "region": "Unknown",
+    "environment": "wasteland",
+    "terrain_family": "wasteland",
+    "spatial_scale_hint": "massive"
+  },
+  "level_design": {
+    "entry_point": "",
+    "primary_path": "",
+    "landmarks": [
+      "The Chamber",
+      "darkness of the chamber",
+      "as though the chamber",
+      "across the vast chamber"
+    ],
+    "boundaries": [
+      "with condensation, walls sweating the accumulated mois",
+      "inctively, the knowledge settled: this place remembered"
+    ],
+    "hazards": [],
+    "points_of_interest": [
+      "The Chamber of Creation",
+      "h cracks in a vast, vaulted ceiling impossibly far abov"
+    ],
+    "verticality": "variable",
+    "navigation_style": "guided_low_visibility",
+    "encounter_density": "high"
+  }
+}

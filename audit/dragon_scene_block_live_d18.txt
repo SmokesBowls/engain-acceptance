@@ -1,0 +1,6 @@
+available {"scene_id": "scene.book001.003_first_contact.scene001", "packet_sha256": "70e856dd962655638ce4fecc91dfe98135b1336c1c658d0efa8374b7add91bbf"} scene.book001_003_first_contact_scene001
+authored where {"value": "Realm/Physical/Earth coastline landing beach", "source": "authored:@scene_meta_location"} | when {"value": "day 1, first night", "source": "authored:@scene_meta_time"} | SCENE_BOUNDARY_AUTHORED
+extracted events 7 | observed [('Elyraen', 'local'), ('Giants', 'local'), ('Nephoretti', 'local'), ('Olythae', 'local'), ('Pelagor', 'local'), ('Senareth', 'local'), ('Tomorrow', 'unknown'), ('Torhh', 'local')]
+inferred coastal coastal
+placeholder [('Elyraen', 'fallback_linear'), ('Olythae', 'fallback_linear'), ('Pelagor', 'fallback_linear'), ('Senareth', 'fallback_linear'), ('Torhh', 'fallback_linear'), ('Vairis', 'fallback_linear')]
+block bytes 6450
